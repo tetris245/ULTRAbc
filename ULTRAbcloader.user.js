@@ -4,16 +4,15 @@
 // @version 6.5
 // @description Everything you'll ever need for BC
 // @author Nemesea
-// @match https://bondageprojects.elementfx.com/*
-// @match https://www.bondageprojects.elementfx.com/*
-// @match https://bondageeurope.com/*
-// @match https://www.bondageeurope.com/*
-// @match https://bondage-europe.com/*
-// @match https://www.bondage-europe.com/*
-// @match https://bondage-asia.com/club/*
-// @match https://www.bondage-asia.com/club/*
-// @match https://bondageprojects.com/*
-// @match https://www.bondageprojects.com/*
+// @match https://*.bondageprojects.elementfx.com/R*/*
+// @match https://*.bondageprojects.elementfx.com/dev/*
+// @match https://*.bondage-europe.com/R*/*
+// @match https://*.bondage-europe.com/dev/*
+// @match https://*.bondageeurope.com/R*/*
+// @match https://*.bondageeurope.com/dev/*
+// @match https://*.bondageprojects.com/R*/*
+// @match https://*.bondage-asia.com/club/R*
+// @match https://*.bondage-asia.com/dev/*
 // @icon data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 // @grant none
 // @run-at document-end
