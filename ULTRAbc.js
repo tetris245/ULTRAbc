@@ -3681,11 +3681,6 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         return next(args);
     });
 
-    modApi.hookFunction('ChatBlockItemRun', 4, async (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
     modApi.hookFunction('ChatRoomClick', 4, (args, next) => {
         let drawpos = ChatRoomMapViewSplitPosition;
         if (extbuttons == true) {
@@ -5834,6 +5829,11 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
     });
 
     modApi.hookFunction('ChatAdminRoomCustomizationRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+	modApi.hookFunction('ChatBlockItemRun', 4, async (args, next) => {
         TintsEffect();
         return next(args);
     });
