@@ -13622,14 +13622,15 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         },
         Action: () => {
             if (!IsMapRoom()) return infomsg(umsg5);
-            const fogEnabled = !!ChatRoomData.MapData.Fog;
-            ChatRoomData.MapData.Fog = !fogEnabled;
+            const mapData = ChatRoomData.MapData;
+            const fogEnabled = !!mapData.Fog;
+            mapData.Fog = !fogEnabled;
+            MapManager.OnMapDataUpdated();
+            ServerSend("ChatRoomMapData", mapData);
             const status = fogEnabled ? UBCT("Disabled") : UBCT("Enabled");
-            infomsg(UBCT("FogInCurrentMappedRoomIsNoVisible", {
-                status
-            }));
+            infomsg(UBCT("FogInCurrentMappedRoomIsNoVisible", { status }));
         }
-    }])
+    }])  
 
     CommandCombine([{
         Tag: 'mapkeys',
