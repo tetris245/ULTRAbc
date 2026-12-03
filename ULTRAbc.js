@@ -3753,17 +3753,6 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         return ret;
     });
 
-    modApi.hookFunction('ChatRoomMapViewCalculatePerceptionMasks', 4, (args, next) => {
-        const ret = next(args);
-        if ((mapfull) || (mapfull2)) {
-            if ((ChatRoomData.MapData == null) || (ChatRoomData.MapData.Type == null) || (ChatRoomData.MapData.Type == "Never")) return;
-            if (mapfull) ChatRoomMapViewVisibilityMask.fill(true);
-            if (mapfull2) ChatRoomMapViewAudibilityMask.fill(true);
-            return;
-        }
-        return ret;
-    });
-
     modApi.hookFunction('ChatRoomMapViewCanEnterTile', 4, (args, next) => {
         const ret = next(args);
         if (mapcheat) return 20;
@@ -4230,6 +4219,18 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             next(args);
         });
     }
+
+	modApi.hookFunction("MapManager.Map.updatePlayerPerception", 4, function(args, next) {
+        const result = next(args);
+        const settings = Player?.UBC?.ubcSettings;
+        if (settings?.mapfull === true && typeof this?.sightMask?.fill === "function") {
+            this.sightMask.fill(true);
+        }
+        if (settings?.mapfull2 === true && typeof this?.hearingMask?.fill === "function") {
+            this.hearingMask.fill(true);
+        }
+        return result;
+    })
 
     async function ULTRATitleExit() {
         modApi.hookFunction('TitleExit', 4, (args, next) => {
