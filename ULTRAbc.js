@@ -12239,15 +12239,38 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 let msg = umsg1 + umsg3;
                 infomsg(msg);
             } else {
-                SkillSetModifier(Player, "Bondage", +5, 3600000);
-                SkillSetModifier(Player, "Dressage", +5, 3600000);
-                SkillSetModifier(Player, "Evasion", +5, 3600000);
-                SkillSetModifier(Player, "Infiltration", +5, 3600000);
-                SkillSetModifier(Player, "LockPicking", +5, 3600000);
-                SkillSetModifier(Player, "SelfBondage", +5, 3600000);
-                SkillSetModifier(Player, "Willpower", +5, 3600000);
+                let skm;
+                let noinfo = 0;
+                skm = SkillGetModifier(Player, "Bondage");
+                if (skm == 10) noinfo = noinfo + 1;
+                let ttmb = skm +5; 
+                SkillSetModifier(Player, "Bondage", ttmb, 3600000);
+                skm = SkillGetModifier(Player, "Dressage");
+                if (skm == 10) noinfo = noinfo + 1;
+                let ttmd = skm +5; 
+                SkillSetModifier(Player, "Dressage", ttmd, 3600000);
+                skm = SkillGetModifier(Player, "Evasion");
+                if (skm == 10) noinfo = noinfo + 1;
+                let ttme = skm +5;   
+                SkillSetModifier(Player, "Evasion", ttme, 3600000);
+                skm = SkillGetModifier(Player, "Infiltration");
+                if (skm == 10) noinfo = noinfo + 1;
+                let ttmi = skm +5; 
+                SkillSetModifier(Player, "Infiltration", ttmi, 3600000);
+                skm = SkillGetModifier(Player, "LockPicking");
+                if (skm == 10) noinfo = noinfo + 1;
+                let ttml = skm +5; 
+                SkillSetModifier(Player, "LockPicking", ttml, 3600000);
+                skm = SkillGetModifier(Player, "SelfBondage");
+                if (skm == 10) noinfo = noinfo + 1;
+                let ttms = skm +5; 
+                SkillSetModifier(Player, "SelfBondage", ttms, 3600000);
+                skm = SkillGetModifier(Player, "Willpower");
+                if (skm == 10) noinfo = noinfo + 1;
+                let ttmw = skm +5; 
+                SkillSetModifier(Player, "Willpower", ttmw, 3600000);
                 let msg = UBCT("YouFeelAllYourSkillsBoostedChanges");
-                infomsg(msg);
+                if (noinfo != 7) infomsg(msg);
             }
         }
     }])
@@ -17610,15 +17633,38 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             return UBCT("CommandWeaken");
         },
         Action: () => {
-            SkillSetModifier(Player, "Bondage", -5, 3600000);
-            SkillSetModifier(Player, "Dressage", -5, 3600000);
-            SkillSetModifier(Player, "Evasion", -5, 3600000);
-            SkillSetModifier(Player, "Infiltration", -5, 3600000);
-            SkillSetModifier(Player, "LockPicking", -5, 3600000);
-            SkillSetModifier(Player, "SelfBondage", -5, 3600000);
-            SkillSetModifier(Player, "Willpower", -5, 3600000);
+            let skm;
+            let noinfo = 0;
+            skm = SkillGetModifier(Player, "Bondage");
+            if (skm == -10) noinfo = noinfo + 1;
+            let ttmb = skm -5; 
+            SkillSetModifier(Player, "Bondage", ttmb, 3600000);
+            skm = SkillGetModifier(Player, "Dressage");
+            if (skm == -10) noinfo = noinfo + 1;
+            let ttmd = skm -5; 
+            SkillSetModifier(Player, "Dressage", ttmd, 3600000);
+            skm = SkillGetModifier(Player, "Evasion");
+            if (skm == -10) noinfo = noinfo + 1;
+            let ttme = skm -5;   
+            SkillSetModifier(Player, "Evasion", ttme, 3600000);
+            skm = SkillGetModifier(Player, "Infiltration");
+            if (skm == -10) noinfo = noinfo + 1;
+            let ttmi = skm -5; 
+            SkillSetModifier(Player, "Infiltration", ttmi, 3600000);
+            skm = SkillGetModifier(Player, "LockPicking");
+            if (skm == -10) noinfo = noinfo + 1;
+            let ttml = skm -5; 
+            SkillSetModifier(Player, "LockPicking", ttml, 3600000);
+            skm = SkillGetModifier(Player, "SelfBondage");
+            if (skm == -10) noinfo = noinfo + 1;
+            let ttms = skm -5; 
+            SkillSetModifier(Player, "SelfBondage", ttms, 3600000);
+            skm = SkillGetModifier(Player, "Willpower");
+            if (skm == -10) noinfo = noinfo + 1;
+            let ttmw = skm -5; 
+            SkillSetModifier(Player, "Willpower", ttmw, 3600000);
             let msg = UBCT("YouFeelAllYourSkillsWeakened");
-            infomsg(msg);
+            if (noinfo != 7) infomsg(msg);
         }
     }])
 
