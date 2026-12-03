@@ -104,7 +104,7 @@ All else I might not have included.
 
 Changes for future version
 
-(...)
+* Fixed the mapfog command and the full vision/hearing features in maps (were broken by changes in BC code)
 
 
 
