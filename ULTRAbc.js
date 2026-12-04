@@ -12202,52 +12202,38 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         }
     }])
 
-    CommandCombine([{
+	CommandCombine([{
         Tag: 'boost',
         get Description() {
             return UBCT("CommandBoost");
         },
         Action: () => {
             if (noescape) {
-                let msg = umsg1 + umsg3;
-                infomsg(msg);
-            } else {
-                let skm;
-                let noinfo = 0;
-                skm = SkillGetModifier(Player, "Bondage");
-                if (skm == 10) noinfo = noinfo + 1;
-                let ttmb = skm +5; 
-                SkillSetModifier(Player, "Bondage", ttmb, 3600000);
-                skm = SkillGetModifier(Player, "Dressage");
-                if (skm == 10) noinfo = noinfo + 1;
-                let ttmd = skm +5; 
-                SkillSetModifier(Player, "Dressage", ttmd, 3600000);
-                skm = SkillGetModifier(Player, "Evasion");
-                if (skm == 10) noinfo = noinfo + 1;
-                let ttme = skm +5;   
-                SkillSetModifier(Player, "Evasion", ttme, 3600000);
-                skm = SkillGetModifier(Player, "Infiltration");
-                if (skm == 10) noinfo = noinfo + 1;
-                let ttmi = skm +5; 
-                SkillSetModifier(Player, "Infiltration", ttmi, 3600000);
-                skm = SkillGetModifier(Player, "LockPicking");
-                if (skm == 10) noinfo = noinfo + 1;
-                let ttml = skm +5; 
-                SkillSetModifier(Player, "LockPicking", ttml, 3600000);
-                skm = SkillGetModifier(Player, "SelfBondage");
-                if (skm == 10) noinfo = noinfo + 1;
-                let ttms = skm +5; 
-                SkillSetModifier(Player, "SelfBondage", ttms, 3600000);
-                skm = SkillGetModifier(Player, "Willpower");
-                if (skm == 10) noinfo = noinfo + 1;
-                let ttmw = skm +5; 
-                SkillSetModifier(Player, "Willpower", ttmw, 3600000);
-                let msg = UBCT("YouFeelAllYourSkillsBoostedChanges");
-                if (noinfo != 7) infomsg(msg);
+                infomsg(umsg1 + umsg3);
+                return;
+            }
+            let skills = [
+                "Bondage",
+                "Dressage",
+                "Evasion",
+                "Infiltration",
+                "LockPicking",
+                "SelfBondage",
+                "Willpower"
+            ];
+            let skillsAlreadyAtMax = 0;
+            for (let i = 0; i < skills.length; i++) {
+                let skill = skills[i];
+                let modifier = SkillGetModifier(Player, skill);
+                if (modifier == 10) skillsAlreadyAtMax++;
+                SkillSetModifier(Player, skill, modifier + 5, 3600000);
+            }
+            if (skillsAlreadyAtMax != skills.length) {
+                infomsg(UBCT("YouFeelAllYourSkillsBoostedChanges"));
             }
         }
-    }])
-
+    }]);
+   
     CommandCombine([{
         Tag: 'btalk',
         get Description() {
@@ -17606,40 +17592,27 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             return UBCT("CommandWeaken");
         },
         Action: () => {
-            let skm;
-            let noinfo = 0;
-            skm = SkillGetModifier(Player, "Bondage");
-            if (skm == -10) noinfo = noinfo + 1;
-            let ttmb = skm -5; 
-            SkillSetModifier(Player, "Bondage", ttmb, 3600000);
-            skm = SkillGetModifier(Player, "Dressage");
-            if (skm == -10) noinfo = noinfo + 1;
-            let ttmd = skm -5; 
-            SkillSetModifier(Player, "Dressage", ttmd, 3600000);
-            skm = SkillGetModifier(Player, "Evasion");
-            if (skm == -10) noinfo = noinfo + 1;
-            let ttme = skm -5;   
-            SkillSetModifier(Player, "Evasion", ttme, 3600000);
-            skm = SkillGetModifier(Player, "Infiltration");
-            if (skm == -10) noinfo = noinfo + 1;
-            let ttmi = skm -5; 
-            SkillSetModifier(Player, "Infiltration", ttmi, 3600000);
-            skm = SkillGetModifier(Player, "LockPicking");
-            if (skm == -10) noinfo = noinfo + 1;
-            let ttml = skm -5; 
-            SkillSetModifier(Player, "LockPicking", ttml, 3600000);
-            skm = SkillGetModifier(Player, "SelfBondage");
-            if (skm == -10) noinfo = noinfo + 1;
-            let ttms = skm -5; 
-            SkillSetModifier(Player, "SelfBondage", ttms, 3600000);
-            skm = SkillGetModifier(Player, "Willpower");
-            if (skm == -10) noinfo = noinfo + 1;
-            let ttmw = skm -5; 
-            SkillSetModifier(Player, "Willpower", ttmw, 3600000);
-            let msg = UBCT("YouFeelAllYourSkillsWeakened");
-            if (noinfo != 7) infomsg(msg);
+            let skills = [
+                "Bondage",
+                "Dressage",
+                "Evasion",
+                "Infiltration",
+                "LockPicking",
+                "SelfBondage",
+                "Willpower"
+            ];
+            let skillsAlreadyAtMin = 0;
+            for (let i = 0; i < skills.length; i++) {
+                let skill = skills[i];
+                let modifier = SkillGetModifier(Player, skill);
+                if (modifier == -10) skillsAlreadyAtMin++;
+                SkillSetModifier(Player, skill, modifier - 5, 3600000);
+            }
+            if (skillsAlreadyAtMin != skills.length) {
+                infomsg(UBCT("YouFeelAllYourSkillsWeakened"));
+            }
         }
-    }])
+    }]);
 
     CommandCombine([{
         Tag: 'wexport',
