@@ -107,7 +107,7 @@ Changes for future version
 * Improved the boost and weaken commands:
   - The current existing state before using them is now taken in account
   - They can be used several times to boost (+5) or weaken (-5) all skills, but there will be no any UBC message if you use them when the limit (+10 or -10) is already reached for all skills
-* Updated the alphabetical list for General settings
+* Optimised and updated the alphabetical list for BC General settings
 * Fixed the mapfog command and the full vision/hearing features in maps (were broken by changes in BC code)
 
 
