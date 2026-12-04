@@ -1909,65 +1909,30 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         };
         Player.UBC.ubcSettings.ListChat2 = ListChat2;
 
-        let ListGeneral = [{
-                label: "EnableSafeword",
-                check: () => Player.GameplaySettings.EnableSafeword,
-                click: () => {
-                    const canToggle = !Player.IsRestrained() && !Player.IsChaste();
-                    const enabled = Player.GameplaySettings.EnableSafeword;
-                    if (canToggle || enabled) {
-                        if (PreferenceSafewordConfirm) {
-                            Player.GameplaySettings.EnableSafeword = !enabled;
-                            PreferenceSafewordConfirm = false;
-                        } else {
-                            PreferenceSafewordConfirm = true;
-                        }
-                    }
-                    const checkbox = /** @type {HTMLInputElement} */ (ElementWrap("preference-immersion-EnableSafeword"));
-                    checkbox.checked = Player.GameplaySettings.EnableSafeword;
-                    const label = TextGet(PreferenceSafewordConfirm ? "ConfirmSafeword" : "EnableSafeword");
-                    const e = ElementWrap("preference-immersion-EnableSafeword-label");
-		            if (e) e.textContent = label;
-                },
-                disabled: (onHighDifficulty) => onHighDifficulty
-            },
-            {
-                label: "OfflineLockedRestrained",
-                check: () => Player.GameplaySettings.OfflineLockedRestrained,
-                click: (value) => Player.GameplaySettings.OfflineLockedRestrained = value,
-                disabled: (onHighDifficulty) => onHighDifficulty
-            },
-            {
-                label: "ForceFullHeight",
-                check: () => Player.VisualSettings.ForceFullHeight,
-                click: (value) => Player.VisualSettings.ForceFullHeight = value,
-            },
-            {
-                label: "ItemsAffectExpressions",
-                check: () => Player.OnlineSharedSettings.ItemsAffectExpressions,
-                click: (value) => Player.OnlineSharedSettings.ItemsAffectExpressions = value,
-            },
-            {
-                label: "DisablePickingLocksOnSelf",
-                check: () => Player.OnlineSharedSettings.DisablePickingLocksOnSelf,
-                click: (value) => Player.OnlineSharedSettings.DisablePickingLocksOnSelf = value,
-            },
-            {
-                label: "DisableAutoMaid",
-                check: () => !Player.GameplaySettings.DisableAutoMaid,
-                click: (value) => Player.GameplaySettings.DisableAutoMaid = !value,
-                disabled: (onHighDifficulty) => onHighDifficulty
-            },
-			{
-		        label: "ShowNameInTitle",
-		        check: () => Player.GameplaySettings.ShowNameInTitle,
-		        click: (value) => {
-		            Player.GameplaySettings.ShowNameInTitle = value;
-		            CommonSetDocumentTitle();
-		        },
-	        }
+        let GeneralOrder = [
+	        "EnableSafeword",
+	        "OfflineLockedRestrained",
+	        "ForceFullHeight",
+	        "ItemsAffectExpressions",
+	        "DisablePickingLocksOnS elf",
+	        "DisableAutoMaid",
+	        "ShowNameInTitle",
+        ];
+        let generalbase = PreferenceSubscreenGeneralCheckboxes;
+        let generalbyLabel = new Map(generalbase.map((setting) => [setting.label, setting]));
+        let generalorderedLabels = new Set(GeneralOrder);
+        let ListGeneral = [
+	        ...GeneralOrder.map((label) => {
+		        let generalsetting = generalbyLabel.get(label);
+		        if (!generalsetting) {
+		            throw new Error(`Unknown BC general preference: ${label}`);
+		        }
+		        return generalsetting;
+	        }),
+	        ...generalbase.filter((setting) => !generalorderedLabels.has(setting.label)),
         ];
         Player.UBC.ubcSettings.ListGeneral = ListGeneral;
+
 
         let ListImmersion = [{
                 label: "AllowTints",
