@@ -1933,7 +1933,6 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         ];
         Player.UBC.ubcSettings.ListGeneral = ListGeneral;
 
-
         let ListImmersion = [{
                 label: "AllowTints",
                 check: () => Player.ImmersionSettings.AllowTints,
