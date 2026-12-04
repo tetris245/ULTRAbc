@@ -4934,7 +4934,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             if (C.OnlineSharedSettings.UBCShared != undefined) {
                 if (C.OnlineSharedSettings.UBCShared.cowner1 != undefined) {
                     if (C.OnlineSharedSettings.UBCShared.cowner1 != "") {
-                        const stageText = "Collared";
+                        const stageText = "Collared by";
                         const ownerNumber = C.OnlineSharedSettings.UBCShared.cowner2;
                         const since = C.OnlineSharedSettings.UBCShared.cowner3;
                         return ElementCreate({
@@ -4945,7 +4945,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
 				                    tag: "p",
 				                    classList: ["information-sheet-owner"],
 				                    children: [
-					                    `${TextGet(`${stageText}By`)} `,
+					                    stageText,
 					                    C.OnlineSharedSettings.UBCShared.cowner1,
 					                    " (" + ownerNumber.toString() + ")",
 				                    ],
