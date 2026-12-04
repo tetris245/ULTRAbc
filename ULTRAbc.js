@@ -1956,7 +1956,15 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 check: () => !Player.GameplaySettings.DisableAutoMaid,
                 click: (value) => Player.GameplaySettings.DisableAutoMaid = !value,
                 disabled: (onHighDifficulty) => onHighDifficulty
-            }
+            },
+			{
+		        label: "ShowNameInTitle",
+		        check: () => Player.GameplaySettings.ShowNameInTitle,
+		        click: (value) => {
+		            Player.GameplaySettings.ShowNameInTitle = value;
+		            CommonSetDocumentTitle();
+		        },
+	        }
         ];
         Player.UBC.ubcSettings.ListGeneral = ListGeneral;
 
