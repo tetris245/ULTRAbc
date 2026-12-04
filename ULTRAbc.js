@@ -1926,7 +1926,8 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                     const checkbox = /** @type {HTMLInputElement} */ (ElementWrap("preference-immersion-EnableSafeword"));
                     checkbox.checked = Player.GameplaySettings.EnableSafeword;
                     const label = TextGet(PreferenceSafewordConfirm ? "ConfirmSafeword" : "EnableSafeword");
-                    ElementWrap("preference-immersion-EnableSafeword-label").textContent = label;
+                    const e = ElementWrap("preference-immersion-EnableSafeword-label");
+		            if (e) e.textContent = label;
                 },
                 disabled: (onHighDifficulty) => onHighDifficulty
             },
