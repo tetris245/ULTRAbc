@@ -36,7 +36,7 @@ WithThisOptionYouWillNotBeLimited,"With this option, you will not be limited to 
 DisableBackgroundColorForUbc,Disable background color for UBC messages: 
 IfYouCheckThisSettingUbcWill,"If you check this setting, UBC will not use a specific hard-coded color as background for its local messages in the chat rooms."
 ExtendedUsingOfCharacterInfo,Extended using of Character Info background: 
-OnTheCharacterInfoScreenYouHave,"On the Character Info screen, you have buttons to randomly or manually select a background that replaces the default background. The selected background is also automatically applied to the BCX screens. If you check this setting, UBC extends this background to the following screens: Title, Profile and Preferences screens (also from most add-ons), but the effect is not immediate (you need to go back to the Extensions menu!)"
+OnTheCharacterInfoScreenYouHave,"On the Character Info screen, you can have hotkeys to randomly or manually select a background that replaces the default background. The selected background is also automatically applied to the BCX screens. If you check this setting, UBC extends this background to the following screens: Title, Profile and Preferences screens (also from most add-ons), but the effect is not immediate (you need to go back to the Extensions menu!)"
 RemoveBackgroundButtonsInCharacter,Remove background buttons in Character Info: 
 IfYouCheckThisSettingUbcWill2,"If you check this setting, UBC will not display background buttons in Character Info screen. However, your current settings will remain active."
 RemoveBackgroundButtonsInTimer,Remove background buttons in Timer Cell: 
@@ -191,8 +191,8 @@ EnableDollTalkAndWhisperMode,Enable doll talk (and whisper) mode:
 WhenEnabledMaximum5WordsByMessage,"When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters. The respect of these rules is checked in the original version of your message or whisper, before its altering by stuttering, the Moaner, babytalk, gagtalk, animal talk."
 ForcedGagtalkWhisper011,Forced gagtalk/whisper (0-11):
 InputANumberBetween0And11ToSelect,"Input a number between 0 and 11 to select a 'permanent' forced level: 0 Disabled feature - 1 Almost no gag - 2 Very light gag - 3 Light gag - 4 Easy gag - 5 Normal gag - 6 Medium gag - 7 Heavy gag - 8 Better heavy gag - 9 Very heavy gag - 10 Total gag - 11 Baby talk. If you are really gagged, your choice can only increase the effect, not decrease it. To only once gagtalk, use the /gtalk command. To talk only once like a baby, use /btalk. See also the RGL button."
-ForcedHearingMode16,Forced hearing mode (1-6):
-InputANumberBetween1And6ToSelect,"Input a number between 1 and 6 to select one of these forced 'permanent' hearing modes, ignoring your real state: 1 No deafness - 2 Light deafness -  3 Normal deafness - 4 Heavy deafness  - 5 Very heavy deafness - 6 Total deafness. Note that you will need to make a full relog to leave this special mode (if you input 0, it will have no any effect). This mode can trigger a BCX warning. Just ignore it (close the breaking message)!"
+ForcedHearingMode16,Forced hearing mode (0-6):
+InputANumberBetween1And6ToSelect,"Input a number between 0 and 6 to select one of these forced 'permanent' hearing modes, ignoring your real state: 1 No deafness - 2 Light deafness -  3 Normal deafness - 4 Heavy deafness  - 5 Very heavy deafness - 6 Total deafness."
 ForcedStutteringLevel04,Forced stuttering level (0-4):
 InputANumberBetween0And4ToSelect2,"Input a number between 0 and 4 to select one of these forced 'permanent' stuttering levels to talk or whisper: 0 No stuttering - 1 Light stuttering - 2 Normal stuttering - 3 Heavy stuttering  - 4 Total stuttering. Note that if you are vibed, your choice can only increase the effect, not decrease it. If you want to only once talk with a specific stuttering level, use the /stalk command after having selected here 0 (no stuttering)."
 WhenEnabledYouCantUseNormalWhispers,"When enabled, you can't use normal whispers. Only OOC and emote whispers are possible. This option is not available when a similar BCX rule is detected as active. In this case, UBC will apply the BCX whisper restrictions, but will not send public messages or add entries to the behaviour log if you try to whisper when it is not allowed."
@@ -207,10 +207,10 @@ DisableBcPinkyArousalOverlay,Disable BC pinky arousal overlay:
 ByDefaultBcAddsMessagesAndPink,"By default, BC adds messages and pink effect when you are very aroused and will probably have an orgasm. If you don't like that, this UBC setting will make you happy! Note: It is not available when the LSCG Splatter feature is detected as enabled."
 DisableZebraEffect,Disable zebra effect on BC screens: 
 ByDefaultBcAppliesAZebraEffect,"By default, BC applies a zebra effect on several screens (Chat, Gender, Graphics, Immersion, Online). If you don't like that, just select this setting!"
-ForcedBlindnessMode14,Forced blindness mode (1-4):
-InputANumberBetween1And4ToSelect,"Input a number between 1 and 4 to select one of these forced 'permanent' blindness modes, ignoring your real state: 1 No blindness - 2 Light blindness -  3 Normal blindness - 4 Heavy blindness. Note that you will need to make a full relog to leave this special mode (if you input 0, it will have no any effect). This mode can trigger a BCX warning. Just ignore it (close the breaking message)!"
-ForcedBlurryVision15,Forced blurry vision (1-5):
-InputANumberBetween1And5ToSelect,"Input a number between 1 and 5 to select one of these forced 'permanent' blurry vision modes, ignoring your real state: 1 No blurry vision - 2 Light blurry vision -  3 Normal blurry vision - 4 Heavy blurry version - 5 Total blurry vision. Note that you will need to make a full relog to leave this special mode (if you input 0, it will have no any effect). This mode can trigger a BCX warning. Just ignore it (close the breaking message)!"
+ForcedBlindnessMode14,Forced blindness mode (0-4):
+InputANumberBetween1And4ToSelect,"Input a number between 1 and 4 to select one of these forced 'permanent' blindness modes, ignoring your real state: 1 No blindness - 2 Light blindness -  3 Normal blindness - 4 Heavy blindness."
+ForcedBlurryVision15,Forced blurry vision (0-5):
+InputANumberBetween1And5ToSelect,"Input a number between 1 and 5 to select one of these forced 'permanent' blurry vision modes, ignoring your real state: 1 No blurry vision - 2 Light blurry vision -  3 Normal blurry vision - 4 Heavy blurry version - 5 Total blurry vision."
 FullyDisableAllUbcTintSettings,Fully disable all UBC tint settings: 
 IfYouCheckThisSettingAllUbcTint,"If you check this setting, all UBC tint settings (level, color, MBS) will be fully disabled. However, a full relog is required to restore the original or themed colors on the MBS screens."
 TintEffectLevel03,Tint effect level (0-3):

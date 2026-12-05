@@ -64,8 +64,8 @@ If you check this setting, UBC will not use a specific hard-coded color as backg
 如果您检查此设置，UBC 将不会在聊天室中使用特定的硬编码颜色作为其本地消息的背景。
 Extended using of Character Info background:
 扩展使用角色信息背景：
-On the Character Info screen, you have buttons to randomly or manually select a background that replaces the default background. The selected background is also automatically applied to the BCX screens. If you check this setting, UBC extends this background to the following screens: Title, Profile and Preferences screens (also from most add-ons), but the effect is not immediate (you need to go back to the Extensions menu!)
-在角色信息屏幕上，您有按钮可以随机或手动选择背景来替换默认背景。选定的背景也会自动应用于 BCX 屏幕。如果您检查此设置，UBC 会将此背景扩展到以下屏幕：标题、个人资料和偏好设置屏幕（也包括大多数插件的屏幕），但效果不是立即可见的（您需要返回到扩展菜单！）
+On the Character Info screen, you can have hotkeys to randomly or manually select a background that replaces the default background. The selected background is also automatically applied to the BCX screens. If you check this setting, UBC extends this background to the following screens: Title, Profile and Preferences screens (also from most add-ons), but the effect is not immediate (you need to go back to the Extensions menu!)
+在角色信息屏幕上，你可以设置快捷键可以随机或手动选择背景来替换默认背景。选定的背景也会自动应用于 BCX 屏幕。如果您检查此设置，UBC 会将此背景扩展到以下屏幕：标题、个人资料和偏好设置屏幕（也包括大多数插件的屏幕），但效果不是立即可见的（您需要返回到扩展菜单！）
 Remove background buttons in Character Info:
 移除角色信息中的背景按钮：
 If you check this setting, UBC will not display background buttons in Character Info screen. However, your current settings will remain active.
