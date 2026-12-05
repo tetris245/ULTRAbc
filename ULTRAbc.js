@@ -6550,11 +6550,8 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         ChatRoomHideElements();
         InformationSheetLoadCharacter(target);
         await CommonSetScreen("Character", "InformationSheet");
-        ProfileCharacter = function() {
-            ElementCreateTextArea("DescriptionInput");
-            CommonSetScreen("Character", "OnlineProfile");
-        };
-        ProfileCharacter();
+        InformationSheetUnload();
+        OnlineProfileStart("description");
     }
 
     function ResetHousesReputation() {
