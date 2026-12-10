@@ -113,6 +113,7 @@ Changes for future version
   - They can be used several times to boost (+5) or weaken (-5) all skills, but there will be no any UBC message when the limit (+10 or -10) is already reached for all skills
 * Optimised and updated the alphabetical list for BC General settings
 * Fixed the mapfog command and the full vision/hearing features in maps (were broken by changes in BC code)
+* Fixed the easy struggle/lockpicking feature in Unrestrict Total mode (was broken since a long time - Thanks to TheSecretCoder!)
 
 
 
