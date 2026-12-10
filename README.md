@@ -111,6 +111,7 @@ Changes for future version
 * Improved the boost and weaken commands:
   - The current existing state before using them is now taken in account
   - They can be used several times to boost (+5) or weaken (-5) all skills, but there will be no any UBC message when the limit (+10 or -10) is already reached for all skills
+* Updated the lock and setdevious commands (they can used now only with the new devious locks - see https://github.com/AdyaAagni/Devious-Obligate-Great-Stuff)
 * Optimised and updated the alphabetical list for BC General settings
 * Fixed the mapfog command and the full vision/hearing features in maps (were broken by changes in BC code)
 * Fixed the easy struggle/lockpicking feature in Unrestrict Total mode (was broken since a long time - Thanks to TheSecretCoder!)
