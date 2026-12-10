@@ -976,6 +976,8 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         autojoin = false;
         bgall = false;
         bl = 0;
+		blindness = 0;
+        blurmode = 0;
         ccards = 30;
         cdeck = 0;
         cextra = false;
@@ -995,6 +997,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         fullseed = false;
         frkeys = false;
         gl = 0;
+		hearing = 0;
         highfame = false;
         hotkeys = false;
         ifext = false;
@@ -1112,6 +1115,8 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         autojoin = data.autojoin;
         bgall = data.bgall;
         bl = data.bl;
+		blindness = data.blindness;
+        blurmode = data.blurmode;
         ccards = (data.ccards ?? 30) * 1;
         cdeck = (data.cdeck ?? 0) * 1;
         cextra = data.cextra;
@@ -1131,6 +1136,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         fullseed = data.fullseed;
         frkeys = data.frkeys;
         gl = (data.gaglevel ?? 0) * 1;
+		hearing = data.hearing;
         highfame = data.highfame;
         hotkeys = data.hotkeys;
         ifext = data.ifext;
@@ -1255,12 +1261,12 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             pronoun2 = data.pronoun2;
             pronoun3 = data.pronoun3;
             pronoun4 = data.pronoun4;
-            blindness = 0;
-            blurmode = 0;
+            blindness = data.blindness;
+            blurmode = data.blurmode;
             csname = data.csname;
             frname = data.frname;
             gamestable = data.gamestable;
-            hearing = 0;
+            hearing = data.hearing;
             ifname = data.ifname;
             mgl = 0;
             minigame = "";
@@ -1308,6 +1314,8 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             "animstate": animstate,
             "bgall": bgall,
             "bl": bl,
+            "blindness": blindness,
+            "blurmode": blurmode,
             "ccards": ccards,
             "cdeck": cdeck,
             "cextra": cextra,
@@ -1321,6 +1329,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             "frname": frname,
             "gamestable": gamestable,
             "gaglevel": gl,
+			"hearing": hearing,
             "ifext": ifext,
             "ifname": ifname,
             "ifshare": ifshare,
@@ -2616,24 +2625,10 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 profile = data.profile;
                 reaction = data.reaction;
                 BabyTalkOn = false;
-                if ((blindness > 0) && (blindness < 5)) {
-                    let fn1 = blindLevels[blindness - 1];
-                    fn1();
-                    Player.GetBlindLevel = fn1;
-                }
-                if ((blurmode > 0) && (blurmode < 6)) {
-                    let fn2 = blurLevels[blurmode - 1];
-                    fn2();
-                    Player.GetBlurLevel = fn2;
-                }
                 GagTalkOn = false;
                 if ((gl > 0) && (gl != 11)) GagTalkOn = true;
                 if (gl == 11) BabyTalkOn = true;
-                if ((hearing > 0) && (hearing < 7)) {
-                    let fn3 = deafLevels[hearing - 1];
-                    fn3();
-                    Player.GetDeafLevel = fn3;
-                }
+                installPlayerHooks();
                 if (profile == 0) profileName = "default";
                 if (profile == 1) profileName = "bunny";
                 if (profile == 2) profileName = "cow";
@@ -9712,7 +9707,17 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         if (CellOpenTimer == null) CellOpenTimer = 0;
     }
 
-    //Unrestrict
+    //Unrestrict and forced effects
+    let playerHooksInstalled = false;
+    
+    function installPlayerHooks() {
+        if (playerHooksInstalled) return;
+        playerHooksInstalled = true;
+        modApi.hookFunction("Player.GetBlindLevel", 10, (args, next) => ((blindness > 0) && (blindness < 5)) ? blindLevels[blindness - 1]() : next(args));
+        modApi.hookFunction("Player.GetBlurLevel", 10, (args, next) => ((blurmode > 0) && (blurmode < 6)) ? blurLevels[blurmode - 1]() : next(args));
+        modApi.hookFunction("Player.GetDeafLevel", 10, (args, next) => ((hearing > 0) && (hearing < 7)) ? deafLevels[hearing - 1]() : next(args));
+    }
+	
     function softUnrestrict() {
         unrestrict = 1;
         InventoryGroupIsBlocked = function(C, GroupName) {
