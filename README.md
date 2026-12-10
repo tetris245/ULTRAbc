@@ -105,7 +105,7 @@ All else I might not have included.
 Changes for future version
 
 * Improved the forced effects (blindness level, blur mode, hearing mode) - Thanks to TheSecretCoder!
-  - These features use now modSDK hooks, so compatibility with other mods is enhanced (also no more BCX alarm message)
+  - These features use now modSDK hooks, so compatibility with other mods is enhanced (also no more BCX warning message)
   - The settings are now preserved even after a full relog
   - Value 0 is used in the GUI to disable in real time the feature (no more need to make a full relog)
 * Improved the boost and weaken commands:
