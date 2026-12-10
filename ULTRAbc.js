@@ -2690,6 +2690,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                     dogsforbid = false;
                     M_MOANER_saveControls();
                 }
+				DOGSsettings();
                 if ((noescape == true) && (unrestrict == 2)) {
                     Player.UBC.ubcSettings.utotal = false;
                     Player.CanInteract = function() {
