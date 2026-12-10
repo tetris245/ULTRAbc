@@ -13573,6 +13573,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                                         if (lk == 18) target.Appearance[A].Property.LockedBy = "\u{6DEB}\u{7EB9}\u{9501}LuziPadlock";
                                         if (lk == 19) {
                                             target.Appearance[A].Property.LockedBy = "ExclusivePadlock";
+											target.Appearance[A].Property.HonestLock = "Honest Lock";
                                             target.Appearance[A].Property.IsDeviousLock = true;
                                         }
                                         if (lk == 20) {
@@ -15667,19 +15668,23 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 let stringdevious2 = stringdevious1.split(/[ ,]+/);
                 let ltd = stringdevious2[0];
                 let acd = stringdevious2[1];
+				let bcd = stringdevious2[2];
                 if ((!CommonIsNumeric(ltd)) && (ltd == "?")) {
                     let Result = [];
                     let Roll = Math.floor(Math.random() * 720) + 1;
                     Result.push(Roll);
                     ltd = Result;
                 }
-                if ((ltd > -1) && (acd > -1) && (acd < 2)) {
-                    let anticheat = "";
+                if ((ltd > -1) && (acd > -1) && (acd < 2) && (bcd > -1) && (bcd < 2)) {
+                    let anticheat1 = "";
+					let anticheat2 = "";
                     let mn = Player.MemberNumber;
                     let unlock = "";
                     if (ltd == 0) unlock = undefined;
-                    if (acd == 0) anticheat = false;
-                    if (acd == 1) anticheat = true;
+                    if (acd == 0) anticheat1 = false;
+                    if (acd == 1) anticheat1 = true;
+					if (bcd == 0) anticheat2 = false;
+                    if (bcd == 1) anticheat2 = true;
                     let devious = 0;
                     let DOGS = Player.ExtensionSettings.DOGS;
                     if (DOGS) {
@@ -15687,8 +15692,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                         if (DOGSdata.deviousPadlock.state == true) {
                             for (let A = 0; A < Player.Appearance.length; A++)
                                 if ((Player.Appearance[A].Property != null) &&
-                                    (Player.Appearance[A].Property.LockedBy == "ExclusivePadlock") &&
-                                    (Player.Appearance[A].Property.IsDeviousLock == true)) {
+                                    (Player.Appearance[A].Property.LockedBy == "ExclusivePadlock")) {
                                     devious = devious + 1;
                                     let p = DOGSdata.deviousPadlock.itemGroups;
                                     let Group = Player.Appearance[A].Asset.Group.Name;
@@ -15701,11 +15705,14 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                                     }
                                     let value = {
                                         item: q,
-                                        memberNumbers: [],
-                                        minimumRole: 0,
-                                        note: "",
                                         owner: mn,
-                                        preventCheatCommands: anticheat,
+                                        lockTag: "Honest Lock",
+                                        baseLock: "ExclusivePadlock",
+                                        minimumRole: 0,
+                                        memberNumbers: [],
+                                        note: "",
+                                        preventCheatCommands: anticheat1,
+                                        preventCheatButtons: anticheat2,
                                         unlockTime: unlock,
                                     };
                                     DOGSdata.deviousPadlock.itemGroups[Group] = value;
