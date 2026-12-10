@@ -104,6 +104,10 @@ All else I might not have included.
 
 Changes for future version
 
+* Improved the forced effects (blindness level, blur mode, hearing mode) - Thanks to TheSecretCoder!
+  - These features use now modSDK hooks, so compatibility with other mods is enhanced
+  - The settings are now preserved even after a full relog
+  - Value 0 is used in the GUI to disable in real time the feature (no more need to make a full relog)
 * Improved the boost and weaken commands:
   - The current existing state before using them is now taken in account
   - They can be used several times to boost (+5) or weaken (-5) all skills, but there will be no any UBC message if you use them when the limit (+10 or -10) is already reached for all skills
