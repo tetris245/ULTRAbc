@@ -104,10 +104,12 @@ All else I might not have included.
 
 Changes for future version
 
-* Improved the forced effects (blindness level, blur mode, hearing mode) - Thanks to TheSecretCoder!
+* Improved the forced effects (blindness level, blur mode, hearing mode) and the unrestrict modes (soft, total)- Thanks to TheSecretCoder!
   - These features use now modSDK hooks, so compatibility with other mods is enhanced (also no more BCX warning message)
   - The settings are now preserved even after a full relog
   - Value 0 is used in the GUI to disable in real time the feature (no more need to make a full relog)
+  - The no-escape mode still cancels the unrestrict total mode but keeps enabled the unrestrict soft mode
+  - The unrestrict soft mode is no more available in the GUI when you have selected the unrestrict total mode (that includes all features of the unrestrict soft mode)
 * Improved the boost and weaken commands:
   - The current existing state before using them is now taken in account
   - They can be used several times to boost (+5) or weaken (-5) all skills, but there will be no any UBC message when the limit (+10 or -10) is already reached for all skills
