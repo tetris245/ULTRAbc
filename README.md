@@ -104,10 +104,9 @@ All else I might not have included.
 
 Changes for future version
 
-* Improved the forced effects (blindness level, blur mode, hearing mode) and the unrestrict modes (soft, total)- Thanks to TheSecretCoder!
+* Improved the forced effects (blindness level, blur mode, hearing mode) and the unrestrict modes (soft, total) - Thanks to TheSecretCoder!
   - These features use now modSDK hooks, so compatibility with other mods is enhanced (also no more BCX warning message)
-  - The settings are now preserved even after a full relog
-  - Value 0 is used in the GUI to disable in real time the feature (no more need to make a full relog)
+  - The settings are now preserved even after a full relog, value 0 is used in the GUI to disable in real time the feature (a full relog is no more needed)
   - The no-escape mode still cancels the unrestrict total mode but keeps enabled the unrestrict soft mode
   - The unrestrict soft mode is no more available in the GUI when you have selected the unrestrict total mode (that includes all features of the unrestrict soft mode)
 * Improved the boost and weaken commands:
@@ -116,7 +115,7 @@ Changes for future version
 * Updated the lock and setdevious commands (they can used now only with the new devious locks - see https://github.com/AdyaAagni/Devious-Obligate-Great-Stuff)
 * Optimised and updated the alphabetical list for BC General settings
 * Fixed the mapfog command and the full vision/hearing features in maps (were broken by changes in BC code)
-* Fixed the easy struggle/lockpicking feature in Unrestrict Total mode (was broken since a long time - Thanks to TheSecretCoder!)
+* Fixed the fast struggle/lockpicking feature in Unrestrict Total mode (was broken since a long time - Thanks to TheSecretCoder!)
 
 
 
