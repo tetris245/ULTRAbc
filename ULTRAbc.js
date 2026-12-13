@@ -1412,6 +1412,8 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             "notalk": notalk,
             "reaction": reaction,
             "unrestrict": unrestrict,
+			"usoft": usoft,
+			"utotal": utotal,
             "allcolor": Allcolor,
             "clothes": Clothes,
             "invisible": Invisible,
@@ -1624,6 +1626,12 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 ini = 1;
                 UBCsettings();
                 FBCsettings();
+				if (utotal == true) usoft = true;
+                if ((usoft == true) && (unrestrict == 0)) softUnrestrict();
+                if ((usoft == false) && (unrestrict != 0)) nosoftUnrestrict();
+                if ((utotal == true) && (unrestrict != 2)) totalUnrestrict();
+                if ((utotal == false) && (unrestrict == 2)) nototalUnrestrict();
+                installPlayerHooks(); 
                 runUBC();
             } catch (err) {
                 console.log(err);
@@ -2472,6 +2480,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                     if (foundElement) i = menuElements[UBCPreferenceSubscreen].length;
                     if (Player.UBC.ubcSettings.talkMoan == false) Player.UBC.ubcSettings.whisperMoan = false;
                     if (Player.UBC.ubcSettings.vibeMoan == false) Player.UBC.ubcSettings.xvibeMoan = false;
+					if (Player.UBC.ubcSettings.utotal == true) Player.UBC.ubcSettings.usoft = true;
                 }
             }
 
@@ -2642,8 +2651,11 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 if (profile == 10) profileName = "wolf";
                 if (st == 0) StutterOn = false;
                 if (st > 0) StutterOn = true;
+                if (utotal == true) usoft = true;
                 if ((usoft == true) && (unrestrict == 0)) softUnrestrict();
+                if ((usoft == false) && (unrestrict != 0)) nosoftUnrestrict();
                 if ((utotal == true) && (unrestrict != 2)) totalUnrestrict();
+                if ((utotal == false) && (unrestrict == 2)) nototalUnrestrict();
                 silentMode();
                 M_MOANER_saveControls();
                 if (afkinfo == true) {
@@ -2688,14 +2700,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
 				DOGSsettings();
                 if ((noescape == true) && (unrestrict == 2)) {
                     Player.UBC.ubcSettings.utotal = false;
-                    Player.CanInteract = function() {
-                        return !this.HasEffect("Block");
-                    };
-                    Player.CanTalk = function() {
-                        const GagEffect = SpeechTransformGagGarbleIntensity(this);
-                        return (GagEffect <= 0);
-                    };
-                    unrestrict = 0;
+                    nototalUnrestrict();
                     M_MOANER_saveControls();
                 }
                 if (Wardrobe != {}) {
@@ -3237,7 +3242,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                     UBCT("WhenSilentModeIsEnabledYouCan"), "!Player.UBC.ubcSettings.silent", 150
                 );
                 addMenuCheckbox(64, 64, UBCT("EnableUnrestrictSoftMode"), "usoft",
-                    UBCT("EffectsOfThisModeAlsoAvailable"), false, 150
+                    UBCT("EffectsOfThisModeAlsoAvailable"), "Player.UBC.ubcSettings.utotal", 150
                 );
                 addMenuCheckbox(64, 64, UBCT("EnableUnrestrictTotalMode"), "utotal",
                     UBCT("BesidesAllUnrestrictSoftEffects"), "Player.UBC.ubcSettings.noescape", 150
@@ -8613,14 +8618,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                             });
                             if (unrestrict == 2) {
                                 Player.UBC.ubcSettings.utotal = false;
-                                unrestrict = 0;
-                                Player.CanInteract = function() {
-                                    return !this.HasEffect("Block");
-                                };
-                                Player.CanTalk = function() {
-                                    const GagEffect = SpeechTransformGagGarbleIntensity(this);
-                                    return (GagEffect <= 0);
-                                };
+								nototalUnrestrict();             
                             }
                         } else {
                             Player.UBC.ubcSettings.noescape = false;
@@ -9713,40 +9711,77 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
     function installPlayerHooks() {
         if (playerHooksInstalled) return;
         playerHooksInstalled = true;
+
+        const total = (name, value) => modApi.hookFunction(name, 10, (args, next) => (unrestrict == 2) ? value : next(args));
+        total("Player.CanInteract", true);
+        total("Player.CanTalk", true);
+        total("Player.CanChangeOwnClothes", true); 
+        total("Player.IsPlugged", false);
+        total("Player.IsVulvaChaste", false);
+        modApi.hookFunction("DialogHasKey", 10, (args, next) => {
+            if (unrestrict != 2) return next(args);
+            const [C] = args;
+            if (C.IsPlayer()) return true;
+            if (C.OnlineSharedSettings.UBC == undefined) return false;
+            if (!C.OnlineSharedSettings.Uwall) return true;
+            return (C.OnlineSharedSettings.Ulist != undefined) && C.OnlineSharedSettings.Ulist.includes(Player.MemberNumber);
+        });
+
+        modApi.hookFunction("InventoryGroupIsBlocked", 10, (args, next) => (unrestrict >= 1) ? false : next(args));
+
         modApi.hookFunction("Player.GetBlindLevel", 10, (args, next) => ((blindness > 0) && (blindness < 5)) ? blindLevels[blindness - 1]() : next(args));
         modApi.hookFunction("Player.GetBlurLevel", 10, (args, next) => ((blurmode > 0) && (blurmode < 6)) ? blurLevels[blurmode - 1]() : next(args));
         modApi.hookFunction("Player.GetDeafLevel", 10, (args, next) => ((hearing > 0) && (hearing < 7)) ? deafLevels[hearing - 1]() : next(args));
     }
-	
+
+    function nosoftUnrestrict() {
+        unrestrict = 0;
+        Player.GameplaySettings.BlindDisableExamine = true;  
+        const itemsToDelete = [
+	    ["BountySuitcase", "ItemMisc"],
+	    ["BountySuitcaseEmpty", "ItemMisc"],
+	    ["ClubSlaveCollar", "ItemNeck"],
+	    ["FourLimbsShackles", "ItemArms"],
+	    ["MilkCan", "ItemDevices"],
+	    ["SlaveCollar", "ItemNeck"],
+	    ["WaterCell", "ItemDevices"],
+	    ["WoodenMaidTray", "ItemMisc"],
+	    ["WoodenMaidTrayFull", "ItemMisc"],
+	    ["WoodenPaddle", "ItemMisc"],
+        ];
+        for (const [name, group] of itemsToDelete) {
+	    InventoryDelete(Player, name, group, false);
+        }
+        ServerPlayerInventorySync();
+    }
+
+    function nototalUnrestrict() {
+        unrestrict = 1;
+    }
+
     function softUnrestrict() {
         unrestrict = 1;
-        InventoryGroupIsBlocked = function(C, GroupName) {
-            return false;
-        }
         Player.GameplaySettings.BlindDisableExamine = false;
-        Asset.forEach(e => {
-            if (e.Value < 0) e.Value = 1;
-        });
-        InventoryAdd(Player, "BountySuitcase", "ItemMisc");
-        InventoryAdd(Player, "BountySuitcaseEmpty", "ItemMisc");
-        InventoryAdd(Player, "ClubSlaveCollar", "ItemNeck");
-        InventoryAdd(Player, "FourLimbsShackles", "ItemArms");
-        InventoryAdd(Player, "MilkCan", "ItemDevices");
-        InventoryAdd(Player, "SlaveCollar", "ItemNeck");
-        InventoryAdd(Player, "WaterCell", "ItemDevices");
-        InventoryAdd(Player, "WoodenMaidTray", "ItemMisc");
-        InventoryAdd(Player, "WoodenMaidTrayFull", "ItemMisc");
-        InventoryAdd(Player, "WoodenPaddle", "ItemMisc");
+        const itemsToAdd = [
+	    ["BountySuitcase", "ItemMisc"],
+	    ["BountySuitcaseEmpty", "ItemMisc"],
+	    ["ClubSlaveCollar", "ItemNeck"],
+	    ["FourLimbsShackles", "ItemArms"],
+	    ["MilkCan", "ItemDevices"],
+	    ["SlaveCollar", "ItemNeck"],
+	    ["WaterCell", "ItemDevices"],
+	    ["WoodenMaidTray", "ItemMisc"],
+	    ["WoodenMaidTrayFull", "ItemMisc"],
+	    ["WoodenPaddle", "ItemMisc"],
+        ];
+        for (const [name, group] of itemsToAdd) {
+	    InventoryAdd(Player, name, group, false);
+        }
+        ServerPlayerInventorySync();
         Player.Inventory.forEach(item => item.Asset.Enable = true);
     }
 
-	//Struggle for Unrestrict Total mode
-    //Removing, struggling out of, swapping and lockpicking an item succeed at once.
-    //Every minigame starts here and is ended by its own draw handler, which hands a successful result to
-    //DialogStruggleStop once the progress reaches 100 (or the lockpick success timer has passed).
-    //Marking the minigame as already won keeps BC's own handling of the result: the item change,
-    //the chat message and the return to the item menu. Applying an item to an empty slot is unchanged.
-    //No skill experience is given for these instant wins.
+    //Struggle for Unrestrict Total mode
     modApi.hookFunction('StruggleMinigameStart', 4, (args, next) => {
         const ret = next(args);
         const [, MiniGame, PrevItem] = args;
@@ -9765,48 +9800,8 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
 
     function totalUnrestrict() {
         softUnrestrict();
-        unrestrict = 2;
-        Player.CanInteract = function() {
-            return true;
-        }
-        Player.CanTalk = function() {
-            return true;
-        }
-        Player.IsPlugged = function() {
-            return false;
-        }
-        Player.IsVulvaChaste = function() {
-            return false;
-        }
-        Player.CanChange = function() {
-            return true;
-        }
-        InventoryGroupIsBlocked = function(C, GroupName) {
-            return false;
-        }
-        DialogHasKey = function(C, Item) {
-            if (C.IsPlayer()) {
-                return true;
-            } else {
-                if (C.OnlineSharedSettings.UBC == undefined) {
-                    return false;
-                } else {
-                    if (C.OnlineSharedSettings.Uwall) {
-                        if (C.OnlineSharedSettings.Ulist == undefined) {
-                            return false;
-                        } else {
-                            if (C.OnlineSharedSettings.Ulist.includes(Player.MemberNumber)) {
-                                return true;
-                            } else {
-                                return false;
-                            }
-                        }
-                    } else {
-                        return true;
-                    }
-                }
-            }
-        }
+        usoft = true;
+        unrestrict = 2;   
     }
 
     //Vision
