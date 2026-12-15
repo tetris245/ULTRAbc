@@ -13987,7 +13987,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                     MBSwhdata.FortuneWheelItemSets.forEach((item, i) => {
                         if (item != null) {
                             found = true;
-                            ChatRoomSendLocal(i + " - " + item.name);
+                            ChatRoomSendLocal(i + " - " + ChatRoomHTMLEntities(item.name));
                         }
                     });
                 }
