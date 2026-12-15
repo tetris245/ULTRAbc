@@ -1931,7 +1931,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
 	        "OfflineLockedRestrained",
 	        "ForceFullHeight",
 	        "ItemsAffectExpressions",
-	        "DisablePickingLocksOnS elf",
+	        "DisablePickingLocksOnSelf",
 	        "DisableAutoMaid",
 	        "ShowNameInTitle",
         ];
