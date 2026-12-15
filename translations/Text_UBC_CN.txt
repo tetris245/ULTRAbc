@@ -304,8 +304,8 @@ Willpower (0-10):
 意志（0-10）:
 Input a number between 0 and 10 to set your Willpower skill level!
 输入 0 到 10 之间的数字来设置你的意志技能等级！
-This mode disables FREE/OUT buttons and hotkeys, and prevents many commands on yourself: boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. If this mode is enabled, it can't be disabled when you are bound. If you are in unrestrict total mode when enabling this option, the special goddess mode will be automatically disabled.
-此模式会禁用 FREE/OUT 按钮和快捷键，并阻止许多对自己使用的命令：boost、leave (BCAR)、quit、safeworditem、safewordspecific (BCAR)、slowleave、solidity（如果值 < 20）、totalrelease、unlock、untie。如果启用了此模式，当你被束缚时无法禁用它。如果你在启用此选项时处于完全解除限制模式，特殊女神模式将自动禁用。
+This mode disables FREE/OUT buttons and hotkeys, and prevents many commands on yourself: boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. If this mode is enabled, it can't be disabled when you are bound. If you are in unrestrict total mode when enabling this option, the special goddess mode will be automatically disabled. However, the features corresponding to unrestrict soft will stay enabled.
+此模式会禁用 FREE/OUT 按钮和快捷键，并阻止许多对自己使用的命令：boost、leave (BCAR)、quit、safeworditem、safewordspecific (BCAR)、slowleave、solidity（如果值 < 20）、totalrelease、unlock、untie。如果启用了此模式，当你被束缚时无法禁用它。如果你在启用此选项时处于完全解除限制模式，特殊女神模式将自动禁用。不过，与无限制软模式对应的功能仍将保持启用状态。
 Enable no-escape mode:
 启用禁止逃脱模式：
 Force no-escape mode with devious locks:
@@ -322,12 +322,12 @@ When silent mode is enabled, you can decide to also use the BC safeword without 
 当静默模式启用时，你可以决定在聊天中也不显示 BC 安全词的消息！当然只有在启用安全词时才有用！
 Enable unrestrict soft mode:
 启用软性解除限制模式：
-Effects of this mode (also available in unrestrict total mode) : hidden items added to your inventory, access to items covered by other items, use of items such as suitcase, wooden maid tray or paddle on yourself or other players in this mode, and examine feature preserved when you are blind, but not in Total sensory deprivation. It does not remove the conditions to use assets. You will need to make a full relog to leave this mode (if you uncheck the box, it will have no any effect).
-此模式的效果（在完全解除限制模式中也可用）：隐藏物品添加到你的库存中，访问被其他物品覆盖的物品，对自己或其他处于此模式的玩家使用手提箱、木制女仆托盘或桨等物品，以及当你失明但非完全感觉剥夺时保留检查功能。它不会移除使用资产的条件。你需要完全重新登录才能离开此模式（如果你取消勾选框，将不会产生任何效果）。
+Effects of this mode (also available in unrestrict total mode) : hidden items added to your inventory, access to items covered by other items, use of items such as suitcase, wooden maid tray or paddle on yourself or other players in this mode, and examine feature preserved when you are blind, but not in Total sensory deprivation. It does not remove the conditions to use assets. This mode can't be selected if you are in unrestrict total mode.
+此模式的效果（在完全解除限制模式中也可用）：隐藏物品添加到你的库存中，访问被其他物品覆盖的物品，对自己或其他处于此模式的玩家使用手提箱、木制女仆托盘或桨等物品，以及当你失明但非完全感觉剥夺时保留检查功能。若您处于无限制总模式下，则无法选择此模式。
 Enable unrestrict total mode:
 启用完全解除限制模式：
-Besides all unrestrict soft effects, this goddess mode allows to be domme and submissive at the same time, even if you are bound.  One of its effects (simulation that you have the appropriate keys) can be blocked by Uwall and allowed by Ulist. This mode is not available if you are in no-escape mode. It can trigger a BCX warning. Just ignore it (close the breaking message)! You will need to make a full relog to leave this special mode (if you uncheck the box, it will have no any effect).
-除了所有软性解除限制效果外，此女神模式允许同时成为支配者和服从者，即使你被束缚。其中一个效果（模拟你有适当的钥匙）可能被 Uwall 阻止并被 Ulist 允许。如果你处于禁止逃脱模式，则此模式不可用。它可能触发 BCX 警告。忽略它即可（关闭突破消息）！你需要完全重新登录才能离开此特殊模式（如果你取消勾选框，将不会产生任何效果）。
+Besides all unrestrict soft effects, this goddess mode allows to be domme and submissive at the same time, even if you are bound.  One of its effects (simulation that you have the appropriate keys) can be blocked by Uwall and allowed by Ulist. This mode is not available if you are in no-escape mode. 
+除了所有软性解除限制效果外，此女神模式允许同时成为支配者和服从者，即使你被束缚。其中一个效果（模拟你有适当的钥匙）可能被 Uwall 阻止并被 Ulist 允许。如果你处于禁止逃脱模式，则此模式不可用。
 Animal talk/whisper mode (0-9):
 动物说话/耳语模式（0-9）:
 Input a number between 0 and 9 to select one of these forced 'permanent' animal talk or whisper modes: 0 Human - 1 Bunny - 2 Cow - 3 Fox  - 4 Kitty - 5 Mouse - 6 Pig - 7 Pony - 8 Puppy - 9 Wolfy. If you want to only once talk in a specific talk mode, use the /atalk command after having selected here 0 (human talk).
@@ -344,10 +344,10 @@ Forced gagtalk/whisper (0-11):
 强制口塞说话/耳语（0-11）:
 Input a number between 0 and 11 to select a 'permanent' forced level: 0 Disabled feature - 1 Almost no gag - 2 Very light gag - 3 Light gag - 4 Easy gag - 5 Normal gag - 6 Medium gag - 7 Heavy gag - 8 Better heavy gag - 9 Very heavy gag - 10 Total gag - 11 Baby talk. If you are really gagged, your choice can only increase the effect, not decrease it. To only once gagtalk, use the /gtalk command. To talk only once like a baby, use /btalk. See also the RGL button.
 输入 0 到 11 之间的数字来选择一个'永久'强制等级：0 禁用功能 - 1 几乎无口塞 - 2 非常轻度口塞 - 3 轻度口塞 - 4 简单口塞 - 5 普通口塞 - 6 中等口塞 - 7 重度口塞 - 8 更重口塞 - 9 非常重度口塞 - 10 完全口塞 - 11 婴儿语。如果你真的被口塞住，你的选择只能增加效果，不能减少它。要暂时使用口塞说话，使用 /gtalk 命令。要暂时像婴儿一样说话，使用 /btalk。另见 RGL 按钮。
-Forced hearing mode (1-6):
-强制听觉模式（1-6）:
-Input a number between 1 and 6 to select one of these forced 'permanent' hearing modes, ignoring your real state: 1 No deafness - 2 Light deafness -  3 Normal deafness - 4 Heavy deafness  - 5 Very heavy deafness - 6 Total deafness. Note that you will need to make a full relog to leave this special mode (if you input 0, it will have no any effect). This mode can trigger a BCX warning. Just ignore it (close the breaking message)!
-输入 1 到 6 之间的数字来选择以下强制的'永久'听觉模式之一，忽略你的实际状态：1 无耳聋 - 2 轻度耳聋 - 3 普通耳聋 - 4 重度耳聋 - 5 非常重度耳聋 - 6 完全耳聋。注意你需要完全重新登录才能离开此特殊模式（如果输入 0，将不会产生任何效果）。此模式可能触发 BCX 警告。忽略它即可（关闭突破消息）！
+Forced hearing mode (0-6):
+强制听觉模式（0-6）:
+Input a number between 1 and 6 to select one of these forced 'permanent' hearing modes, ignoring your real state: 1 No deafness - 2 Light deafness -  3 Normal deafness - 4 Heavy deafness  - 5 Very heavy deafness - 6 Total deafness. Value 0 disables this forced mode.
+输入 1 到 6 之间的数字来选择以下强制的'永久'听觉模式之一，忽略你的实际状态：1 无耳聋 - 2 轻度耳聋 - 3 普通耳聋 - 4 重度耳聋 - 5 非常重度耳聋 - 6 完全耳聋。设为 0 可禁用此强制模式。
 Forced stuttering level (0-4):
 强制结巴等级（0-4）:
 Input a number between 0 and 4 to select one of these forced 'permanent' stuttering levels to talk or whisper: 0 No stuttering - 1 Light stuttering - 2 Normal stuttering - 3 Heavy stuttering  - 4 Total stuttering. Note that if you are vibed, your choice can only increase the effect, not decrease it. If you want to only once talk with a specific stuttering level, use the /stalk command after having selected here 0 (no stuttering).
@@ -360,14 +360,14 @@ By default, BC adds messages and pink effect when you are very aroused and will 
 默认情况下，当你非常兴奋并可能达到高潮时，BC 会添加消息和粉色效果。如果你不喜欢这样，这个 UBC 设置会让你满意！注意：当检测到 LSCG Splatter 功能启用时不可用。
 Disable BC pinky arousal overlay:
 禁用 BC 粉色兴奋覆盖层：
-Forced blindness mode (1-4):
-强制失明模式（1-4）:
-Input a number between 1 and 4 to select one of these forced 'permanent' blindness modes, ignoring your real state: 1 No blindness - 2 Light blindness -  3 Normal blindness - 4 Heavy blindness. Note that you will need to make a full relog to leave this special mode (if you input 0, it will have no any effect). This mode can trigger a BCX warning. Just ignore it (close the breaking message)!
-输入 1 到 4 之间的数字来选择以下强制的'永久'失明模式之一，忽略你的实际状态：1 无失明 - 2 轻度失明 - 3 普通失明 - 4 重度失明。注意你需要完全重新登录才能离开此特殊模式（如果输入 0，将不会产生任何效果）。此模式可能触发 BCX 警告。忽略它即可（关闭突破消息）！
-Forced blurry vision (1-5):
-强制模糊视觉（1-5）:
-Input a number between 1 and 5 to select one of these forced 'permanent' blurry vision modes, ignoring your real state: 1 No blurry vision - 2 Light blurry vision -  3 Normal blurry vision - 4 Heavy blurry version - 5 Total blurry vision. Note that you will need to make a full relog to leave this special mode (if you input 0, it will have no any effect). This mode can trigger a BCX warning. Just ignore it (close the breaking message)!
-输入 1 到 5 之间的数字来选择以下强制的'永久'模糊视觉模式之一，忽略你的实际状态：1 无模糊视觉 - 2 轻度模糊视觉 - 3 普通模糊视觉 - 4 重度模糊视觉 - 5 完全模糊视觉。注意你需要完全重新登录才能离开此特殊模式（如果输入 0，将不会产生任何效果）。此模式可能触发 BCX 警告。忽略它即可（关闭突破消息）！
+Forced blindness mode (0-4):
+强制失明模式（0-4）:
+Input a number between 1 and 4 to select one of these forced 'permanent' blindness modes, ignoring your real state: 1 No blindness - 2 Light blindness -  3 Normal blindness - 4 Heavy blindness. Value 0 disables this forced mode.
+输入 1 到 4 之间的数字来选择以下强制的'永久'失明模式之一，忽略你的实际状态：1 无失明 - 2 轻度失明 - 3 普通失明 - 4 重度失明。设为 0 可禁用此强制模式。
+Forced blurry vision (0-5):
+强制模糊视觉（0-5）:
+Input a number between 1 and 5 to select one of these forced 'permanent' blurry vision modes, ignoring your real state: 1 No blurry vision - 2 Light blurry vision -  3 Normal blurry vision - 4 Heavy blurry version - 5 Total blurry vision. Value 0 disables this forced mode.
+输入 1 到 5 之间的数字来选择以下强制的'永久'模糊视觉模式之一，忽略你的实际状态：1 无模糊视觉 - 2 轻度模糊视觉 - 3 普通模糊视觉 - 4 重度模糊视觉 - 5 完全模糊视觉。设为 0 可禁用此强制模式。
 Fully disable all UBC tint settings:
 完全禁用所有 UBC 色调设置：
 If you check this setting, all UBC tint settings (level, color, MBS) will be fully disabled. However, a full relog is required to restore the original or themed colors on the MBS screens.
@@ -1210,8 +1210,8 @@ Magical lasers put {tgpname} in random underwear.
 魔法激光让 {tgpname} 穿上随机的内衣。
 (target) (locktype): removes all locks or only a specified type of lock on specified target.
 （目标）（锁类型）：移除指定目标上的所有锁或仅移除指定类型的锁。
-The unlock command:\n<b>/unlock</b> (target) (locktype).\nThe target always needs to be specified.\nAll locks of any type will be removed if you don't specify the lock type.\n \nThe lock types:\n1 Metal (default if wrong value entered) - 2 Exclusive\n3 Intricate - 4 High Security - 5 Pandora\n6 Mistress - 7 Lover - 8 Owner - 9 Five Minutes\n10 Combination - 11 Safeword - 12 Password\n13 Mistress Timer - 14 Lover Timer - 15 Owner Timer\n16 Timer Password - 17 Family - 18 Lewd Crest\n19 Devious - 20 Heart \n21 Best Friend - 22 BF Timer\nLocks 19 and 20 can be removed by everybody only if players use a modified version of the DOGS or AFC mod.
-unlock 命令：\n<b>/unlock</b> （目标）（锁类型）。\n必须始终指定目标。\n如果不指定锁类型，将移除所有类型的锁。\n \n锁类型：\n1 金属（默认，如果输入错误值）- 2 专属\n3 复杂 - 4 高安全性 - 5 潘多拉\n6 女主人 - 7 爱人 - 8 主人 - 9 五分钟\n10 组合 - 11 安全词 - 12 密码\n13 女主人计时器 - 14 爱人计时器 - 15 主人计时器\n16 计时器密码 - 17 家族 - 18 淫纹\n19 邪恶 - 20 心\n21 好友 - 22 好友计时器\n锁 19 和 20 仅在使用修改版本的 DOGS 或 AFC 模组时才能移除。
+The unlock command:\n<b>/unlock</b> (target) (locktype).\nThe target always needs to be specified.\nAll locks of any type will be removed if you don't specify the lock type.\n \nThe lock types:\n1 Metal (default if wrong value entered) - 2 Exclusive\n3 Intricate - 4 High Security - 5 Pandora\n6 Mistress - 7 Lover - 8 Owner - 9 Five Minutes\n10 Combination - 11 Safeword - 12 Password\n13 Mistress Timer - 14 Lover Timer - 15 Owner Timer\n16 Timer Password - 17 Family - 18 Lewd Crest\n19 Devious (fully registered) - 20 Heart \n21 Best Friend - 22 BF Timer\nLocks 19 and 20 can be removed by everybody only if players use a modified version of the DOGS or AFC mod.
+unlock 命令：\n<b>/unlock</b> （目标）（锁类型）。\n必须始终指定目标。\n如果不指定锁类型，将移除所有类型的锁。\n \n锁类型：\n1 金属（默认，如果输入错误值）- 2 专属\n3 复杂 - 4 高安全性 - 5 潘多拉\n6 女主人 - 7 爱人 - 8 主人 - 9 五分钟\n10 组合 - 11 安全词 - 12 密码\n13 女主人计时器 - 14 爱人计时器 - 15 主人计时器\n16 计时器密码 - 17 家族 - 18 淫纹\n19 邪恶 （已完成注册）- 20 心\n21 好友 - 22 好友计时器\n锁 19 和 20 仅在使用修改版本的 DOGS 或 AFC 模组时才能移除。
 Magical lasers make disappear locks on {tgpname}'s body.
 魔法激光使{tgpname}身上的锁消失。
 (target): removes all bindings.
