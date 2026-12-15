@@ -4931,32 +4931,27 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
 
     modApi.hookFunction('InformationSheetOwnership', 4, (args, next) => {
         C = InformationSheetSelection;
-        if (C.OnlineSharedSettings != undefined) {
-            if (C.OnlineSharedSettings.UBCShared != undefined) {
-                if (C.OnlineSharedSettings.UBCShared.cowner1 != undefined) {
-                    if (C.OnlineSharedSettings.UBCShared.cowner1 != "") {
-                        const stageText = "Collared by";
-                        const ownerNumber = C.OnlineSharedSettings.UBCShared.cowner2;
-                        const since = C.OnlineSharedSettings.UBCShared.cowner3;
-                        return ElementCreate({
-		                    tag: "div",
-		                    classList: ["information-sheet-ownership"],
-		                    children: [
-			                    {
-				                    tag: "p",
-				                    classList: ["information-sheet-owner"],
-				                    children: [
-					                    stageText,
-					                    C.OnlineSharedSettings.UBCShared.cowner1,
-					                    " (" + ownerNumber.toString() + ")",
-				                    ],
-			                    }, 
-			                    TextGet("For"), " " + since + " days",
-		                    ],
-	                    });
-                    }
-                }
-            }
+        const { cowner1, cowner2, cowner3 } = C.OnlineSharedSettings?.UBCShared ?? {};
+        const ownerNumber = CommonParseInt(cowner2);
+        const since = CommonParseInt(cowner3);
+        if (typeof cowner1 === "string" && CommonIsNonNegativeInteger(ownerNumber) && CommonIsNonNegativeInteger(since)) {
+            const stageText = "Collared by";
+            return ElementCreate({
+                tag: "div",
+                classList: ["information-sheet-ownership"],
+                children: [
+                    {
+                        tag: "p",
+                        classList: ["information-sheet-owner"],
+                        children: [
+                            stageText,
+                            C.OnlineSharedSettings.UBCShared.cowner1,
+                            " (" + ownerNumber.toString() + ")",
+                        ],
+                    }, 
+                    TextGet("For"), " " + since + " days",
+                ],
+            });
         }
         return next(args);
     });
