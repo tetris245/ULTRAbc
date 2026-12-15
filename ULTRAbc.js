@@ -4934,7 +4934,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         const { cowner1, cowner2, cowner3 } = C.OnlineSharedSettings?.UBCShared ?? {};
         const ownerNumber = CommonParseInt(cowner2);
         const since = CommonParseInt(cowner3);
-        if (typeof cowner1 === "string" && CommonIsNonNegativeInteger(ownerNumber) && CommonIsNonNegativeInteger(since)) {
+        if (typeof cowner1 === "string" && cowner1 !== "" && CommonIsNonNegativeInteger(ownerNumber) && CommonIsNonNegativeInteger(since)) {
             const stageText = "Collared by";
             return ElementCreate({
                 tag: "div",
