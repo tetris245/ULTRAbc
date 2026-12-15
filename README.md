@@ -106,7 +106,7 @@ Changes for future version
 
 * Improved the forced effects (blindness level, blur mode, hearing mode) and the unrestrict modes (soft, total) - Thanks to TheSecretCoder!
   - These features use now modSDK hooks, so compatibility with other mods is enhanced (also no more BCX warning message)
-  - The settings are now preserved even after a full relog, value 0 is used in the GUI to disable in real time the feature (a full relog is no more needed)
+  - The settings are now preserved even after a full relog, value 0 is used in the GUI to disable in real time the forced effects (a full relog is no more needed)
   - The no-escape mode still cancels the unrestrict total mode but keeps enabled the unrestrict soft mode
   - The unrestrict soft mode is no more available in the GUI when you have selected the unrestrict total mode (that includes all features of the unrestrict soft mode)
 * Improved the boost and weaken commands:
