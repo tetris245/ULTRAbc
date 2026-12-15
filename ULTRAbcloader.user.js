@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name ULTRAbc
 // @namespace https://www.bondageprojects.com/
-// @version 6.5
+// @version 6.6
 // @description Everything you'll ever need for BC
 // @author Nemesea
 // @match https://*.bondageprojects.elementfx.com/R*/*
