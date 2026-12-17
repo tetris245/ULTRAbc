@@ -4,7 +4,7 @@ ULTRA Bondage Club by Nemesea - Add-on for Ben987's BondageClub game
 
 ULTRAbc is a modSDK version of QAM, providing better compatibility with other add-ons, especially BCX and WCE.
 
-Most recent version: 6.5
+Most recent version: 6.6
 
 Check the Wiki for more info: https://github.com/tetris245/ULTRAbc/wiki
 
@@ -43,7 +43,7 @@ https://tetris245.github.io/ultrabc.github.io/ULTRAbcbookmark.js
 <br>
 
 **Alternative methode for Google Chrome, Microsoft Edge, similar browsers** (Will not work with Asian server)
-1. Download the ULTRAbc-version6.5.zip file on the Releases page   
+1. Download the ULTRAbc-version6.6.zip file on the Releases page   
 2. Depending on browser, the .zip might have to be extracted. Some browsers accept a .zip, most browsers require a folder.
 3. Go to browser extensions. Enable developer mode.
 4. Load as Unpacked. Done. If the file can't be seen, see step 2.
@@ -92,7 +92,7 @@ Thanks to wwwruomeng for the Chinese translation.
 Thanks to ciber for the Spanish translation.
 
 Thanks for special assistance:
-Shyness, Ada, huzpsb, Lilly, Nikky90506, Tarram1010, harmony, KitKat, Moon, Sin.
+Shyness, Ada, huzpsb, Lilly, Nikky90506, Tarram1010, harmony, KitKat, Moon, Sin, Erin.
 
 Thanks for general assistance:
 Brianna, Better, Miyako, Zeltron, Selina, Estsanatlehi, okatakab, Lera.
@@ -104,18 +104,7 @@ All else I might not have included.
 
 Changes for future version
 
-* Improved the forced effects (blindness level, blur mode, hearing mode) and the unrestrict modes (soft, total) - Thanks to TheSecretCoder!
-  - These features use now modSDK hooks, so compatibility with other mods is enhanced (also no more BCX warning message)
-  - The settings are now preserved even after a full relog, value 0 is used in the GUI to disable in real time the forced effects (a full relog is no more needed)
-  - The no-escape mode still cancels the unrestrict total mode but keeps enabled the unrestrict soft mode
-  - The unrestrict soft mode is no more available in the GUI when you have selected the unrestrict total mode (that includes all features of the unrestrict soft mode)
-* Improved the boost and weaken commands:
-  - The current existing state before using them is now taken in account
-  - They can be used several times to boost (+5) or weaken (-5) all skills, but there will be no any UBC message when the limit (+10 or -10) is already reached for all skills
-* Updated the lock and setdevious commands (they can used now only with the new devious locks - see https://github.com/AdyaAagni/Devious-Obligate-Great-Stuff)
-* Optimised and updated the alphabetical list for BC General settings
-* Fixed the mapfog command and the full vision/hearing features in maps (were broken by changes in BC code)
-* Fixed the fast struggle/lockpicking feature in Unrestrict Total mode (was broken since a long time - Thanks to TheSecretCoder!)
+(...)
 
 
 
