@@ -43,7 +43,7 @@ https://tetris245.github.io/ultrabc.github.io/ULTRAbcbookmark.js
 <br>
 
 **Alternative methode for Google Chrome, Microsoft Edge, similar browsers** (Will not work with Asian server)
-1. Download the ULTRAbc-version6.6.zip file on the Releases page   
+1. Download the ULTRAbc-v6.6.zip file on the Releases page   
 2. Depending on browser, the .zip might have to be extracted. Some browsers accept a .zip, most browsers require a folder.
 3. Go to browser extensions. Enable developer mode.
 4. Load as Unpacked. Done. If the file can't be seen, see step 2.
