@@ -6040,14 +6040,13 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             AltWardrobeLoad();
             return;
         }
-        return next(args);
-    });
-
-    modApi.patchFunction(
-        "WardrobeLoad", {
-            'screen.querySelector(".screen-hgroup")?.appendChild(search);': 'const screenHeader = screen.querySelector(".screen-header"); if (Player.UBC.ubcSettings.nograywr == true) screenHeader.style.backgroundColor = "rgba(0, 0, 0, 0)";screen.querySelector(".screen-hgroup")?.appendChild(search);',
+        const ret = next(args);
+        if (nograywr == true) {
+            const header = ElementWrap(WardrobeID.screen)?.querySelector(".screen-header");
+            if (header) header.style.backgroundColor = "rgba(0, 0, 0, 0)";
         }
-    );
+        return ret;
+    });
 
     modApi.hookFunction('WardrobeResize', 4, async (args, next) => {
         if (altwrobe == true) {
@@ -10842,7 +10841,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         let S = JSON.stringify(App);
         S = LZString.compressToBase64(S);
         CommonClipboardWrite(S, (res) => {
-            if (res.err) {
+            if (res.err()) {
                 ToastManager.error(res.errorAsDOM(TextGet("AppCopyError")));
             } else {
                 ToastManager.success(TextGet("AppCopyDone"));
@@ -10853,9 +10852,9 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
     function WardrobeImportOutfit(slot) {
         if (!Wardrobe.selectedCharacter || slot < 0) return;
         CommonClipboardRead((res) => {
-            if (res.ok && res.value) {
+            if (res.ok()) {
                 CharacterAppearancePaste(Player, res.value, false);
-            } else if (res.err) {
+            } else if (res.err()) {
                 ToastManager.error(res.errorAsDOM(TextGet("AppPasteError")));
             }
         });
