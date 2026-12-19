@@ -5410,6 +5410,58 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         }
     );
 
+    const GRID = "preference-extensions-grid";
+    const MENU = "preference-subscreen-menu";
+    const IDS = ["er-ext-prev", "er-ext-page", "er-ext-next"];
+    let page = 0;
+
+    const hide = (b, hide) => {
+        b.toggleAttribute("hidden", hide);
+        b.style.display = hide ? "none" : "";
+    };
+
+    const perPage = (grid, buttons) => {
+        buttons.forEach((b) => hide(b, true));
+	const cs = getComputedStyle(grid);
+	const tracks = (/** @type {string} */ s) => (s && s !== "none" ? s.trim().split(/\s+/).length : 0);
+        const n = tracks(cs.gridTemplateRows) * tracks(cs.gridTemplateColumns);
+	return n > 0 ? n : 21;
+    };
+
+    const paginate = () => {
+        for (const id of IDS) document.getElementById(id)?.remove();
+					const grid = document.getElementById(GRID);
+					const menu = document.getElementById(MENU);
+					if (!grid || !menu) return;
+					const buttons = /** @type {HTMLElement[]} */ (Array.from(grid.children));
+					const size = perPage(grid, buttons);
+					// Only a grid that runs sideways past its columns needs pages; one that already fits (or scrolls down) is left alone.
+					if (buttons.length <= size || getComputedStyle(grid).gridAutoFlow.indexOf("column") < 0) {
+						buttons.forEach((b) => hide(b, false));
+						return;
+					}
+					const pages = Math.ceil(buttons.length / size);
+					const label = document.createElement("span");
+					const show = (/** @type {number} */ p) => {
+						page = ((p % pages) + pages) % pages;
+						buttons.forEach((b, i) => hide(b, Math.floor(i / size) !== page));
+						label.textContent = `${page + 1}/${pages}`;
+						grid.scrollLeft = 0;
+					};
+					/** @param {string} id @param {string} image @param {string} tip @param {number} step */
+					const arrow = (id, image, tip, step) =>
+						window.ElementButton.Create(id, () => show(page + step), { image, tooltip: tip, tooltipPosition: "bottom" });
+					const prev = arrow(IDS[0], "Icons/Prev.png", "Previous page", -1);
+					const next = arrow(IDS[2], "Icons/Next.png", "Next page", 1);
+					label.id = IDS[1];
+					label.style.cssText = "align-self: center; padding: 0 0.5em; color: black; white-space: nowrap; font-size: 1.2em;";
+					// The menu runs right to left from Exit: this reads "< 1/2 >" then Exit.
+					menu.append(next, label, prev);
+					show(page);
+				};
+
+         
+
     modApi.hookFunction('PreferenceSubscreenExtensionsLoad', 4, async (args, next) => {
         UBCrpsk();
         M_MOANER_saveControls();
@@ -5442,7 +5494,10 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 Player.UBC.ubcSettings.mission = mission;
             }
         }
-        return next(args);
+        const ret = next(args);
+        page = 0;
+        paginate();
+        return ret;
     });
 
     modApi.patchFunction(
