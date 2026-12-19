@@ -104,7 +104,7 @@ All else I might not have included.
 
 Changes for future version
 
-* 
+* Added pagination for the Extensions screen (21 extensions per page) - Based on Proudkiller0015's work with its Extension Repairer mod (https://github.com/Proudkiller0015/extension-repairer)
 
 
 
