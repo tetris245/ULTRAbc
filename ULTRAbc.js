@@ -5410,6 +5410,58 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         }
     );
 
+    const GRID = "preference-extensions-grid";
+    const MENU = "preference-subscreen-menu";
+    const IDS = ["er-ext-prev", "er-ext-page", "er-ext-next"];
+    let page = 0;
+
+    const hide = (b, hide) => {
+        b.toggleAttribute("hidden", hide);
+        b.style.display = hide ? "none" : "";
+    };
+
+    const perPage = (grid, buttons) => {
+        buttons.forEach((b) => hide(b, true));
+	const cs = getComputedStyle(grid);
+	const tracks = (/** @type {string} */ s) => (s && s !== "none" ? s.trim().split(/\s+/).length : 0);
+        const n = tracks(cs.gridTemplateRows) * tracks(cs.gridTemplateColumns);
+	return n > 0 ? n : 21;
+    };
+
+    const paginate = () => {
+        for (const id of IDS) document.getElementById(id)?.remove();
+					const grid = document.getElementById(GRID);
+					const menu = document.getElementById(MENU);
+					if (!grid || !menu) return;
+					const buttons = /** @type {HTMLElement[]} */ (Array.from(grid.children));
+					const size = perPage(grid, buttons);
+					// Only a grid that runs sideways past its columns needs pages; one that already fits (or scrolls down) is left alone.
+					if (buttons.length <= size || getComputedStyle(grid).gridAutoFlow.indexOf("column") < 0) {
+						buttons.forEach((b) => hide(b, false));
+						return;
+					}
+					const pages = Math.ceil(buttons.length / size);
+					const label = document.createElement("span");
+					const show = (/** @type {number} */ p) => {
+						page = ((p % pages) + pages) % pages;
+						buttons.forEach((b, i) => hide(b, Math.floor(i / size) !== page));
+						label.textContent = `${page + 1}/${pages}`;
+						grid.scrollLeft = 0;
+					};
+					/** @param {string} id @param {string} image @param {string} tip @param {number} step */
+					const arrow = (id, image, tip, step) =>
+						window.ElementButton.Create(id, () => show(page + step), { image, tooltip: tip, tooltipPosition: "bottom" });
+					const prev = arrow(IDS[0], "Icons/Prev.png", "Previous page", -1);
+					const next = arrow(IDS[2], "Icons/Next.png", "Next page", 1);
+					label.id = IDS[1];
+					label.style.cssText = "align-self: center; padding: 0 0.5em; color: black; white-space: nowrap; font-size: 1.2em;";
+					// The menu runs right to left from Exit: this reads "< 1/2 >" then Exit.
+					menu.append(next, label, prev);
+					show(page);
+				};
+
+         
+
     modApi.hookFunction('PreferenceSubscreenExtensionsLoad', 4, async (args, next) => {
         UBCrpsk();
         M_MOANER_saveControls();
@@ -5442,7 +5494,10 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 Player.UBC.ubcSettings.mission = mission;
             }
         }
-        return next(args);
+        const ret = next(args);
+        page = 0;
+        paginate();
+        return ret;
     });
 
     modApi.patchFunction(
@@ -5626,443 +5681,10 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         return next(args);
     });
 
-    //Private Room
-    modApi.hookFunction('PrivateClick', 4, (args, next) => {
-        if (MouseIn(0, 900, 49, 49) && LogQuery("RentRoom", "PrivateRoom")) {
-            if (BackgroundsList != undefined) {
-                let name = randomBackgroundName();
-                Player.VisualSettings.PrivateRoomBackground = name;
-                ServerAccountUpdate.QueueData({
-                    VisualSettings: Player.VisualSettings
-                });
-                CommonSetScreen("Room", "Private");
-            }
-        }
-        if (MouseIn(0, 950, 49, 49) && LogQuery("RentRoom", "PrivateRoom")) {
-            Player.VisualSettings.PrivateRoomBackground = "Private";
-            ServerAccountUpdate.QueueData({
-                VisualSettings: Player.VisualSettings
-            });
-            CommonSetScreen("Room", "Private");
-        }
-        return next(args);
-    });
+    
 
-    modApi.patchFunction(
-        "PrivateClick", {
-            'if (MouseIn(1885, PrivateButtonTop(7), 90, 90) && LogQuery("RentRoom", "PrivateRoom")) {': 'let backgrounds = BackgroundsPrivateRoomTagList; if (Player.UBC.ubcSettings.bgall) backgrounds = BackgroundsTagList; if (MouseIn(1885, PrivateButtonTop(7), 90, 90) && LogQuery("RentRoom", "PrivateRoom")) {',
-            'BackgroundSelectionMake(BackgroundsPrivateRoomTagList, MainHallBackground, (Name, setBackground) => {': 'BackgroundSelectionMake(backgrounds, MainHallBackground, (Name, setBackground) => {',
-            'BackgroundSelectionMake(BackgroundsPrivateRoomTagList, PrivateBackground, (Name, setBackground) => {': 'BackgroundSelectionMake(backgrounds, PrivateBackground, (Name, setBackground) => {',
-        }
-    );
-
-    modApi.hookFunction('PrivateRun', 4, async (args, next) => {
-        if (LogQuery("RentRoom", "PrivateRoom")) {
-            DrawButton(0, 900, 49, 49, "", "White", "", UBCT("RandomBackgound"));
-            DrawButton(0, 950, 49, 49, "", "White", "", UBCT("DefaultBackground"));
-            DrawImageResize("Icons/Random.png", 0, 900, 48, 48);
-            DrawImageResize("Icons/Reset.png", 0, 950, 48, 48);
-        }
-        TintsEffect();
-        return next(args);
-    });
-
-    //Shibari
-    modApi.hookFunction('ShibariRun', 4, async (args, next) => {
-        TintsEffect();
-        if (minigame == "shibari") {
-            minigame = "";
-            M_MOANER_saveControls();
-            InventoryRemove(ShibariStudent, "ItemArms");
-            InventoryRemove(ShibariStudent, "ItemFeet");
-            InventoryRemove(ShibariStudent, "ItemLegs");
-            InventoryRemove(ShibariStudent, "ItemMouth");
-            InventoryRemove(ShibariStudent, "ItemTorso");
-        }
-        return next(args);
-    });
-
-    //Stable
-    modApi.hookFunction('StablePlayerTrainingCarrotsEnd', 4, async (args, next) => {
-        if (gamestable) StablePonyEnd();
-        return next(args);
-    });
-
-    modApi.hookFunction('StablePlayerTrainingHurdlesEnd', 4, async (args, next) => {
-        if (gamestable) StablePonyEnd();
-        return next(args);
-    });
-
-    modApi.hookFunction('StableRun', 4, async (args, next) => {
-        TintsEffect();
-        let stablegame = minigame;
-        minigame = "";
-        M_MOANER_saveControls();
-        if (stablegame == "carrot") StableCarrot();
-        if (stablegame == "hurdle") StableHurdle();
-        if (stablegame == "training") StableTraining();
-        if (stablegame == "whippony") StableWhip();
-        return next(args);
-    });
-
-    //Timer Cell
-    modApi.hookFunction('CellClick', 4, (args, next) => {
-        if (CellOpenTimer < CurrentTime) {
-            if (MouseIn(1885, 385, 90, 90) && (CellMinutes > 59)) CellMinutes = CellMinutes + 5;
-        }
-        if (sosbuttons == true) {
-            if ((MouseX >= 0) && (MouseX < 45) && (MouseY >= 45) && (MouseY < 90)) SosClick();
-        }
-        if (outbuttons == true) {
-            if ((MouseX >= 0) && (MouseX < 45) && (MouseY >= 90) && (MouseY < 135)) OutClick();
-        }
-        if (notcbuttons == false) {
-            if ((MouseX >= 1765) && (MouseX < 1855) && (MouseY >= 745) && (MouseY < 835)) {
-                tcname = "Cell";
-                M_MOANER_saveControls();
-                CommonSetScreen("Room", "Cell");
-            }
-            if ((MouseX >= 1885) && (MouseX < 1975) && (MouseY >= 745) && (MouseY < 835)) {
-                if (BackgroundsList != undefined) {
-                    let name = randomBackgroundName();
-                    tcname = name;
-                    M_MOANER_saveControls();
-                    CommonSetScreen("Room", "Cell");
-                }
-            }
-            if ((MouseX >= 1885) && (MouseX < 1975) && (MouseY >= 865) && (MouseY < 955)) {
-                let backgrounds = BackgroundsTagList;
-                BackgroundSelectionMake(backgrounds, "", (Name, setBackground) => {
-                    if (setBackground) {
-                        tcname = Name;
-                        M_MOANER_saveControls();
-                    }
-                    CommonSetScreen("Room", "Cell");
-                });
-            }
-        }
-        return next(args);
-    });
-
-    modApi.hookFunction('CellLoad', 4, async (args, next) => {
-        if (altinfo == true) {
-            AltCellLoad();
-            return;
-        }
-        return next(args);
-    });
-
-    modApi.hookFunction('CellRun', 4, async (args, next) => {
-        if (sosbuttons == true) SosButtons();
-        if (outbuttons == true) OutButtons();
-        if (notcbuttons == false) {
-            DrawButton(1765, 745, 90, 90, "", "White", "Icons/Reset.png", UBCT("DefaultBackground"));
-            DrawButton(1885, 745, 90, 90, "", "White", "Icons/Random.png", UBCT("RandomBackground"));
-            DrawButton(1885, 865, 90, 90, "", "White", "Icons/Explore.png", UBCT("SelectBackground"));
-        }
-        TintsEffect();
-        return next(args);
-    });
-
-    //Vision
-    modApi.hookFunction('AnimationRequestDraw', 4, (args, next) => {
-        if (animstate == 2) return;
-        if (animstate == 1) {
-            if ((CommonTime() - lastAnimationUpdate) < 500) {
-                return;
-            } else {
-                lastAnimationUpdate = CommonTime();
-            }
-        }
-        return next(args);
-    });
-
-    modApi.hookFunction('ArcadeRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('AsylumBedroomRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('AsylumGGTSRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('AsylumTherapyRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('ChatAdminRoomCustomizationRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-	modApi.hookFunction('ChatBlockItemRun', 4, async (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('ChatSelectRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('ChestLockpickRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('ClubCardRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('CollegeCafeteriaRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('CollegeChessRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('CollegeDetentionRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('CollegeEntranceRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('CollegeTeacherRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('CollegeTennisRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('CollegeTheaterRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('CraftingRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('DojoStruggleRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('GamblingRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('GetUpRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('HorseWalkRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('KidnapRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('MagicBattleRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('MagicRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('MagicSchoolEscapeRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('MagicSchoolLaboratoryRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('MaidCleaningRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('MaidDrinksRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('ManagementRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('NurseryRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('OnlineProfileRun', 4, (args, next) => {
-        OnlineProfileBackground = "Sheet";
-        if (ifext == true) OnlineProfileBackground = ifname;
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('PandoraRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('PlatformDialogRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('PlatformIntroRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('PlatformProfileRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('PlatformRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('PlayerAuctionRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('PokerRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('PrisonRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('PuppyWalkerRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('RhythmGameRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('SarahRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('ShopRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('SlaveAuctionRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('SlaveMarketRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('TennisRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('TherapyRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('TitleRun', 4, (args, next) => {
-        TitleBackground = "Sheet";
-        if (ifext == true) TitleBackground = ifname;
-        TintsEffect();
-        return next(args);
-    });
-
-    modApi.hookFunction('WheelFortuneRun', 4, (args, next) => {
-        TintsEffect();
-        return next(args);
-    });
-
-    //Wardrobe
-    modApi.hookFunction('WardrobeCreateOutfitSlots', 4, async (args, next) => {
-        if (altwrobe == true) {
-            AltWardrobe();
-            return;
-        }
-        return next(args);
-    });
-
-    modApi.hookFunction('WardrobeLoad', 4, async (args, next) => {
-        if (altwrobe == true) {
-            AltWardrobeLoad();
-            return;
-        }
-        const ret = next(args);
-        if (nograywr == true) {
-            const header = ElementWrap(WardrobeID.screen)?.querySelector(".screen-header");
-            if (header) header.style.backgroundColor = "rgba(0, 0, 0, 0)";
-        }
-        return ret;
-    });
-
-    modApi.hookFunction('WardrobeResize', 4, async (args, next) => {
-        if (altwrobe == true) {
-            AltWardrobeResize();
-            return;
-        }
-        return next(args);
-    });
-
-    modApi.hookFunction('WardrobeRun', 4, async (args, next) => {
-        if (altwrobe == true) {
-            AltWardrobeRun();
-            return;
-        }
-        return next(args);
-    });
+    
+   
 
     //Other functions
     //Backgrounds
@@ -8764,6 +8386,47 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         morebg();
     }
 
+    //Private Room
+    modApi.hookFunction('PrivateClick', 4, (args, next) => {
+        if (MouseIn(0, 900, 49, 49) && LogQuery("RentRoom", "PrivateRoom")) {
+            if (BackgroundsList != undefined) {
+                let name = randomBackgroundName();
+                Player.VisualSettings.PrivateRoomBackground = name;
+                ServerAccountUpdate.QueueData({
+                    VisualSettings: Player.VisualSettings
+                });
+                CommonSetScreen("Room", "Private");
+            }
+        }
+        if (MouseIn(0, 950, 49, 49) && LogQuery("RentRoom", "PrivateRoom")) {
+            Player.VisualSettings.PrivateRoomBackground = "Private";
+            ServerAccountUpdate.QueueData({
+                VisualSettings: Player.VisualSettings
+            });
+            CommonSetScreen("Room", "Private");
+        }
+        return next(args);
+    });
+
+    modApi.patchFunction(
+        "PrivateClick", {
+            'if (MouseIn(1885, PrivateButtonTop(7), 90, 90) && LogQuery("RentRoom", "PrivateRoom")) {': 'let backgrounds = BackgroundsPrivateRoomTagList; if (Player.UBC.ubcSettings.bgall) backgrounds = BackgroundsTagList; if (MouseIn(1885, PrivateButtonTop(7), 90, 90) && LogQuery("RentRoom", "PrivateRoom")) {',
+            'BackgroundSelectionMake(BackgroundsPrivateRoomTagList, MainHallBackground, (Name, setBackground) => {': 'BackgroundSelectionMake(backgrounds, MainHallBackground, (Name, setBackground) => {',
+            'BackgroundSelectionMake(BackgroundsPrivateRoomTagList, PrivateBackground, (Name, setBackground) => {': 'BackgroundSelectionMake(backgrounds, PrivateBackground, (Name, setBackground) => {',
+        }
+    );
+
+    modApi.hookFunction('PrivateRun', 4, async (args, next) => {
+        if (LogQuery("RentRoom", "PrivateRoom")) {
+            DrawButton(0, 900, 49, 49, "", "White", "", UBCT("RandomBackgound"));
+            DrawButton(0, 950, 49, 49, "", "White", "", UBCT("DefaultBackground"));
+            DrawImageResize("Icons/Random.png", 0, 900, 48, 48);
+            DrawImageResize("Icons/Reset.png", 0, 950, 48, 48);
+        }
+        TintsEffect();
+        return next(args);
+    });
+
     //Room Connections
     function IsMapRoom() {
         if ((ChatRoomData.MapData == null) || (ChatRoomData.MapData.Type == null) || (ChatRoomData.MapData.Type == "Never")) {
@@ -8822,7 +8485,44 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         if (command == "uroom") ChatRoomSendLocal(" ");
     }
 
+    //Shibari
+    modApi.hookFunction('ShibariRun', 4, async (args, next) => {
+        TintsEffect();
+        if (minigame == "shibari") {
+            minigame = "";
+            M_MOANER_saveControls();
+            InventoryRemove(ShibariStudent, "ItemArms");
+            InventoryRemove(ShibariStudent, "ItemFeet");
+            InventoryRemove(ShibariStudent, "ItemLegs");
+            InventoryRemove(ShibariStudent, "ItemMouth");
+            InventoryRemove(ShibariStudent, "ItemTorso");
+        }
+        return next(args);
+    });
+
     //Stable
+    modApi.hookFunction('StablePlayerTrainingCarrotsEnd', 4, async (args, next) => {
+        if (gamestable) StablePonyEnd();
+        return next(args);
+    });
+
+    modApi.hookFunction('StablePlayerTrainingHurdlesEnd', 4, async (args, next) => {
+        if (gamestable) StablePonyEnd();
+        return next(args);
+    });
+
+    modApi.hookFunction('StableRun', 4, async (args, next) => {
+        TintsEffect();
+        let stablegame = minigame;
+        minigame = "";
+        M_MOANER_saveControls();
+        if (stablegame == "carrot") StableCarrot();
+        if (stablegame == "hurdle") StableHurdle();
+        if (stablegame == "training") StableTraining();
+        if (stablegame == "whippony") StableWhip();
+        return next(args);
+    });
+
     async function StableCarrot() {
         await CommonSetScreen("Room", "Stable");
         StableDressPonyStart();
@@ -9243,6 +8943,74 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 Character.Nickname?.toLowerCase() === value
             );
         });
+    }
+
+    //Timer Cell
+    modApi.hookFunction('CellClick', 4, (args, next) => {
+        if (CellOpenTimer < CurrentTime) {
+            if (MouseIn(1885, 385, 90, 90) && (CellMinutes > 59)) CellMinutes = CellMinutes + 5;
+        }
+        if (sosbuttons == true) {
+            if ((MouseX >= 0) && (MouseX < 45) && (MouseY >= 45) && (MouseY < 90)) SosClick();
+        }
+        if (outbuttons == true) {
+            if ((MouseX >= 0) && (MouseX < 45) && (MouseY >= 90) && (MouseY < 135)) OutClick();
+        }
+        if (notcbuttons == false) {
+            if ((MouseX >= 1765) && (MouseX < 1855) && (MouseY >= 745) && (MouseY < 835)) {
+                tcname = "Cell";
+                M_MOANER_saveControls();
+                CommonSetScreen("Room", "Cell");
+            }
+            if ((MouseX >= 1885) && (MouseX < 1975) && (MouseY >= 745) && (MouseY < 835)) {
+                if (BackgroundsList != undefined) {
+                    let name = randomBackgroundName();
+                    tcname = name;
+                    M_MOANER_saveControls();
+                    CommonSetScreen("Room", "Cell");
+                }
+            }
+            if ((MouseX >= 1885) && (MouseX < 1975) && (MouseY >= 865) && (MouseY < 955)) {
+                let backgrounds = BackgroundsTagList;
+                BackgroundSelectionMake(backgrounds, "", (Name, setBackground) => {
+                    if (setBackground) {
+                        tcname = Name;
+                        M_MOANER_saveControls();
+                    }
+                    CommonSetScreen("Room", "Cell");
+                });
+            }
+        }
+        return next(args);
+    });
+
+    modApi.hookFunction('CellLoad', 4, async (args, next) => {
+        if (altinfo == true) {
+            AltCellLoad();
+            return;
+        }
+        return next(args);
+    });
+
+    modApi.hookFunction('CellRun', 4, async (args, next) => {
+        if (sosbuttons == true) SosButtons();
+        if (outbuttons == true) OutButtons();
+        if (notcbuttons == false) {
+            DrawButton(1765, 745, 90, 90, "", "White", "Icons/Reset.png", UBCT("DefaultBackground"));
+            DrawButton(1885, 745, 90, 90, "", "White", "Icons/Random.png", UBCT("RandomBackground"));
+            DrawButton(1885, 865, 90, 90, "", "White", "Icons/Explore.png", UBCT("SelectBackground"));
+        }
+        TintsEffect();
+        return next(args);
+    });
+
+     function AltCellLoad() {
+        CellBackground = tcname;
+        CellKeyDepositStaff = CharacterLoadNPC("NPC_Cell_KeyDepositStaff");
+        CellKeyDepositStaff.AllowItem = false;
+        PoseSetActive(Player, null);
+        CellOpenTimer = LogValue("Locked", "Cell");
+        if (CellOpenTimer == null) CellOpenTimer = 0;
     }
 
     //Traps
@@ -9689,16 +9457,6 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         ChatRoomCharacterUpdate(Player);
     }
 
-    //Timer Cell
-    function AltCellLoad() {
-        CellBackground = tcname;
-        CellKeyDepositStaff = CharacterLoadNPC("NPC_Cell_KeyDepositStaff");
-        CellKeyDepositStaff.AllowItem = false;
-        PoseSetActive(Player, null);
-        CellOpenTimer = LogValue("Locked", "Cell");
-        if (CellOpenTimer == null) CellOpenTimer = 0;
-    }
-
     //Unrestrict and forced effects
     let playerHooksInstalled = false;
     
@@ -9799,6 +9557,267 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
     }
 
     //Vision
+    modApi.hookFunction('AnimationRequestDraw', 4, (args, next) => {
+        if (animstate == 2) return;
+        if (animstate == 1) {
+            if ((CommonTime() - lastAnimationUpdate) < 500) {
+                return;
+            } else {
+                lastAnimationUpdate = CommonTime();
+            }
+        }
+        return next(args);
+    });
+
+    modApi.hookFunction('ArcadeRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('AsylumBedroomRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('AsylumGGTSRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('AsylumTherapyRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('ChatAdminRoomCustomizationRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+	modApi.hookFunction('ChatBlockItemRun', 4, async (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('ChatSelectRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('ChestLockpickRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('ClubCardRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('CollegeCafeteriaRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('CollegeChessRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('CollegeDetentionRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('CollegeEntranceRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('CollegeTeacherRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('CollegeTennisRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('CollegeTheaterRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('CraftingRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('DojoStruggleRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('GamblingRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('GetUpRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('HorseWalkRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('KidnapRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('MagicBattleRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('MagicRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('MagicSchoolEscapeRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('MagicSchoolLaboratoryRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('MaidCleaningRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('MaidDrinksRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('ManagementRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('NurseryRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('OnlineProfileRun', 4, (args, next) => {
+        OnlineProfileBackground = "Sheet";
+        if (ifext == true) OnlineProfileBackground = ifname;
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('PandoraRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('PlatformDialogRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('PlatformIntroRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('PlatformProfileRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('PlatformRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('PlayerAuctionRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('PokerRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('PrisonRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('PuppyWalkerRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('RhythmGameRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('SarahRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('ShopRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('SlaveAuctionRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('SlaveMarketRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('TennisRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('TherapyRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('TitleRun', 4, (args, next) => {
+        TitleBackground = "Sheet";
+        if (ifext == true) TitleBackground = ifname;
+        TintsEffect();
+        return next(args);
+    });
+
+    modApi.hookFunction('WheelFortuneRun', 4, (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
     function DrawHexToTints(color) {
         const shorthandRegex = /^#?([a-f\d])([a-f\d])([a-f\d])$/i;
         color = color.replace(shorthandRegex, function(m, r, g, b) {
@@ -9954,6 +9973,43 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
     }
 
     //Wardrobe
+    modApi.hookFunction('WardrobeCreateOutfitSlots', 4, async (args, next) => {
+        if (altwrobe == true) {
+            AltWardrobe();
+            return;
+        }
+        return next(args);
+    });
+
+    modApi.hookFunction('WardrobeLoad', 4, async (args, next) => {
+        if (altwrobe == true) {
+            AltWardrobeLoad();
+            return;
+        }
+        const ret = next(args);
+        if (nograywr == true) {
+            const header = ElementWrap(WardrobeID.screen)?.querySelector(".screen-header");
+            if (header) header.style.backgroundColor = "rgba(0, 0, 0, 0)";
+        }
+        return ret;
+    });
+
+    modApi.hookFunction('WardrobeResize', 4, async (args, next) => {
+        if (altwrobe == true) {
+            AltWardrobeResize();
+            return;
+        }
+        return next(args);
+    });
+
+    modApi.hookFunction('WardrobeRun', 4, async (args, next) => {
+        if (altwrobe == true) {
+            AltWardrobeRun();
+            return;
+        }
+        return next(args);
+    });
+
     function AltWardrobe() {
         const main = ElementWrap(WardrobeID.screen)?.querySelector(".screen-main");
         if (!main) return;
