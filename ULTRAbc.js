@@ -1635,6 +1635,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 installPlayerHooks();
                 runUBC();
 				MoanerIsLoaded = true;
+                M_MOANER_saveControls();
             } catch (err) {
                 console.log(err);
             }
@@ -1788,7 +1789,8 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             let settings = JSON.parse(localStorage.getItem(M_MOANER_moanerKey + "_" + Player.MemberNumber) || "null");
 
             if (settings === null || typeof settings !== "object" || Array.isArray(settings)) {
-    settings = {};
+                settings = {};
+            }
 
             for (const setting in UBC_DEFAULT_SETTINGS) {
                 if (!Object.prototype.hasOwnProperty.call(UBC_DEFAULT_SETTINGS, setting)) {
