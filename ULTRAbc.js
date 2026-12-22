@@ -1785,7 +1785,10 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             Player.UBC.ubcSettings = {};
             Player.UBC.ubcSharedSettings = {};
 
-            let settings = JSON.parse(localStorage.getItem(M_MOANER_moanerKey + "_" + Player.MemberNumber));
+            let settings = JSON.parse(localStorage.getItem(M_MOANER_moanerKey + "_" + Player.MemberNumber) || "null");
+
+            if (settings === null || typeof settings !== "object" || Array.isArray(settings)) {
+    settings = {};
 
             for (const setting in UBC_DEFAULT_SETTINGS) {
                 if (!Object.prototype.hasOwnProperty.call(UBC_DEFAULT_SETTINGS, setting)) {
