@@ -483,6 +483,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
     let kp = 0;
     //False until M_MOANER_initControls has read the saved settings: nothing may be saved before that
     let ubcSettingsLoaded = false;
+	let playerHooksInstalled = false;
     let altinfo = true;
     let ChatSearchRoomBottom = "chat-search-room-bottom";
     let lastAfkMessageTime = 0;
@@ -1475,7 +1476,6 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 }
                 //console.log("window.CurrentScreen="+window.CurrentScreen);
                 //console.log("MoanerIsLoaded found");
-                MoanerIsLoaded = true;
                 M_MOANER_initControls();
                 Player.UBC = UBCver;
                 console.log("ULTRAbc loaded: Version " + UBCver);
@@ -1634,6 +1634,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 if ((utotal == false) && (unrestrict == 2)) nototalUnrestrict();
                 installPlayerHooks();
                 runUBC();
+				MoanerIsLoaded = true;
             } catch (err) {
                 console.log(err);
             }
