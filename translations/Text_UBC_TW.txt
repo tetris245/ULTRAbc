@@ -1,4 +1,1488 @@
-### UBC in 繁體中文: only the login-screen texts so far. UBC uses its Simplified Chinese (CN) translation for 繁體中文 BC players.
+### UBC in 繁體中文
+Your command can't be executed because
+您的命令無法執行，因為
+has enabled the Uwall protection.
+已啟用 Uwall 保護。
+you are in no-escape mode.
+您處於非逃離模式。
+Your message can't be sent because it does not respect the rules of doll talk.
+您的訊息無法傳送，因為它不遵守娃娃交談規則。
+This room does not use the map feature.
+此房間未使用地圖功能。
+Better use the <b>/uroom</b> command.
+最好使用 <b>/uroom</b> 命令。
+you are in silent mode.
+您處於靜默模式。
+Your very tight collar or a LSCG spell prevents you to talk.
+您的超緊項圈或 LSCG 法術阻止您說話。
+See more stars with the UBC options and commands!
+使用 UBC 的選項和命令，看到更多星星！
+Tip: Use the /uhelp command in chat or explore the wiki to better know all the UBC commands.
+提示：在聊天中使用 /uhelp 命令或瀏覽 wiki，以更好地瞭解所有 UBC 命令。
+Enjoy all the UBC options and commands!
+盡情享受 UBC 的所有選項和命令！
+Backgrounds
+背景
+Buttons
+按鈕
+Cheats
+作弊
+Hotkeys
+快速鍵
+Maps
+地圖
+Misc
+雜項
+Moaner
+呻吟
+Reputation
+聲譽
+Skills
+技能
+Special Modes
+特殊模式
+Talking
+說話
+Visual Effects
+視覺效果
+Visual Preferences
+視覺偏好
+- Click on a setting to get more info
+- 點選設定以獲取更多資訊
+- ULTRA Bondage Club Settings -
+- ULTRA Bondage Club 設定 -
+Link to Icons8
+前往 Icons8
+Icon by Icons8
+Icons8 圖示
+Open UBC Changelog on GitHub
+在 GitHub 上開啟 UBC 更新日誌
+UBC Changes
+UBC 更新日誌
+Open UBC Wiki on GitHub
+在 GitHub 上開啟 UBC Wiki
+UBC Wiki
+UBC Wiki
+/uhelp in chat
+在聊天中輸入 /uhelp
+Access all standard backgrounds:
+存取所有標準背景：
+With this option, you will not be limited to 42 backgrounds in Private Cell or 187 backgrounds in Online preferences and the Club Card Game editor to change several backgrounds. You will have access to all standard backgrounds (more than 250!). Note: if you use BCX and want direct access to the backgrounds added by BCX, unhide them with the /bg1 command!
+啟用此選項後，您在私人儲物室或線上偏好設定以及俱樂部卡片遊戲編輯器中更改多個背景時，將不會侷限於 42 個背景或 187 個背景。您將可以存取所有標準背景（超過 250 個！）。注意：如果您使用 BCX 並希望直接存取 BCX 新增的背景，請使用 /bg1 命令取消隱藏它們！
+Disable background color for UBC messages:
+禁用 UBC 訊息的背景顏色：
+If you check this setting, UBC will not use a specific hard-coded color as background for its local messages in the chat rooms.
+如果您檢查此設定，UBC 將不會在聊天室中使用特定的硬編碼顏色作為其本地訊息的背景。
+Extended using of Character Info background:
+擴充套件使用角色資訊背景：
+On the Character Info screen, you can have hotkeys to randomly or manually select a background that replaces the default background. The selected background is also automatically applied to the BCX screens. If you check this setting, UBC extends this background to the following screens: Title, Profile and Preferences screens (also from most add-ons), but the effect is not immediate (you need to go back to the Extensions menu!)
+在角色資訊畫面上，你可以設定快速鍵可以隨機或手動選擇背景來替換預設背景。選定的背景也會自動應用於 BCX 畫面。如果您檢查此設定，UBC 會將此背景擴充套件到以下畫面：標題、個人資料和偏好設定畫面（也包括大多數外掛的畫面），但效果不是立即可見的（您需要返回到擴充套件選單！）
+Remove background buttons in Character Info:
+移除角色資訊中的背景按鈕：
+If you check this setting, UBC will not display background buttons in Character Info screen. However, your current settings will remain active.
+如果您檢查此設定，UBC 將不會在角色資訊畫面中顯示背景按鈕。但是，您當前的設定將保持活動狀態。
+Remove background buttons in Timer Cell:
+移除計時器儲物室中的背景按鈕：
+If you check this setting, UBC will not display background buttons in Timer Cell. However, your current settings will remain active.
+如果您檢查此設定，UBC 將不會在計時器儲物室中顯示背景按鈕。但是，您當前的設定將保持活動狀態。
+Share Character Info background:
+分享角色資訊背景：
+When enabled, other UBC users will see the standard BC background that you use for your Character Info screen.
+啟用後，其他 UBC 使用者將看到您在角色資訊介面所使用的 BC 標準背景。
+Want to see shared Info background:
+想看分享的資訊背景：
+When enabled, you will be able to see the standard BC background shared by other players on their Character Info screen.
+啟用後，您可以看到其他玩家在其角色資訊介面分享的 BC 標準背景。
+Enable Preferences button in chat rooms:
+在聊天室中啟用偏好設定按鈕：
+When checked, an Extensions button will be added in the chat rooms.
+選中後，將在聊天室中新增一個擴充套件按鈕。
+Enable FREE buttons:
+啟用 FREE 按鈕：
+The FREE button is added in the chat room, Pandora prison, photographic room and timer cell. It corresponds to the /totalrelease command, but only for yourself. The default message in chat rooms for this button can be replaced by a custom message or an absence of message - see the /message command. This option is not available in no-escape mode.
+FREE 按鈕被新增到聊天室、潘多拉監獄、攝影室和計時器儲物室中。它對應於 /totalrelease 命令，但僅適用於您自己。聊天室中此按鈕的預設訊息可以被自訂訊息或無訊息替換 - 參見 /message 命令。此選項在非逃離模式下不可用。
+Enable OUT buttons:
+啟用 OUT 按鈕：
+The OUT button is added in the chat room, Pandora prison, photographic room and timer cell. It corresponds to the /quit command, but without a specific optional text. This option is not available in no-escape mode.
+OUT 按鈕被新增到聊天室、潘多拉監獄、攝影室和計時器儲物室中。它對應於 /quit 命令，但沒有特定的可選文字。此選項在非逃離模式下不可用。
+By default, you leave a chat room or another location with the OUT button in fast mode, even if you are bound. When you enable this option, you will exit in slow mode without a special icon under your character, what will surprise the other players! This option is not available in no-escape mode.
+預設情況下，即使您被束縛，您也可以使用 OUT 按鈕以快速模式離開聊天室或其他位置。當您啟用此選項時，您將以慢速模式退出，您的角色下方不會有特殊圖示，這會讓其他玩家感到驚訝！此選項在非逃離模式下不可用。
+Slow exit with OUT button:
+使用 OUT 按鈕緩慢退出：
+Enable RGL button in chat:
+在聊天中啟用 RGL 按鈕：
+The RGL button gives info about your current Real Garbling Level at any moment, by checking worn gags and other items restraining talking (also LSCG collar and spells). When using the buttons, hotkeys or commands to release yourself, this info is automatically given and synchronized with your forced gagtalk/whisper level as the result is 0. The RGL button can therefore be used as emergency when you can't talk while not being gagged, for example.
+RGL 按鈕隨時為您提供有關當前真實口塞等級的資訊，透過檢查佩戴的口塞和其他限制說話的物品（還包括 LSCG 項圈和法術）。當使用按鈕、快速鍵或命令釋放自己時，此資訊會自動提供並與您強制的口塞交談/耳語級別同步，因為結果為 0。因此，RGL 按鈕可以在緊急情況下使用，例如當您沒有被口塞卻無法說話時。
+Extended synchronization with RGL button:
+與 RGL 按鈕的擴充套件同步：
+By default, the synchronization of RGL button with forced level of gagtalk/whisper is automatic when using the emergency buttons, hotkeys or commands to release yourself. This setting allows to extend it to all other situations. The detected level will be limited to 10 for gagtalk (11 is used for baby talk). When enabled, manual changes in your worn gags and other items restraining talking (including LSCG collar and spells) require to click the RGL button again.
+預設情況下，當您使用緊急按鈕、快速鍵或命令釋放自己時，RGL 按鈕與強制口塞交談/耳語級別的同步是自動的。此設定允許將其擴充套件到所有其他情況。檢測到的級別將限制為口塞交談的 10（嬰兒交談使用 11）。啟用後，手動更改佩戴的口塞和其他限制說話的物品（包括 LSCG 項圈和法術）需要再次點選 RGL 按鈕。
+Add/Remove Extra Cards for Card Game:
+新增/移除卡牌遊戲的額外卡牌：
+Toggle
+切換
+All extra cards added
+已新增所有額外卡牌
+All extra cards removed
+已移除所有額外卡牌
+This setting is a toggle. You can add or remove all the reward extra cards. Note that also the extra cards you acquired by the normal way will be removed when this setting switches to the remove action.
+此設定為切換開關。您可以新增或移除所有獎勵額外卡牌。請注意，透過正常方式獲得的額外卡牌也會在此設定切換到移除操作時被移除。
+Always access to layering menus:
+始終存取分層選單：
+With this option, you will always have access to layering menus, even if bindings and locks restrain your moves! Note: If you don't want that other players make layering based changes to your character, you can enable a specific option in the WCE mod.
+啟用此選項後，即使有束縛和鎖限制您的行動，您也始終可以存取分層選單！注意：如果您不希望其他玩家對您的角色進行基於分層的更改，可以在 WCE 模組中啟用特定選項。
+Enable Bondage Brawl/Magic School cheat:
+啟用束縛亂鬥/魔法學校作弊：
+With this option, you will always be the winner in Bondage Brawl and the Magic School (only the Single Player part)!
+啟用此選項後，您在束縛亂鬥和魔法學校（僅限單人模式）中將始終是贏家！
+Enable extra info for some locks:
+為某些鎖啟用額外資訊：
+This setting allows to use the /infolock command and get this way extra info (code, password, time left) about some locks on worn item in a slot selected by clicking on yourself or another player.
+此設定允許使用 /infolock 命令，並透過點選自己或其他玩家來選中某個槽位中的佩戴物品，獲取有關某些鎖的額外資訊（密碼、口令、剩餘時間）。
+Enable full help for intricate and hs locks:
+為複雜和高安全鎖啟用完整幫助：
+You will become a lockpicking expert with this option! The full solution with the correct order to lockpick intricate and high security locks is displayed on screen.
+啟用此選項後，您將成為開鎖專家！畫面上會顯示複雜和高安全鎖的完整解決方案，包括正確的開鎖順序。
+This setting allows to ungarble your non-forced gagtalk, no matter your game difficulty. However, it is not available when you have enabled the corresponding WCE feature, which has more options.
+此設定允許您解讀非強制的口塞交談，無論您的遊戲難度如何。但是，當您啟用了相應的 WCE 功能時不可用，該功能有更多選項。
+This setting allows automatic struggle in mini-games, no matter your game difficulty. If the autostruggle fails, you need to change solidity of current worn items with the /solidity command and/or enhance your skills with the /boost command. Note that this setting is not available when you have enabled the corresponding WCE feature, which works slightly differently.
+此設定允許在小遊戲中自動掙扎，無論您的遊戲難度如何。如果自動掙扎失敗，您需要使用 /solidity 命令更改當前佩戴物品的堅固度，和/或使用 /boost 命令增強您的技能。請注意，當您啟用了相應的 WCE 功能時不可用，該功能的工作方式略有不同。
+Enable ungarbling of your gagtalk:
+啟用解讀您的口塞交談：
+Enable automatic struggle in mini-games:
+啟用小遊戲中的自動掙扎：
+Enable hotkeys in chat rooms:
+在聊天室中啟用快速鍵：
+These hotkeys are equivalent to the /quit command, but without a specific optional text, and the /totalrelease command, but only for yourself.                         Hotkeys on numeric pad:         Divide = fast leave               Multiply = total release                    If you don't have a numeric pad, use instead the similar command or an UBC button. This option is not available in no-escape mode.
+這些快速鍵與 /quit 命令等效，但沒有特定的可選文字；以及 /totalrelease 命令，但僅適用於您自己。          數字鍵盤上的快速鍵：                    除號 = 快速離開                        乘號 = 完全釋放。                    如果您沒有數字鍵盤，請使用類似的命令或 UBC 按鈕。                   此選項在非逃離模式下不可用。
+Enable hotkeys in chat search:
+在聊天搜尋中啟用快速鍵：
+When this option is enabled, you will have direct access to some useful screens and can change the Chat Search background       Left Alt = Preferences                  Left Arrow = Wardrobe                 Right Arrow = Extensions             Up Arrow = Random background Down Arrow = Select background Tab = Default background
+啟用此選項後，您可以直接存取一些有用的畫面，並可以更改聊天搜尋背景                                           Left Alt = 偏好設定                   左箭頭 = 衣櫃                           右箭頭 = 擴充套件                       上箭頭 = 隨機背景                下箭頭 = 選擇背景                           Tab = 預設背景
+Enable hotkeys in friend list:
+在好友列表中啟用快速鍵：
+These hotkeys allow to get clickable links in another lobby you have access if you are in a lobby (not in a room). You can use them only on the list of current online friends AND if you are not in the search input or send beep zone. Background can be changed too. List of available hotkeys:                D = Default background                  F = Female club    G = Mixed club  H = Male club        J = Asylum       R = Random background              S = Select background
+這些快速鍵允許在您位於大廳（不在房間）時，在您可存取的另一個大廳中獲取可點選連結。您只能線上好友列表上使用它們，並且如果您不在搜尋輸入框或傳送提示音區域。背景也可以更改。快速鍵列表：        D = 預設背景        F = 女性俱樂部  G = 混合俱樂部    H = 男性俱樂部 J = 精神病院         R = 隨機背景    S = 選擇背景
+Enable hotkeys in info sheet:
+在資訊頁啟用快速鍵：
+These hotkeys are related to the background you use for your Character Info screen:                    D = Default background                 R = Random background              S = Select background. You can also use the B hotkey on your Character Info screen to toggle your wish to see or not the shared background used by other players on their Character Info screen.
+這些快速鍵與您在角色資訊介面使用的背景有關：D = 預設背景 R = 隨機背景 S = 選擇背景。您還可以在角色資訊介面按 B 鍵，切換是否要檢視其他玩家在其角色資訊介面分享的背景。
+Add toys under locked chastity in traps:
+在陷阱中為鎖定貞操新增玩具：
+Enable this option if you accept that the traps in map rooms can add toys under locked chastity, with all the consequences you can have later with your owner or lovers for example!
+如果您接受地圖房間中的陷阱可以在鎖定貞操下新增玩具，請啟用此選項，這可能會給您與主人或愛人等帶來後續後果！
+Selected device trap (0-9):
+選定的裝置陷阱 (0-9)：
+Input a number between 0 and 9 to select a device trap: 0 No device trap - 1 Bondage Bench - 2 Coffin - 3 Display Frame - 4 Kennel - 5 Locker - 6 Trolley - 7 Wooden Box - 8 X-Cross - 9 ALL THE DEVICE TRAPS. When a trap is enabled, you will be automatically bound if you walk on the device!
+輸入 0 到 9 之間的數字來選擇裝置陷阱：0 無裝置陷阱 - 1 束縛臺 - 2 棺材 - 3 展示框 - 4 狗籠 - 5 儲物櫃 - 6 手推車 - 7 木箱 - 8 X 型十字架 - 9 所有裝置陷阱。啟用陷阱後，如果您走到裝置上會被自動束縛！
+Enable full hearing in maps:
+在地圖中啟用完全聽覺：
+When enabled, there's no any limitation to your hearing in the map rooms
+啟用後，您在地圖房間中的聽力沒有任何限制
+Enable full location in maps:
+在地圖中啟用完整位置資訊：
+When enabled, the /maproom and /mapz commands will always give the coordinates of other players in the map rooms, even if the Location Sharing is blocked. Note that the administrators will be informed that you use this cheat, if they have blocked Location Sharing and use one of these commands. So using this cheat in such rooms can lead to bad consequences. Be careful!
+啟用後，即使位置分享已被遮蔽，/maproom 和 /mapz 命令仍會顯示其他玩家在地圖房間中的座標。請注意，如果管理員遮蔽了位置分享而您使用了這些命令之一，他們會收到您正在使用此作弊功能的通知。因此，在此類房間使用此作弊功能可能會帶來不良後果。請小心！
+Enable full vision in maps:
+在地圖中啟用完全視野：
+When enabled, you can see the entire map rooms without fog. Notes: the /mapfog command, that enables/disables the fog only in the current map room, is without any effect if this setting is active. If you don't have used /mapfog to remove the fog before enabling this setting, the fog will come back when disabling it.
+啟用後，您可以看到整個地圖房間而沒有迷霧。注意：/mapfog 命令（僅在當前位置圖房間中啟用/禁用迷霧）如果此設定啟用將無效。如果您在啟用此設定之前沒有使用 /mapfog 移除迷霧，迷霧會在禁用時恢復。
+Enable full whispering in maps:
+在地圖中啟用完全耳語：
+When enabled, you can whisper to any player in the map, no matter the distance that is between you and this player. It will work with the standard BC command /whisper and the UBC command /murmur, between all players who have enabled this option.
+啟用後，您可以向地圖中的任何玩家耳語，無論您與該玩家之間的距離如何。這將適用於標準 BC 命令 /whisper 和 UBC 命令 /murmur，在所有啟用了此選項的玩家之間。
+Enable magic walk in maps:
+在地圖中啟用魔法行走：
+When enabled, you can go everywhere in the maps, also pass through walls, even while not being an administrator!
+啟用後，您可以在地圖中去任何地方，還可以穿牆而過，即使您不是管理員！
+No forced teleportation in maps:
+地圖中禁止強制傳送：
+When checked, the BC commands related to forced teleportation in the maps will not work on you, except if at least one admin of the chat room is in your Tplist (see the commands /tplistadd, /tplistremove and /tplistshow).
+選中後，與地圖中強制傳送相關的 BC 命令將對您無效，除非聊天室中至少有一位管理員在您的 Tplist 中（參見命令 /tplistadd、/tplistremove 和 /tplistshow）。
+Put a valid number
+請輸入有效的數字
+Alphabetic order for  Preferences menu:
+偏好設定選單的字母順序：
+When enabled, all the options of the Preferences main menu will be ordered in alphabetic order, with exception for the General Preferences.
+啟用後，偏好設定主選單的所有選項將按字母順序排列，通用偏好設定除外。
+Alphabetic order for Preferences screens:
+偏好設定畫面的字母順序：
+With this option, most settings in some Preferences screens will be in alphabetic order (according the English text) per setting type (dropdowns, checkboxes). These screens will be ordered: General, Audio, Chat, Graphics, Immersion and Online.
+啟用此選項後，某些偏好設定畫面中的大部分設定將按設定類型（下拉框、核取方塊）按字母順序排列（根據英文文字）。這些畫面將按以下順序排列：通用、音訊、聊天、 顯示、沉浸和線上。
+Alphabetic order for Reputation and Skills:
+聲望和技能按字母順序排列：
+When enabled, most info about reputation and skills in the Character Info screen will be ordered in alphabetic order. Note that the reputation as dominant or submissive will remain displayed in first position.
+啟用後，角色資訊畫面中關於聲望和技能的大部分資訊將按字母順序排列。請注意，作為支配者或服從者的聲望仍將首先顯示。
+Enable Asylum limitations:
+啟用精神病院限制：
+By default, UBC disables the Asylum limitations (access to, exit from). If you like these limitations, you can enable them again with this option.
+預設情況下，UBC 禁用精神病院限制（存取、退出）。如果您喜歡這些限制，可以使用此選項再次啟用它們。
+Enable punishments by NPC:
+啟用 NPC 懲罰：
+By default, UBC disables the automatic punishments by NPC (especially when you are bound in a room and call a maid for help). If you like these punishments, you can enable them again with this option.
+預設情況下，UBC 禁用 NPC 的自動懲罰（特別是當您被束縛在房間中並呼叫女僕幫助時）。如果您喜歡這些懲罰，可以使用此選項再次啟用它們。
+No pending friends in Friend List:
+好友列表中不顯示待確認好友：
+When checked, the All Friends screen in Friend List will not display the pending (unconfirmed) friends.
+勾選後，好友列表的“所有好友”介面將不顯示待確認（尚未確認）的好友。
+No permission change after safeword:
+安全詞後不更改權限：
+BC automatically changes your general item permission when you use the BC safeword command or the revert option in the safeword menu. If you don't like that, use this option and your general item permission will not be modified.
+當您使用 BC 安全詞命令或安全詞選單中的撤銷選項時，BC 會自動更改您的通用物品權限。如果您不喜歡這樣，請使用此選項，您的通用物品權限將不會被修改。
+Use only days in Character Info screens:
+在角色資訊畫面中僅使用天數：
+BC automatically converts days to years, months and days. If you don't like that, use this option to get these data exprimed only in days in the Character Info screens.
+BC 會自動將天數轉換為年、月和日。如果您不喜歡這樣，請使用此選項在角色資訊畫面中僅以天數表示這些資料。
+Activate the Moaner:
+啟用呻吟者：
+Add more fun to Bondage Club with the moans automatically generated by the Moaner!
+使用呻吟者自動生成的呻吟聲為 Bondage Club 增添更多樂趣！
+Moaning profile (0-10):
+呻吟設定檔 (0-10)：
+Input a number between 0 and 10 to select one of these moaning profiles: 0 Default - 1 Bunny - 2 Cow - 3 Dog - 4 Fox - 5 Mouse - 6 Neko - 7 Pig - 8 Pony - 9 Wildfox - 10 Wolf.
+輸入 0 到 10 之間的數字來選擇以下呻吟設定檔之一：0 預設 - 1 兔子 - 2 奶牛 - 3 狗 - 4 狐狸 - 5 老鼠 - 6 貓娘 - 7 豬 - 8 小馬 - 9 野狐 - 10 狼。
+When enabled, you will moan while cumming. It is not possible to enable it when the LSCG Splatter feature is detected as enabled.
+啟用後，您會在高潮時呻吟。當檢測到 LSCG Splatter 功能已啟用時無法啟用它。
+Enable the orgasm moan:
+啟用高潮呻吟：
+Enable the spank moan:
+啟用打屁股呻吟：
+When enabled, you will moan while being spanked. Also when bitten, kicked, pinched, shocked, slapped. In case of actions triggering a shock, it concerns only actions to punish orgasm, stand up or struggle. According your fetishes and your horny state, it can be pain or pleasure.
+啟用後，您會在被打屁股時呻吟。也會在咬、踢、捏、電擊、扇耳光時呻吟。在觸發休克的情況下，僅涉及懲罰高潮、站立或掙扎的動作。根據您的癖好和興奮狀態，這可能是痛苦或快樂。
+Enable the talk moan:
+啟用說話呻吟：
+When enabled, you will moan while speaking if you're vibed. The moans can interrupt your talking. Note that when you disable this setting, it automatically disables the whisper moan too.
+啟用後，如果您被振動，您會在說話時呻吟。呻吟可能會打斷您的說話。請注意，當您禁用此設定時，它也會自動禁用耳語呻吟。
+Extend talk moan to whispers:
+將說話呻吟擴充套件到耳語：
+When enabled, you will moan while whispering if you're vibed. The moans can interrupt your whispers. Note that this setting can't be enabled when the talk moan is disabled.
+啟用後，如果您被振動，您會在耳語時呻吟。呻吟可能會打斷您的耳語。請注意，當禁用說話呻吟時無法啟用此設定。
+Enable the tickle moan:
+啟用撓癢呻吟：
+When enabled, you will moan while being tickled. According your fetishes and your horny state, it can be pain or pleasure.
+啟用後，您會在被撓癢時呻吟。根據您的癖好和興奮狀態，這可能是痛苦或快樂。
+Enable the vibes moan:
+啟用振動呻吟：
+When enabled, you will moan if your vibrator's settings change and your arousal level is higher or equal to 10. Also when fingered, fisted, masturbated, or when your ears are caressed, kissed, licked, nibbled, or when using LSCG aphrodisiac injector, drink, respirator. Note that when you disable this setting, it automatically disables the xvibes moan too.
+啟用後，當您的振動器設定更改且您的興奮度大於或等於 10 時，您會呻吟。當被指交、拳交、自慰時，或者當您的耳朵被愛撫、親吻、舔舐、輕咬時，或者使用 LSCG 春藥注射器、飲料、呼吸器時也會呻吟。請注意，當您禁用此設定時，它也會自動禁用擴充套件振動呻吟。
+Extend vibes moan (xvibes moan):
+擴充套件振動呻吟（擴充套件振動呻吟）：
+When enabled, you will moan when vibe settings of other players in the chat room change, even if you are not yourself vibed (the only condition is an arousal level higher or equal to 10). Note that this setting can't be enabled when the vibes moan is disabled.
+啟用後，當聊天室中其他玩家的振動設定更改時，即使您自己沒有被振動，您也會呻吟（唯一條件是興奮度大於或等於 10）。請注意，當禁用振動呻吟時無法啟用此設定。
+Main reputation (-100 to 100):
+主要聲望（-100 到 100）:
+Input a number between -100 and 100 to set your main reputation level! A negative number means that you are a Submissive, a positive number means that you are a Dominant.
+輸入 -100 到 100 之間的數字來設定你的主要聲望等級！負數表示你是服從者，正數表示你是支配者。
+ABDL (0-100):
+ABDL（0-100）:
+Input a number between 0 and 100 to set your ABDL reputation level!
+輸入 0 到 100 之間的數字來設定你的 ABDL 聲望等級！
+Asylum (-100 to 100):
+精神病院（-100 到 100）:
+Input a number between -100 and 100 to set your Asylum reputation level! A negative number means that you are a Patient, a positive number means that you are a Nurse.
+輸入 -100 到 100 之間的數字來設定你的精神病院聲望等級！負數表示你是病人，正數表示你是護士。
+Gambling (0-100):
+賭博（0-100）:
+Input a number between 0 and 100 to set your Gambling reputation level!
+輸入 0 到 100 之間的數字來設定你的賭博聲望等級！
+Gaming (0-100):
+遊戲（0-100）:
+Input a number between 0 and 100 to set your Gaming reputation level!
+輸入 0 到 100 之間的數字來設定你的遊戲聲望等級！
+Kidnap (0-100):
+綁架（0-100）:
+Input a number between 0 and 100 to set your Kidnap reputation level!
+輸入 0 到 100 之間的數字來設定你的綁架聲望等級！
+LARP (0-100):
+LARP 角色扮演（0-100）:
+Input a number between 0 and 100 to set your LARP reputation level!
+輸入 0 到 100 之間的數字來設定你的 LARP 角色扮演聲望等級！
+Magic House (0-4):
+魔法家族（0-4）:
+Input a number between 0 and 4 to select a Magic House: 0 = No Magic House selected - 1 = House Amplector - 2 = House Corporis - 3 = House Maiestas - 4 = House Vincula. Note: when you change this parameter, UBC will also automatically reset the Magic Power reputation to 0 for all non-selected Magic Houses.
+輸入 0 到 4 之間的數字來選擇魔法家族：0 = 未選擇魔法家族 - 1 = Amplector 家族 - 2 = Corporis 家族 - 3 = Maiestas 家族 - 4 = Vincula 家族。注意：當你更改此參數時，UBC 還會自動將所有未選中的魔法家族的魔法力量聲望重置為 0。
+Magic Power (0-100):
+魔法力量（0-100）:
+Input a number between 0 and 100 to set your Magic Power reputation level in the currently selected Magic House!
+輸入 0 到 100 之間的數字來設定你在當前選中魔法家族中的魔法力量聲望等級！
+Maid (0-100):
+女僕（0-100）:
+Input a number between 0 and 100 to set your Maid reputation level!
+輸入 0 到 100 之間的數字來設定你的女僕聲望等級！
+Bondage (0-10):
+捆綁（0-10）:
+Input a number between 0 and 10 to set your Bondage skill level!
+輸入 0 到 10 之間的數字來設定你的捆綁技能等級！
+Dressage (0-10):
+馬術（0-10）:
+Input a number between 0 and 10 to set your Dressage skill level!
+輸入 0 到 10 之間的數字來設定你的馬術技能等級！
+Evasion (0-10):
+逃脫（0-10）:
+Input a number between 0 and 10 to set your Evasion skill level!
+輸入 0 到 10 之間的數字來設定你的逃脫技能等級！
+Infiltration (0-10):
+潛入（0-10）:
+Input a number between 0 and 10 to set your Infiltration skill level!
+輸入 0 到 10 之間的數字來設定你的潛入技能等級！
+Lockpicking (0-10):
+開鎖（0-10）:
+Input a number between 0 and 10 to set your Lockpicking skill level!
+輸入 0 到 10 之間的數字來設定你的開鎖技能等級！
+Self-Bondage (0-10):
+自縛（0-10）:
+Input a number between 0 and 10 to set your Self-Bondage skill level!
+輸入 0 到 10 之間的數字來設定你的自縛技能等級！
+Willpower (0-10):
+意志（0-10）:
+Input a number between 0 and 10 to set your Willpower skill level!
+輸入 0 到 10 之間的數字來設定你的意志技能等級！
+This mode disables FREE/OUT buttons and hotkeys, and prevents many commands on yourself: boost, leave (BCAR), quit, safeworditem, safewordspecific (BCAR), slowleave, solidity (if value < 20), totalrelease, unlock, untie. If this mode is enabled, it can't be disabled when you are bound. If you are in unrestrict total mode when enabling this option, the special goddess mode will be automatically disabled. However, the features corresponding to unrestrict soft will stay enabled.
+此模式會禁用 FREE/OUT 按鈕和快速鍵，並阻止許多對自己使用的命令：boost、leave (BCAR)、quit、safeworditem、safewordspecific (BCAR)、slowleave、solidity（如果值 < 20）、totalrelease、unlock、untie。如果啟用了此模式，當你被束縛時無法禁用它。如果你在啟用此選項時處於完全解除限制模式，特殊女神模式將自動禁用。不過，與無限制軟模式對應的功能仍將保持啟用狀態。
+Enable no-escape mode:
+啟用禁止逃脫模式：
+Force no-escape mode with devious locks:
+使用邪惡鎖具時強制禁止逃脫模式：
+When no-escape mode is disabled, you can decide to force this mode when you have devious locks on you! Of course these locks need to be enabled in the DOGS mod. Note that this mode will remain enabled when devious locks have been removed: you need to disable it manually.
+當禁止逃脫模式被禁用時，如果你身上有邪惡鎖具，可以決定強制啟用此模式！當然這些鎖具需要在 DOGS 模組中啟用。注意當移除惡魔鎖具時此模式仍將保持啟用狀態：你需要手動禁用它。
+Enable silent mode:
+啟用靜默模式：
+This mode prevents to use the message command and has as main effect that these commands will not display a message in chat rooms: allcolor, clothes, invisible, lock, naked, pet, randomize, restrain, solidity, totalrelease, underwear, unlock, untie, visible. To go back to default messages and have access again to the message command, you will need to disable this mode.
+此模式阻止使用訊息命令，主要效果是這些命令不會在聊天室中顯示訊息：allcolor、clothes、invisible、lock、naked、pet、randomize、restrain、solidity、totalrelease、underwear、unlock、untie、visible。要恢復預設訊息並重新獲得訊息命令的存取權限，你需要禁用此模式。
+Extend silent mode to safeword:
+將靜默模式擴充套件到安全詞：
+When silent mode is enabled, you can decide to also use the BC safeword without any message in the chat! Of course useful only if the safeword is enabled!
+當靜默模式啟用時，你可以決定在聊天中也不顯示 BC 安全詞的訊息！當然只有在啟用安全詞時才有用！
+Enable unrestrict soft mode:
+啟用軟性解除限制模式：
+Effects of this mode (also available in unrestrict total mode) : hidden items added to your inventory, access to items covered by other items, use of items such as suitcase, wooden maid tray or paddle on yourself or other players in this mode, and examine feature preserved when you are blind, but not in Total sensory deprivation. It does not remove the conditions to use assets. This mode can't be selected if you are in unrestrict total mode.
+此模式的效果（在完全解除限制模式中也可用）：隱藏物品新增到你的物品欄中，存取被其他物品覆蓋的物品，對自己或其他處於此模式的玩家使用手提箱、木製女僕托盤或槳等物品，以及當你失明但非完全感覺剝奪時保留檢查功能。若您處於無限制總模式下，則無法選擇此模式。
+Enable unrestrict total mode:
+啟用完全解除限制模式：
+Besides all unrestrict soft effects, this goddess mode allows to be domme and submissive at the same time, even if you are bound.  One of its effects (simulation that you have the appropriate keys) can be blocked by Uwall and allowed by Ulist. This mode is not available if you are in no-escape mode.
+除了所有軟性解除限制效果外，此女神模式允許同時成為支配者和服從者，即使你被束縛。其中一個效果（模擬你有適當的鑰匙）可能被 Uwall 阻止並被 Ulist 允許。如果你處於禁止逃脫模式，則此模式不可用。
+AFK time before message (1-60):
+傳送訊息前的掛機時間（1-60）：
+Input a number between 1 and 60 to set the number of minutes being AFK before an automatic message will be displayed in the chat to inform other players about your AFK status. By default, it is 10 minutes.
+輸入 1 到 60 之間的數字，設定掛機多少分鐘後，在聊天中自動顯示訊息告知其他玩家您正在掛機。預設為 10 分鐘。
+Enable automatic AFK message:
+啟用自動掛機訊息：
+When enabled, an automatic message will be displayed in the chat to inform other players about your AFK status when you are in this status since the time you have set for this feature. It will also activate the AFK icon, and will be repeated every 30 minutes after the first message. Note: When you are no longer AFK, the 'forced' setting with the AFK icon will not be modified, you need to change it manually if this is what you want.
+啟用後，當您的掛機時間達到為此功能設定的時長時，聊天中會自動顯示訊息告知其他玩家您正在掛機。同時會啟用掛機圖示，並在第一條訊息之後每 30 分鐘重複一次。注意：當您不再掛機時，掛機圖示的“強制”設定不會被更改，如有需要請手動更改。
+Animal talk/whisper mode (0-9):
+動物說話/耳語模式（0-9）:
+Input a number between 0 and 9 to select one of these forced 'permanent' animal talk or whisper modes: 0 Human - 1 Bunny - 2 Cow - 3 Fox  - 4 Kitty - 5 Mouse - 6 Pig - 7 Pony - 8 Puppy - 9 Wolfy. If you want to only once talk in a specific talk mode, use the /atalk command after having selected here 0 (human talk).
+輸入 0 到 9 之間的數字來選擇以下強制的'永久'動物說話或耳語模式之一：0 人類 - 1 兔子 - 2 奶牛 - 3 狐狸 - 4 貓咪 - 5 老鼠 - 6 豬 - 7 小馬 - 8 小狗 - 9 小狼。如果你只想暫時使用特定說話模式，請在這裡選擇 0（人類說話），然後使用 /atalk 命令。
+Enable hybrid talk/whisper mode:
+啟用混合說話/耳語模式：
+When enabled and associated with an animal talk mode, all your chat messages and whispers will combine animal words and human words!
+啟用後並與動物說話模式關聯時，你所有的聊天訊息和耳語將結合動物詞彙和人類詞彙！
+Enable doll talk (and whisper) mode:
+啟用人偶說話（和耳語）模式：
+When enabled, maximum 5 words by message or whisper, and you can't use words with more than 6 characters. The respect of these rules is checked in the original version of your message or whisper, before its altering by stuttering, the Moaner, babytalk, gagtalk, animal talk.
+啟用後，每條訊息或耳語最多 5 個單詞，並且你不能使用超過 6 個字元的單詞。這些規則的遵守情況會在你的原始訊息或耳語中檢查，在結巴、Moaner、嬰兒語、口塞語、動物語修改之前。
+Forced gagtalk/whisper (0-11):
+強制口塞說話/耳語（0-11）:
+Input a number between 0 and 11 to select a 'permanent' forced level: 0 Disabled feature - 1 Almost no gag - 2 Very light gag - 3 Light gag - 4 Easy gag - 5 Normal gag - 6 Medium gag - 7 Heavy gag - 8 Better heavy gag - 9 Very heavy gag - 10 Total gag - 11 Baby talk. If you are really gagged, your choice can only increase the effect, not decrease it. To only once gagtalk, use the /gtalk command. To talk only once like a baby, use /btalk. See also the RGL button.
+輸入 0 到 11 之間的數字來選擇一個'永久'強制等級：0 禁用功能 - 1 幾乎無口塞 - 2 非常輕度口塞 - 3 輕度口塞 - 4 簡單口塞 - 5 普通口塞 - 6 中等口塞 - 7 重度口塞 - 8 更重口塞 - 9 非常重度口塞 - 10 完全口塞 - 11 嬰兒語。如果你真的被口塞住，你的選擇只能增加效果，不能減少它。要暫時使用口塞說話，使用 /gtalk 命令。要暫時像嬰兒一樣說話，使用 /btalk。另見 RGL 按鈕。
+Forced hearing mode (0-6):
+強制聽覺模式（0-6）:
+Input a number between 1 and 6 to select one of these forced 'permanent' hearing modes, ignoring your real state: 1 No deafness - 2 Light deafness -  3 Normal deafness - 4 Heavy deafness  - 5 Very heavy deafness - 6 Total deafness. Value 0 disables this forced mode.
+輸入 1 到 6 之間的數字來選擇以下強制的'永久'聽覺模式之一，忽略你的實際狀態：1 無耳聾 - 2 輕度耳聾 - 3 普通耳聾 - 4 重度耳聾 - 5 非常重度耳聾 - 6 完全耳聾。設為 0 可禁用此強制模式。
+Forced stuttering level (0-4):
+強制結巴等級（0-4）:
+Input a number between 0 and 4 to select one of these forced 'permanent' stuttering levels to talk or whisper: 0 No stuttering - 1 Light stuttering - 2 Normal stuttering - 3 Heavy stuttering  - 4 Total stuttering. Note that if you are vibed, your choice can only increase the effect, not decrease it. If you want to only once talk with a specific stuttering level, use the /stalk command after having selected here 0 (no stuttering).
+輸入 0 到 4 之間的數字來選擇以下強制的'永久'說話或耳語結巴等級之一：0 無結巴 - 1 輕度結巴 - 2 普通結巴 - 3 重度結巴 - 4 完全結巴。注意如果你被振動器影響，你的選擇只能增加效果，不能減少它。如果你只想暫時使用特定結巴等級說話，請在這裡選擇 0（無結巴），然後使用 /stalk 命令。
+When enabled, you can't use normal whispers. Only OOC and emote whispers are possible. This option is not available when a similar BCX rule is detected as active. In this case, UBC will apply the BCX whisper restrictions, but will not send public messages or add entries to the behaviour log if you try to whisper when it is not allowed.
+啟用後，你無法使用普通耳語。只能使用 OOC 和表情耳語。當檢測到類似的 BCX 規則處於活動狀態時，此選項不可用。在這種情況下，UBC 將應用 BCX 耳語限制，但如果你在不允許時嘗試耳語，不會傳送公共訊息或向行為日誌新增條目。
+Enable no-whisper mode:
+啟用禁止耳語模式：
+Control item animation (0-2):
+控制道具動畫（0-2）：
+Input a number between 0 and 2 to control animation integrated in some items such as the futuristic crate: 0 No control - 1 Partial control (2 updates per second) - 2 Full control (no animation). Important note: alteration of the item animation can lead in some cases to unexpected effects, such as graphical issues, bugs or discrepancies. Use it only if you're experiencing lagging problems.
+輸入 0 到 2 之間的數字，控制某些道具（例如未來派板條箱）內建的動畫：0 不控制 - 1 部分控制（每秒更新 2 次） - 2 完全控制（無動畫）。重要提示：更改道具動畫有時可能導致意外效果，例如畫面問題、錯誤或顯示不一致。僅在遇到卡頓問題時使用。
+Disable effect on beep screen:
+禁用呼叫介面特效：
+By default, BC applies a transparent effect on the beep screen of the friend list. If you don't like that, just select this setting!
+預設情況下，BC 會在好友列表的呼叫介面上應用透明特效。如果您不喜歡，勾選此設定即可！
+Disable gray effect in wardrobe:
+禁用衣櫃灰色特效：
+By default, BC applies a gray effect on the top bar of the wardrobe. If you don't like that, just select this setting!
+預設情況下，BC 會在衣櫃的頂部欄應用灰色特效。如果您不喜歡，勾選此設定即可！
+Disable BC pinky arousal overlay:
+禁用 BC 粉色興奮覆蓋層：
+By default, BC adds messages and pink effect when you are very aroused and will probably have an orgasm. If you don't like that, this UBC setting will make you happy! Note: It is not available when the LSCG Splatter feature is detected as enabled.
+預設情況下，當你非常興奮並可能達到高潮時，BC 會新增訊息和粉色效果。如果你不喜歡這樣，這個 UBC 設定會讓你滿意！注意：當檢測到 LSCG Splatter 功能啟用時不可用。
+Disable zebra effect on BC screens:
+禁用 BC 介面的斑馬紋特效：
+By default, BC applies a zebra effect on several screens (Chat, Gender, Graphics, Immersion, Online). If you don't like that, just select this setting!
+預設情況下，BC 會在多個介面（聊天、性別、圖形、沉浸、線上）上應用斑馬紋特效。如果您不喜歡，勾選此設定即可！
+Forced blindness mode (0-4):
+強制失明模式（0-4）:
+Input a number between 1 and 4 to select one of these forced 'permanent' blindness modes, ignoring your real state: 1 No blindness - 2 Light blindness -  3 Normal blindness - 4 Heavy blindness. Value 0 disables this forced mode.
+輸入 1 到 4 之間的數字來選擇以下強制的'永久'失明模式之一，忽略你的實際狀態：1 無失明 - 2 輕度失明 - 3 普通失明 - 4 重度失明。設為 0 可禁用此強制模式。
+Forced blurry vision (0-5):
+強制模糊視覺（0-5）:
+Input a number between 1 and 5 to select one of these forced 'permanent' blurry vision modes, ignoring your real state: 1 No blurry vision - 2 Light blurry vision -  3 Normal blurry vision - 4 Heavy blurry version - 5 Total blurry vision. Value 0 disables this forced mode.
+輸入 1 到 5 之間的數字來選擇以下強制的'永久'模糊視覺模式之一，忽略你的實際狀態：1 無模糊視覺 - 2 輕度模糊視覺 - 3 普通模糊視覺 - 4 重度模糊視覺 - 5 完全模糊視覺。設為 0 可禁用此強制模式。
+Fully disable all UBC tint settings:
+完全禁用所有 UBC 色調設定：
+If you check this setting, all UBC tint settings (level, color, MBS) will be fully disabled. However, a full relog is required to restore the original or themed colors on the MBS screens.
+如果你勾選此設定，所有 UBC 色調設定（等級、顏色、MBS）將被完全禁用。但是需要完全重新登入才能在 MBS 畫面上恢復原始或主題顏色。
+Tint effect level (0-3):
+色調效果等級（0-3）:
+Input a number between 0 and 3 to select one of these forced 'permanent' tint effect levels: 0 No tint effect - 1 Light tint effect - 2 Medium tint effect - 3 Heavy tint effect.
+輸入 0 到 3 之間的數字來選擇以下強制的'永久'色調效果等級之一：0 無色調效果 - 1 淺色調效果 - 2 中等色調效果 - 3 重色調效果。
+Tint effect color (format #000000):
+色調效果顏色（格式 #000000）:
+Input a color code in the hexadecimal format #000000 to apply a tint effect almost everywhere in the Bondage Club. Don't forget to select a tint effect level too! The tint effect will also be applied on pages created by most add-ons. Known exceptions are BCX and Echo's mod. MBS case is special (see specific setting). The final color can be different when mixed with a Themed color.
+輸入十六進位制格式 #000000 的顏色代碼，在 Bondage Club 中幾乎 everywhere 應用色調效果。別忘了也選擇色調效果等級！色調效果也將應用於大多數外掛建立的頁面。已知的例外是 BCX 和 Echo 的模組。MBS 的情況特殊（見特定設定）。與主題顏色混合時最終顏色可能不同。
+When enabled, ALWAYS visit the Extensions screen to activate it after login. The tint color will be used as background color for the central part of MBS screens. If you disable it later, the restored color will correspond to the default MBS color or the main Themed color. This setting is without any effect when the tint level is 0. It is not available when MBS is not used or when all UBC tint settings are fully disabled.
+啟用後，登入後務必存取擴充套件畫面以啟用它。色調顏色將用作 MBS 畫面中央部分的背景顏色。如果你稍後禁用它，恢復的顏色將對應於預設 MBS 顏色或主主題顏色。當色調等級為 0 時此設定無效。當未使用 MBS 或所有 UBC 色調設定被完全禁用時不可用。
+Enable tint effect on MBS screens:
+在 MBS 畫面上啟用色調效果：
+Enable all UBC changes in Chat Search:
+在聊天室搜尋中啟用所有 UBC 改動：
+If you uncheck this setting, UBC will use the standard BC Chat Search top bar and menu, and will not display the UBC bottom bar in Chat Search. However, the location for this bar will remain empty.
+如果取消勾選此設定，UBC 將使用 BC 標準的聊天室搜尋頂部欄和選單，且不在聊天室搜尋中顯示 UBC 底部欄。但該欄的位置會保留空白。
+Remove UBC bottom bar in Chat Search:
+移除聊天室搜尋中的 UBC 底部欄：
+If you check this setting, UBC will not display a bottom bar in Chat Search. The missing options are available in the Chat Search menu. This parameter is not available if you have disabled all UBC changes in Chat Search.
+如果你勾選此設定，UBC 將不會在聊天搜尋中顯示底部欄。缺失的選項可在聊天搜尋選單中找到。如果您已在“聊天搜尋”中禁用了所有 UBC 更改，則此參數不可用。
+Enable all UBC changes in the Wardrobe:
+在衣櫃中啟用所有 UBC 改動：
+If you uncheck this setting, UBC will use the standard BC Wardrobe.
+如果取消勾選此設定，UBC 將使用 BC 標準衣櫃。
+Chat Rooms
+聊天室
+Only Female
+僅限女性
+Only Male
+僅限男性
+Mixed
+混合
+Asylum
+精神病院
+I'm currently AFK. Please be patient or come back later!
+我現在正在掛機。請耐心等待或稍後再來！
+Random background
+隨機背景
+Magical lasers make disappear all bindings and toys on {tmpname}'s body.
+魔法鐳射讓{tmpname}身上的所有束縛和玩具消失。
+{tmpname} slowly heads for the door.
+{tmpname} 慢慢走向門口。
+{tmpname} is suddenly trapped on a Bondage Bench.
+{tmpname} 突然被困在束縛長椅上。
+{tmpname} is suddenly trapped in a Coffin
+{tmpname} 突然被困在棺材中
+{tmpname} is suddenly trapped in a Display Frame.
+{tmpname} 突然被困在展示框中。
+{tmpname} is suddenly trapped in a Kennel.
+{tmpname} 突然被困在狗籠中。
+{tmpname} is suddenly trapped in a Locker.
+{tmpname} 突然被困在儲物櫃中。
+{tmpname} is suddenly trapped on a Trolley.
+{tmpname} 突然被困在手推車上。
+{tmpname} is suddenly trapped in a Wooden Box.
+{tmpname} 突然被困在木箱中。
+{tmpname} is suddenly trapped on an X-Cross.
+{tmpname} 突然被困在 X 型十字架上。
+A teleportation attempt has been cancelled because not allowed.
+傳送嘗試已被取消，因為不被允許。
+Your message or whisper can't be sent because it does not respect the rules of doll talk.
+你的訊息或耳語無法傳送，因為它不符合人偶說話的規則。
+Your whisper can't be sent because you are in no-whisper mode.
+你的耳語無法傳送，因為你處於禁止耳語模式。
+Your whisper can't be sent because a BCX rule prevents you to whisper to this player.
+你的耳語無法傳送，因為 BCX 規則阻止你向此玩家耳語。
+Default background
+預設背景
+Current Mode
+當前模式
+Switch to Normal mode
+切換到普通模式
+Switch to High Fame mode
+切換到高知名度模式
+Actualisation
+更新
+Available options for Default and NPC card decks:
+預設和 NPC 牌組的可用選項：
+0 Original - 1 ABDL - 2 Asylum - 3 College - 4 Dominant
+0 原始 - 1 ABDL - 2 精神病院 - 3 學院 - 4 支配
+5 Liability - 6 Maid - 7 Pet - 8 Porn - 9 Shibari - 10 Extra
+5 責任 - 6 女僕 - 7 寵物 - 8 色情 - 9 束縛 - 10 額外
+Only for NPC: -1 = Deck defined by original BC code
+僅限 NPC: -1 = 由原始 BC 代碼定義的牌組
+If you change other parameters than the mode,
+如果您更改了模式以外的其他參數，
+click the Exit button, then come back to play
+請點選退出按鈕，然後返回遊戲
+High Fame level
+高知名度等級
+Cards in deck
+牌組中的卡牌數量
+Default card deck
+預設牌組
+NPC card deck
+NPC 牌組
+ULTRAbc {UBCver} Ready!
+ULTRAbc {UBCver} 已就緒！
+Changes
+更新日誌
+Preferences
+偏好設定
+Extensions
+擴充套件
+Select background
+選擇背景
+/uhelp
+在聊天中輸入
+in chat
+/uhelp
+Cosy Chalet
+舒適的小屋
+Random backgound
+隨機背景
+OUT
+離開
+Slow Exit
+緩慢離開
+Fast Exit
+快速離開
+FREE
+解縛
+Total Release
+完全解縛
+FilterMode
+篩選模式
+NormalMode
+普通模式
+Club Card
+俱樂部卡牌
+LARP
+體感對戰
+Magic Battle
+魔法對戰
+Pandora	 Prison
+潘多拉
+Wardrobe
+衣櫃
+First rooms with friends
+優先顯示有好友的房間
+AutoJoin feature:
+自動加入功能：
+Language
+語言
+Room Size
+房間人數
+Maximum Players in Room
+房間最大人數
+{tmpname} swallows a sleeping pill and drinks a glass of water. {pronoun1} falls asleep very quickly.
+{tmpname}吞下一片安眠藥並喝了一杯水。{pronoun1}很快就睡著了。
+{tmpname} feeds {name} a sleeping pill and gives {pronoun2} a glass of water. {name} falls asleep very quickly.
+{tmpname}喂{name}吃下一片安眠藥，並給{pronoun2}一杯水。{name}很快就睡著了。
+Disable shared background
+停用背景分享
+Enable shared background
+啟用背景分享
+Gold
+金
+Silver
+銀
+Bronze
+銅
+Keys found: {keys}.
+已找到的鑰匙：{keys}。
+Does not use ULTRAbc.
+未使用 ULTRAbc。
+Does not use Uwall.
+未使用 Uwall。
+Is an ULTRAbc user.
+是 ULTRAbc 使用者。
+UBC in no-escape mode
+UBC 處於禁止逃脫模式
+Has enabled Uwall.
+已啟用 Uwall。
+Has disabled Uwall.
+已停用 Uwall。
+You are now in real baby talk mode.
+你現在處於真正的嬰兒語模式。
+You are now in normal talk mode.
+你現在處於普通說話模式。
+You are now in real gag talk mode. Your current garbling level is {ngl}.
+你現在處於真正的口塞說話模式。你當前的含糊等級是{ngl}。
+They
+X也
+He
+他
+She
+她
+It
+它
+them
+X也
+him
+他
+her
+她
+it
+它
+their
+X也的
+his
+他的
+its
+它的
+they
+X也
+he
+他
+she
+她
+The options on this wheel go from 0 to {maxwh}.
+此輪盤上的選項範圍從 0 到{maxwh}。
+{tmpname} randomly forces an option of {tgpname}'s wheel.
+{tmpname}隨機強制選擇{tgpname}的輪盤選項。
+No result! Try again!
+沒有結果！再試一次！
+The moaner is not active.
+呻吟器未啟用。
+The moaner is active.
+呻吟器已啟用。
+Current moans profile: {profileName}
+當前呻吟設定檔：{profileName}
+No custom profile loaded.
+未載入自訂設定檔。
+The orgasm moan is not active. You will not moan while cumming.
+高潮呻吟未啟用。你在高潮時不會呻吟。
+The orgasm moan is active. You will moan while cumming.
+高潮呻吟已啟用。你在高潮時會呻吟。
+The spank moan is not active. You will not moan while being spanked.
+拍打呻吟未啟用。你被拍打時不會呻吟。
+The spank moan is active. You will moan while being spanked.
+拍打呻吟已啟用。你被拍打時會呻吟。
+The talk moan is not active. If you're vibed, you will not moan while speaking.
+說話呻吟未啟用。如果你被振動器影響，說話時不會呻吟。
+The talk moan is active. If you're vibed, you will moan while speaking.
+說話呻吟已啟用。如果你被振動器影響，說話時會呻吟。
+The whisper moan is not active. If you're vibed, you will not moan while whispering.
+耳語呻吟未啟用。如果你被振動器影響，耳語時不會呻吟。
+The whisper moan is active. If you're vibed, you will whisper while speaking.
+耳語呻吟已啟用。如果你被振動器影響，耳語時會呻吟。
+The tickle moan is not active. You will not moan while being tickled.
+撓癢呻吟未啟用。你被撓癢時不會呻吟。
+The tickle moan is active. You will moan while being tickled.
+撓癢呻吟已啟用。你被撓癢時會呻吟。
+The vibes moan is not active. If your vibrator's settings change, you will not moan.
+振動器呻吟未啟用。如果你的振動器設定改變，你不會呻吟。
+The vibes moan is active. If your vibrator's settings change, you will moan.
+振動器呻吟已啟用。如果你的振動器設定改變，你會呻吟。
+The xvibes moan is not active. If vibrator's settings of other players change, you will not moan.
+外部振動器呻吟未啟用。如果其他玩家的振動器設定改變，你不會呻吟。
+The xvibes moan is active. If vibrator's settings of other players change, you will moan.
+外部振動器呻吟已啟用。如果其他玩家的振動器設定改變，你會呻吟。
+Moaner Orgasm
+Moaner 高潮
+Moaner Target
+Moaner 目標
+(colorcode) (category) (target): changes color on current elements in specified category.
+（顏色代碼）（類別）（目標）：更改指定類別中當前元素的顏色。
+The allcolor command must be followed by a color code, a number corresponding to a category and optionally a target.\n \nThe color code must be in hex format: #RRGGBB or #RGB.\n \nThe numbers for the categories are: 1 = Items - 2 = Clothes (excluding cosplay) - 3 = Cosplay - 4 = Body - 5 = All categories.
+allcolor 命令後必須跟顏色代碼（十六進位制格式）、類別編號以及可選的目標。\n \n顏色代碼必須為十六進位制格式：#RRGGBB 或 #RGB。\n \n類別編號：1 = 物品 - 2 = 服裝（不包括 cosplay）- 3 = Cosplay - 4 = 身體 - 5 = 所有類別。
+Invalid color. Use hex format like #RRGGBB or #RGB.
+顏色無效。請使用 #RRGGBB 或 #RGB 這樣的十六進位制格式。
+Invalid category. Use a number between 1 and 5, for the category you want to color: 1 = Items - 2 = Clothes (excluding cosplay) - 3 = Cosplay - 4 = Body - 5 = All categories.
+類別無效。請使用 1 到 5 之間的數字指定要上色的類別：1 = 道具 - 2 = 衣服（不含 cosplay） - 3 = cosplay - 4 = 身體 - 5 = 所有類別。
+items.
+道具。
+clothes.
+衣服。
+body.
+身體。
+items, clothes, cosplay and body.
+道具、衣服、cosplay 和身體。
+New colors are used on {tmpname}'s {catname}
+新顏色已應用於 {tmpname} 的 {catname}
+New colors are used on {tgpname}'s {catname}
+新顏色已應用於 {tgpname} 的 {catname}
+(minutes): enters asylum, bypasses requirements.
+（分鐘）：進入精神病院，繞過要求。
+You must specify minutes if you are a patient.
+如果你是病人，你必須指定分鐘數。
+(animal) (words): speaks once as a specified animal.
+（動物）（話語）：以指定的動物身份說話。
+The atalk command must be followed by a number between 1 and 9 for the animal and the words you want to say.\nNote that it can't be used when you are in a 'permanent' animal talk mode.\nAvailable animals:\n1 bunny - 2 cow - 3 fox - 4 kitty - 5 mouse\n6 pig - 7 pony - 8 puppy - 9 wolfy
+atalk 命令後必須跟一個 1 到 9 之間的數字來表示動物，以及你想說的話。\n注意：當你處於'永久'動物說話模式時無法使用此命令。\n可用動物：\n1 兔子 - 2 奶牛 - 3 狐狸 - 4 小貓 - 5 老鼠\n6 豬 - 7 小馬 - 8 小狗 - 9 小狼
+Please include words to say after the animal number.
+請在動物編號後輸入要說的話。
+(vibe level) (orgasm mode) (lock time): puts heart locks on yourself and configures them.
+（振動等級）（高潮模式）（鎖定時間）：給自己戴上心形鎖並進行配置。
+The autoheart command must be followed by 3 numbers for vibe level, orgasm mode and lock time.\nNote that the heart lock requires a specific mod.\n \nAvailable vibe levels:\n0 = Off - 1 = Low - 2 = Medium - 3 = High \nAvailable orgasm modes:\n0 = Normal - 1 = Edge - 2 = Deny\nThe time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time.\nUse ? if you want a time randomly choosen by the game (between 1 and 720 hours).
+The autoheart command must be followed by 3 numbers for vibe level, orgasm mode and lock time.\nNote that the heart lock requires a specific mod.\n \nAvailable vibe levels:\n0 關閉 - 1 低 - 2 中 - 3 中 \nAvailable orgasm modes:\n0 正常 - 1 邊緣 - 2 拒絕 \nThe time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time.\nUse ? if you want a time randomly choosen by the game (between 1 and 720 hours).
+Heart locks applied and configured.
+心形鎖已鎖上並配置完成。
+: toggles on auto kick for 0 day old accounts.
+：切換自動踢出 0 天帳戶。
+AutoKick Ready.
+自動踢人準備就緒。
+AutoKick: Account was 0 days old.
+自動踢人：帳號年齡為 0 天。
+AutoKick Disabled.
+自動踢人已禁用。
+(number): uses a Bondage College or Bondage Teacher background as custom background.
+（編號）：使用 Bondage College 或 Bondage Teacher 背景作為自訂背景。
+The bg1 command must be followed by a number. List of available backgrounds:\nBONDAGE COLLEGE\n1 Art Class - 2, 3 Class - 4 Club - 5 College\n6 Dorm - 7 Dressing Room - 8 Gym Class\n9 to 12 Isolation Room - 13 to 16 Kinbaku Club\n17 to 26 Library - 27, 28 Lockers\n29 Running Track - 30, 31 Showers - 32 Theater\nBONDAGE TEACHER\n33, 34 Beach - 35, 36 Briefcase - 37 Bullseye\n38, 39 Class - 40 College - 41 Office
+bg1 命令後必須跟一個數字。背景列表：\nBONDAGE COLLEGE（束縛學院）\n1 藝術課 - 2, 3 教室 - 4 俱樂部 - 5 學院\n6 宿舍 - 7 更衣室 - 8 體育課\n9 至 12 隔離室 - 13 至 16 繩藝俱樂部\n17 至 26 圖書館 - 27, 28 儲物櫃\n29 跑道 - 30, 31 淋浴間 - 32 劇院\nBONDAGE TEACHER（束縛教師）\n33, 34 海灘 - 35, 36 公文包 - 37 靶心\n38, 39 教室 - 40 學院 - 41 辦公室
+(number): uses a Bondage Brawl background as standard background.
+（數字）：使用 Bondage Brawl 背景作為標準背景。
+The bg2 command must be followed by a number. List of Bondage Brawl backgrounds:\n1, 2 Balcony - 3 Ballroom - 4 to 12 Bandit Camp\n13 to 15 Barn - 16 to 18 Bathroom Olivia\n19 Bedroom Dungeon - 20 Bedroom Edward\n21, 22 Bedroom Isabella - 23 Bedroom Melody\n24 to 26 Bedroom Olivia - 27 to 32 Birch\n33 Black - 34 to 36 Camp Ground\n37 to 39 Castle - 40, 41 Clearing\n42 to 44 College - 45 to 47 Countess Hall\n48 Desert - 49, 50 Dungeon - 51, 52 Dungeon Cell\n53 to 55 Dungeon Storage - 56 Forest\n57 to 60 Forest Cabin - 61 Gas - 62 Green Plain\n63 to 73 Hall (1 to 4) - 74 to 79 Lake - 80 Maid Bed\n81 Mountain Path - 82, 83 Oak\n84 to 88 Plain - 89 Pond - 90, 91 Savannah\n92 to 94 Tent - 95, 96 Terrace\n97 Vulture Plain - 98, 99 Wine Cell
+bg2 命令後必須跟一個數字。Bondage Brawl 背景列表：\n1, 2 陽臺 - 3 舞廳 - 4 至 12 強盜營地\n13 至 15 穀倉 - 16 至 18 Olivia 浴室\n19 地牢臥室 - 20 Edward 臥室\n21, 22 Isabella 臥室 - 23 Melody 臥室\n24 至 26 Olivia 臥室 - 27 至 32 Birch\n33 黑色 - 34 至 36 營地\n37 至 39 城堡 - 40, 41 空地\n42 至 44 學院 - 45 至 47 女伯爵大廳\n48 沙漠 - 49, 50 地牢 - 51, 52 地牢牢房\n53 至 55 地牢儲藏室 - 56 森林\n57 至 60 森林小屋 - 61 氣體 - 62 綠色平原\n63 至 73 大廳（1 至 4）- 74 至 79 湖泊 - 80 女僕床\n81 山路 - 82, 83 橡樹\n84 至 88 平原 - 89 池塘 - 90, 91 熱帶草原\n92 至 94 帳篷 - 95, 96 露臺\n97 禿鷲平原 - 98, 99 酒窖
+: displays list of all available standard backgrounds
+：顯示所有可用標準背景的列表
+(bgnumber): displays locally clickable link to a specific standard background and embedded picture.
+（背景編號）：在本地顯示特定標準背景的可點選連結和嵌入圖片。
+The bgshow1 command must be followed by a number (use /bglist to get available numbers).
+bgshow1 命令後必須跟一個數字（使用 /bglist 獲取可用數字）。
+https://www.bondage-europe.com/{BCver}/BondageClub/Backgrounds/{name}.jpg
+https://www.bondage-europe.com/{BCver}/BondageClub/Backgrounds/{name}.jpg
+(bgnumber): sends in chat link to a specific standard background. When used with WCE feature, the link is clickable and the picture can be embedded in the chat.
+（背景編號）：傳送特定標準背景的連結到聊天中。與 WCE 功能一起使用時，連結可點選且圖片可嵌入聊天中。
+The bgshow2 command must be followed by a number (use /bglist to get available numbers).
+bgshow2 命令後必須跟一個數字（使用 /bglist 獲取可用數字）。
+(target): gives direct access to the profile description of any player in the chat room.
+（目標）：直接存取聊天室中任何玩家的個人資料描述。
+: boosts all your skills for one hour.
+：增強你所有的技能一小時。
+You feel all your skills boosted. Changes can be seen in information panel.
+你感覺所有的技能都得到了增強。變化可以在資訊面板中看到。
+(words): speaks once as a baby.
+（話語）：以嬰兒的身份說一次話。
+The btalk command must be followed by the words you want to say.
+btalk 命令後必須跟你想說的話。
+Your message can't be sent because it does not respect the rules of doll talk
+你的訊息無法傳送，因為它不符合玩偶說話的規則
+: installation of UBC GUI (to be used if it has failed during the initialisation).
+：安裝 UBC GUI（如果在初始化期間失敗則使用）。
+Check now the Extensions page!
+現在檢查擴充套件頁面！
+(zone): launches a Club Card Game against a specific NPC.
+（區域）：與特定的 NPC 進行俱樂部紙牌遊戲。
+The cgame command must include a zone.\nAvailable zones:\nasylum, cafe, infiltration, introduction, kidnap, larp,\nlounge, magic, movie, shibari, stable.\nYou need to click on the concerned NPC, then on the appropriate option.\nFor magic, the card option will appear after long dialog, exit and come back if you have started the quest requested by the kitsune, but didn't yet finished it.
+cgame 命令必須包含一個區域。\n可用區域：\nasylum（精神病院）、cafe（咖啡館）、infiltration（潛入）、\nintroduction（介紹）、kidnap（綁架）、\nlarp（真人角色扮演）、lounge（休息室）、magic（魔法）、\nmovie（電影）、shibari（繩藝）、stable（馬廄）。\n你需要點選相關的 NPC，然後點選適當的選項。\nFor magic, the card option will appear after long dialog, exit and come back if you have started the quest requested by the kitsune, but didn't yet finished it.
+(difficulty): starts chess.
+（難度）：開始國際象棋遊戲。
+The chess command must be followed by a number between 1 and 3.\n \nAvailable difficulty modes:\n1 easy\n2 normal\n3 hard\nNote that a full relog is required at the end of a chess game.
+chess 命令後必須跟一個 1 到 3 之間的數字。\n \n可用難度模式：\n1 簡單\n2 普通\n3 困難\n注意：國際象棋遊戲結束後需要完全重新登入。
+(target): changes clothes.
+（目標）：更改服裝。
+Magical lasers put random clothes on {tmpname}'s body.
+魔法鐳射在 {tmpname} 的身上隨機穿上了衣服。
+Magical lasers put random clothes on {tgpname}'s body.
+魔法鐳射在 {tgpname} 的身上隨機穿上了衣服。
+(custom name): creates a custom name, that does not require to satisfy some conditions.
+（自訂名字）：建立自訂名字，無需滿足某些條件。
+The cname command must be followed by the custom name you want to display in your profile.\nMore letters are accepted than for the official name, it can also include spaces and numbers.\nMaximum 20 characters (spaces included)!\nIt will work only between UBC users and replace the official name in the profile.\nUse None as name to go back to a profile without custom name.
+The cname command must be followed by the custom name you want to display in your profile.\nMore letters are accepted than for the official name, it can also include spaces and numbers.\nMaximum 20 characters (spaces included)!\nIt will work only between UBC users and replace the official name in the profile.\nUse 無 as name to go back to a profile without custom name.
+None
+無
+Custom name deleted
+自訂名字已刪除
+Custom name created or modified
+自訂名字已建立或修改
+Maximum 20 characters (spaces included)!
+最多 20 個字元（包括空格）！
+enters college, bypasses requirements.
+進入學院，繞過要求。
+(anim): gets an animation with color change.
+（動畫）：獲取帶有顏色變化的動畫。
+The colorchanger command:\nTo preselect, two choices exist, type: <b>/colorchanger hair</b> or <b>/colorchanger eyes</b>\nTo manually select area, type: <b>/colorchanger set</b> or <b>/colorchanger select</b> or <b>/colorchanger custom</b>\nManual selection can only target 10 areas at a time,\nthen requires to be reset to reuse, type: <b>/colorchanger stop</b> or <b>/colorchanger reset</b>\nOnly 1 target can be active at a time
+colorchanger 命令：\n預設選擇，有兩種選擇，輸入：<b>/colorchanger hair</b> 或 <b>/colorchanger eyes</b>\n手動選擇區域，輸入：<b>/colorchanger set</b> 或 <b>/colorchanger select</b> 或 <b>/colorchanger custom</b>\n手動選擇一次只能針對 10 個區域，\n然後需要重置才能重新使用，輸入：<b>/colorchanger stop</b> 或 <b>/colorchanger reset</b>\n一次只能啟用 1 個目標
+You have 5 seconds to click on target, select area. If successful, will be returned. If not, retry
+你有 5 秒鐘時間點選目標，選擇區域。如果成功，將會返回。如果沒有，請重試
+(member number) (owning days) (owner name): sets a custom owner, that will be displayed in your profile.
+（成員編號）（所屬天數）（主人名字）：設定自訂主人，將顯示在您的個人資料中。
+The cowner command must be followed by the member number of the wished owner, the number of days corresponding to this owning, and the name of the custom owner.\nThis custom owner can be any player of the game, even yourself or a sub that you own.\nThe number of owning days can't exceed the number of days you are in the game.\nMaximum 20 characters for the name (spaces included)!\nIt will work only between UBC users and replace the official info in the profile.\nUse None as name to go back to a profile without custom owner.
+The cowner command must be followed by the member number of the wished owner, the number of days corresponding to this owning, and the name of the custom owner.\nThis custom owner can be any player of the game, even yourself or a sub that you own.\nThe number of owning days can't exceed the number of days you are in the game.\nMaximum 20 characters for the name (spaces included)!\nIt will work only between UBC users and replace the official info in the profile.\nUse 無 as name to go back to a profile without custom owner.
+Usage: cowner <memberNumber> <days> <name> (name can contain spaces). Use 'None' as name to delete custom owner.
+Usage: cowner <memberNumber> <days> <name> (name can contain spaces). Use '無' as name to delete custom owner.
+Invalid member number. It must be a positive integer.
+成員編號無效。必須是正整數。
+Invalid days. It must be a positive integer.
+天數無效。必須是正整數。
+The number of owning days can't exceed the number of days you are in the game ({gameDaysNumber}).
+所屬天數不能超過您進入遊戲的天數（{gameDaysNumber}）。
+Name cannot be empty. Use 'None' to remove the custom owner.
+Name cannot be empty. Use '無' to remove the custom owner.
+Maximum 20 characters for the name (spaces included)!
+名字最多 20 個字元（包括空格）！
+none
+無
+Name contains invalid characters. Allowed: letters, numbers, spaces, apostrophe (') and hyphen (-).
+名字包含無效字元。允許使用：字母、數字、空格、撇號（'）和連字元（-）。
+Custom owner deleted
+自訂主人已刪除
+Custom owner created or modified
+自訂主人已建立或修改
+(custom title): creates a custom title, that does not require to satisfy some conditions.
+（自訂頭銜）：建立自訂頭銜，無需滿足某些條件。
+The ctitle command must be followed by the custom title you want to display in your profile.\nIt can be an original title or an existing official title, for which you don't satisfy some conditions.\nMaximum 25 characters (spaces included)!\nIt will work only between UBC users.\nThis title will not be displayed on the Titles screen.\nUse None as title to go back to a profile without custom title.
+The ctitle command must be followed by the custom title you want to display in your profile.\nIt can be an original title or an existing official title, for which you don't satisfy some conditions.\nMaximum 25 characters (spaces included)!\nIt will work only between UBC users.\nThis title will not be displayed on the Titles screen.\nUse 無 as title to go back to a profile without custom title.
+Custom title deleted
+自訂頭銜已刪除
+Custom title created or modified
+自訂頭銜已建立或修改
+Maximum 25 characters (spaces included)!
+最多 25 個字元（包括空格）！
+: causes an orgasm.
+：引起高潮。
+(number): changes game difficulty.
+（數字）：更改遊戲難度。
+The difficulty command must be followed by a number between 0 and 3.\n \nAvailable difficulty modes:\n0 roleplay\n1 regular\n2 hardcore\n3 extreme
+difficulty 命令後必須跟一個 0 到 3 之間的數字。\n \n可用難度模式：\n0 角色扮演\n1 普通\n2 硬核\n3 極限
+(font) (size): changes font in BC.
+（字型）（大小）：更改 BC 中的字型。
+The font command must be followed by a font number and optionally a size number.\nSupported fonts: 0 Arial - 1 Times New Roman\n2 Papyrus - 3 Comic Sans - 4 Impact\n5 Helvetica Neue - 6 Verdana - 7 Century Gothic\n8 Georgia - 9 Courrier New - 10 Copperplate\nSizes: 0 Small - 1 Medium - 2 Large
+font 命令後必須跟一個字型編號，以及可選的大小編號。\n支援的字型：\n0 Arial（宋體）- 1 Times New Roman（時報體）\n2 Papyrus（草紙體）- 3 Comic Sans（漫畫體）\n4 Impact（衝擊體）- 5 Helvetica Neue（黑體）\n6 Verdana（Verdana 體）- 7 Century Gothic（哥特體）\n8 Georgia（佐治亞體）- 9 Courrier New（新 Courier 體）\n10 Copperplate（銅板體）\n大小：0 小 - 1 中 - 2 大
+(lobby): gives access to friendlist in current lobby.
+（大廳）：在當前大廳中存取好友列表。
+(minigame): launches a minigame.
+（小遊戲）：啟動一個小遊戲。
+The game command must include a minigame.\nAvailable minigames:\ncarrot, cleaning, dojo, drinks, hurdle, kidnap, movie1,\nmovie2, puppy, rhythm, tennis1, tennis2, tennis3,\ntraining, whippony.\nTennis1 = easy, tennis2 = normal, tennis3 = hard\nTraining is the trainer version of the hurdle game.\nYou need generally to click on the NPC and select the appropriate options in the dialogs.
+game 命令必須包含一個小遊戲。\n可用小遊戲：\ncarrot（胡蘿蔔）、cleaning（清潔）、dojo（道場）、\ndrinks（飲料）、hurdle（跨欄）、kidnap（綁架）、\nmovie1（電影 1）、movie2（電影 2）、puppy（小狗）、\nrhythm（節奏）、tennis1（網球 1）、tennis2（網球 2）、\ntennis3（網球 3）、training（訓練）、\nwhippony（鞭打小馬）。\nTennis1 = 簡單，tennis2 = 普通，tennis3 = 困難\nTraining 是跨欄遊戲的訓練師版本。\n你通常需要點選 NPC 並在對話方塊中選擇合適的選項。
+(minutes) (level):  enters ggts training in asylum for the specified time and level.
+（分鐘）（等級）：在精神病院進行指定時間和等級的 ggts 訓練。
+The ggts command must be followed by two numbers to  specify minutes and level (1-6).
+ggts 命令後必須跟兩個數字，分別指定分鐘數和等級（1-6）。
+{tmpname} gets grabbed by two maids and locked in the asylum for {minutes} minutes of training with the Good Girl Training System Level {level}.
+{tmpname} 被兩個女僕抓住並鎖在精神病院，進行 {minutes} 分鐘的 Good Girl Training System Level {level} 訓練。
+(talkmode) (words): speaks once in specified gag talk.
+（說話模式）（話語）：以指定的口塞說話模式說一次話。
+The gtalk command must be followed by a number between 0 and 10, then the words you want to say.\n \nAvailable talk modes:\n0 real gag talk (based on currently worn gags and other items restraining talking)\n1 almost no gag talk\n2 very light gag talk\n3 light gag talk\n4 easy gag talk\n5 normal gag talk\n6 medium gag talk\n7 heavy gag talk\n8 better heavy gag talk\n9 very heavy gag talk\n10 total gag talk
+gtalk 命令後必須跟一個 0 到 10 之間的數字，然後是你想說的話。\n \n可用說話模式：\n0 真實口塞說話（基於當前佩戴的口塞和其他限制說話的物品）\n1 幾乎無口塞說話\n2 很輕口塞說話\n3 輕度口塞說話\n4 簡單口塞說話\n5 普通口塞說話\n6 中等口塞說話\n7 重度口塞說話\n8 更好重度口塞說話\n9 非常重度口塞說話\n10 完全口塞說話
+Please include words to say after the gagtalk level.
+請在口塞交談等級後輸入要說的話。
+(target) (hint): adds or changes a hint for current locks with passwords.
+（目標）（提示）：為當前帶密碼的鎖新增或修改提示。
+The hint command must be followed by a target and the hint you want to add to locks with password.
+hint 命令後必須跟一個目標和你想新增到密碼鎖的提示。
+A hint has been added to {tgpname}'s locks with password.
+已為 {tgpname} 的密碼鎖新增了提示。
+(level): sets your arousal level (in all cases).
+（等級）：設定你的興奮等級（在所有情況下）。
+The horny command must be followed by a number between 0 and 100.
+horny 命令後必須跟一個 0 到 100 之間的數字。
+Your arousal level has been modified.
+你的興奮等級已被修改。
+: gives info (code, password, time left) for lock used on worn item in selected slot.
+：獲取所選槽位上穿戴物品的鎖的資訊（密碼、口令、剩餘時間）。
+You can't use this command according your settings.
+根據你的設定，你無法使用此命令。
+You have 5 seconds to click on yourself or another player. If successful, you will get infos about the lock for the selected slot.
+你有 5 秒鐘時間點選自己或其他玩家。如果成功，你將獲得所選槽位的鎖的相關資訊。
+Combination Padlock
+組合密碼鎖
+AssetGroup = {Target}
+部位組 = {Target}
+Locked with {Lock}
+鎖具：{Lock}
+Portal Link Padlock
+傳送門連線鎖
+Safeword Padlock
+安全詞鎖
+Password Padlock
+密碼鎖
+Timer Password Padlock
+計時密碼鎖
+Timer Padlock
+五分鐘計時鎖
+Mistress Timer Padlock
+女王計時鎖
+Lovers Timer Padlock
+愛人計時鎖
+Owner Timer Padlock
+主人計時鎖
+Best Friend Timer Padlock
+好友計時器鎖
+Heart Padlock
+心鎖
+Devious Padlock
+邪惡鎖
+(target): goes or sends to invisible mode (scripts need to be allowed in BC settings).
+（目標）：進入或傳送到隱身模式（需要在 BC 設定中允許指令碼）。
+To use the invisible command on yourself, you need first to allow Scripts in BC settings.
+要對自身使用 invisible 命令，你需要先在 BC 設定中允許指令碼。
+Magical lasers make {tmpname} completely invisible.
+魔法鐳射使 {tmpname} 完全隱形。
+To use the invisible command on other players, they need first to allow Scripts in BC settings.
+要對其他玩家使用 invisible 命令，他們需要先在 BC 設定中允許指令碼。
+Magical lasers make {tgpname} completely invisible.
+魔法鐳射使 {tgpname} 完全隱形。
+(colorcode): changes color of worn item in selected slot.
+（顏色代碼）：更改所選槽位中穿戴物品的顏色。
+The itemcolor command needs to be followed by a color code in the format #000000 to change the color of a worn item in a slot selected by mouse click.
+itemcolor 命令後必須跟一個顏色代碼，格式為 #000000，以透過滑鼠點選更改所選槽位中穿戴物品的顏色。
+You have 5 seconds to click on yourself. If successful, the color of the worn item in selected slot will be changed. If not, retry.
+你有 5 秒鐘時間點選自己。如果成功，所選槽位中穿戴物品的顏色將被更改。如果沒有，請重試。
+Item color changed.
+物品顏色已更改。
+(hours): keeps your keys safe in the vault.
+（小時）：將你的鑰匙安全存放在金庫中。
+The keydeposit command must be followed by a number higher than 0.
+keydeposit 命令後必須跟一個大於 0 的數字。
+{tmpname}'s keys are now safe in the vault for {hours} hours.
+{tmpname} 的鑰匙現在安全地存放在金庫中，時長為 {hours} 小時。
+: kills UBC/Moaner parameters saved locally.
+：刪除本地儲存的 UBC/Moaner 參數。
+<b>Warning</b>: This command will kill all UBC/Moaner parameters saved locally. Use it only if some parameters don't seem to work. Confirm by typing: <b>/killpar yes</b>
+<b>警告</b>：此命令將刪除所有本地儲存的 UBC/Moaner 參數。僅在似乎有參數無法工作時使用。輸入 <b>/killpar yes</b> 確認
+All UBC/Moaner parameters have been deleted. Make a full logout/login then use the appropriate commands to set the parameters that you like.
+所有 UBC/Moaner 參數已被刪除。請完全登出/登入，然後使用適當的命令設定你喜歡的參數。
+(layernumber) (colorcode) changes a layer color for worn item in saved Item Slot
+（層編號）（顏色代碼）更改已儲存物品槽中穿戴物品的圖層顏色
+First use the <b>/layershow</b> command to click on worn item, get useful info about layer colors and save Item Slot.\nThe layerset command must be followed by an layer number (-1 for all layers) and a color code in the format #000000 for the worn item in the previously saved Item Slot.\nIf you enter a non-numeric layer, it will be interpreted as 0 (zero). If the entered color does not exist, you will go back to the default color.
+首先使用 <b>/layershow</b> 命令點選穿戴物品，獲取有關圖層顏色的有用資訊並儲存物品槽。\nlayerset 命令後必須跟一個圖層編號（-1 表示所有圖層）和一個顏色代碼（格式為 #000000），用於之前儲存的物品槽中的穿戴物品。\n如果輸入非數字圖層，將被解釋為 0（零）。如果輸入的顏色不存在，將返回預設顏色。
+<b>Warning</b>: First use the <b>/layershow</b> command to get useful info and save Item Slot.
+<b>警告</b>：首先使用 <b>/layershow</b> 命令獲取有用資訊並儲存物品槽。
+Layer color changed for layer {layer}.
+圖層顏色已更改，圖層編號：{layer}。
+Layer color changed for all layers.
+所有圖層的顏色已更改。
+gives info about layer colors of a specific worn item + saves Item Slot
+獲取特定穿戴物品的圖層顏色資訊 + 儲存物品槽
+You have 5 seconds to click on yourself. If successful, you will get infos and the Item Slot will be saved. If not, retry.
+你有 5 秒鐘時間點選自己。如果成功，你將獲得資訊並儲存物品槽。如果沒有，請重試。
+No way to change color
+無法更改顏色
+Layer {ly} = {Name} - {Color2}
+圖層 {ly} = {Name} - {Color2}
+Layer {ly} = {Name1} - {Name2} - {Color2}
+圖層 {ly} = {Name1} - {Name2} - {Color2}
+Item Slot saved.
+物品槽已儲存。
+(target) (locktype) (other parameters): adds locks to all lockable items on specified target.
+（目標）（鎖類型）（其他參數）：為指定目標的所有可鎖定物品新增鎖。
+The lock command has several syntaxes:\n/lock (target) (locktype) for locks 1 to 8, 17 to 20\n/lock (target) (locktype) (r) for lock 9\n/lock (target) (locktype) (code) for lock 10\n/lock (target) (locktype) (password) (r) for locks 11 and 12\n/lock (target) (locktype) (minutes) (h) (i) (r) - locks 13 to 15\n/lock (target) (locktype) (pw) (minutes) (h) (i) (r) - lock 16\nALWAYS SPECIFY THE TARGET. Lock types:\n1 Metal (default when not specified) - 2 Exclusive\n3 Intricate - 4 High Security - 5 Pandora\n6 Mistress - 7 Lover - 8 Owner - 9 Five Minutes\n10 Combination - 11 Safeword - 12 Password\n13 Mistress Timer - 14 Lover Timer - 15 Owner Timer\n16 Timer Password - 17 Family - 18 Lewd Crest\n19 Devious (if enabled) - 20 Heart (if enabled)\nLocks 18, 19 and 20 require a specific mod\nFor a full registering of the devious locks, use the save button of DOGS interface OR the setdevious command\n\n<b>/lock par</b> for info about other parameters
+lock 命令有多種語法：\n/lock (目標) (鎖類型) 用於鎖 1 到 8、17 到 20\n/lock (目標) (鎖類型) (r) 用於鎖 9\n/lock (目標) (鎖類型) (代碼) 用於鎖 10\n/lock (目標) (鎖類型) (口令) (r) 用於鎖 11 和 12\n/lock (目標) (鎖類型) (分鐘數) (h) (i) (r) - 鎖 13 到 15\n/lock (目標) (鎖類型) (口令) (分鐘數) (h) (i) (r) - 鎖 16\n必須指定目標。鎖類型：\n1 金屬（預設，未指定時）- 2 專屬\n3 複雜 - 4 高階安全 - 5 潘多拉\n6 女主人 - 7 愛人 - 8 主人 - 9 五分鐘\n10 組合 - 11 安全詞 - 12 密碼\n13 女主人計時器 - 14 愛人計時器 - 15 主人計時器\n16 計時器密碼 - 17 家族 - 18 色慾紋章\n19 邪惡（如果啟用）- 20 心 (如果啟用)\n鎖 18, 19 和 20 需要特定的模組\n若要完整記錄這些複雜的鎖，請使用 DOGS 介面上的“儲存”按鈕，或執行 `setdevious` 命令。\n\n使用 <b>/lock par</b> 獲取有關其他參數的資訊
+Special parameters of lock command:\ncode must be between 0 and 9999.\npassword is limited to 8 characters.\nmaximum time = 240 minutes for locks 13 and 16,\n10080 minutes for lock 14,\n50400 minutes for lock 15\nUse ? if you want a time randomly choosen by the game\n \nOptional parameters:\nh to hide the timer,\ni to enable time input from other players,\nr for item removal when correct password entered\nor lock timer runs out.\n \nTip: replace h and/or i by another character when you need to skip them.
+lock 命令的特殊參數：\n代碼必須在 0 到 9999 之間。\n口令限制為 8 個字元。\n最長時間 = 鎖 13 和 16 為 240 分鐘，\n鎖 14 10080 分鐘， \n鎖 15 50400 分鐘 \n如果你想讓遊戲隨機選擇時間，使用 ?\n \n可選參數：\nh 隱藏計時器，\ni 啟用其他玩家的時間輸入，\nr 輸入正確密碼後移除物品\n或鎖計時器結束時。\n \n提示：當你需要跳過它們時，用其他字元替換 h 和/或 i。
+Magical lasers make appear locks on {tgpname}'s body.
+魔法鐳射使鎖出現在 {tgpname} 的身上。
+(accountname) (password): logs in a new account.
+（帳戶名）（密碼）：登入新帳戶。
+The login command must be followed by an account name and a password
+login 命令後必須跟一個帳戶名和密碼
+: toggles fog in current mapped room.
+：切換當前地圖房間的霧氣。
+disabled
+已禁用
+enabled
+已啟用
+Fog in current mapped room is {status}. No visible effect if you have enabled full vision in mapped rooms.
+當前地圖房間的霧氣已{status}。如果你在地圖房間中啟用了全視，則沒有明顯效果。
+: forces map access in current normal room (only for yourself).
+：強制在當前普通房間中進入地圖（僅對自己有效）。
+(keynumber) (action): finds or loses all keys or a specific key for current mapped chat room.
+（鑰匙編號）（操作）：查詢或丟失當前地圖聊天室的所有鑰匙或特定鑰匙。
+The mapkeys command must be followed by two numbers.\n1st number: 1 = Gold key - 2 = Silver key - 3 = Bronze key - 4 = All keys.\n2nd number: 1 = Find - 2 = Lose.
+mapkeys 命令後必須跟兩個數字。\n第 1 個數字：1 = 黃金鑰匙 - 2 = 白銀鑰匙 - 3 = 青銅鑰匙 - 4 = 所有鑰匙。\n第 2 個數字：1 = 查詢 - 2 = 丟失。
+You haven't entered the map.
+你還沒有進入地圖。
+: gives infos about location of players in current mapped chat room.
+：獲取當前地圖聊天室中玩家位置的資訊。
+Real presence in map: YES
+在地圖中的真實存在：是
+Real presence in map: {presence}
+在地圖中的真實存在：{presence}
+Real presence in map: ?
+在地圖中的真實存在：？
+This player has enabled the UBC cheat to get coordinates of other players in the map.
+該玩家啟用了 UBC 作弊功能，可獲取地圖中其他玩家的座標。
+Location Sharing blocked - {exinfo}
+位置分享已遮蔽 - {exinfo}
+Does not have entered map
+還沒有進入地圖
+(x-position): changes your X coordinate in the map.
+（x-座標）：更改你在地圖中的 x 座標。
+The mapx command must be followed by a number between 0 and 39.
+mapx 命令後必須跟一個 0 到 39 之間的數字。
+You don't have entered map!
+你還沒有進入地圖！
+West
+西
+East
+東
+(y-position): changes your Y coordinate in the map.
+（y-座標）：更改你在地圖中的 y 座標。
+The mapy command must be followed by a number between 0 and 39.
+mapy 命令後必須跟一個 0 到 39 之間的數字。
+North
+北
+South
+南
+(target): gives coordinates in the map.
+（目標）：獲取地圖中的座標。
+Real presence in map:
+在地圖中的真實存在：
+YES
+是
+NO
+否
+(value): changes zoom level in the map rooms.
+（數值）：更改地圖房間的縮放級別。
+The mapzoom command must be followed by a number between 7 and 50.
+mapzoom 命令後必須跟一個 7 到 50 之間的數字。
+Zoom level modified! Enjoy!
+縮放級別已修改！盡情享受吧！
+: gives max statistics.
+：顯示最大統計資訊。
+Changes made! A few other things have to be set with the /roleplay and /rolequit commands.
+更改已完成！還需要使用 /roleplay 和 /rolequit 命令設定一些其他內容。
+: gives infos about MBS wheels of fortune in current chat room.
+：獲取當前聊天室中 MBS 命運之輪的資訊。
+Does not have a wheel of fortune.
+沒有命運之輪。
+Does not have a MBS wheel of fortune.
+沒有 MBS 命運之輪。
+Has a MBS wheel of fortune.
+有 MBS 命運之輪。
+Does not have custom options on this wheel.
+這個輪子上沒有自訂選項。
+Error reading custom options.
+讀取自訂選項時出錯。
+(option) (message): creates custom message for a specific command.
+（選項）（訊息）：為特定命令建立自訂訊息。
+The message command must be followed by an option and the message you want instead of the default message.\nEach option corresponds to a command, a 't' prefix being added for using on other players.\nOptions on yourself: clothes, invisible, lock, naked, pet, randomize, restrain, solidity, totalrelease, underwear, unlock, untie, visible\nOptions on other players: tclothes, tinvisible, tlock, tnaked, tpet, trandomize, trestrain, tsolidity, ttotalrelease, tunderwear, tunlock, tuntie, tvisible\n \nWhen writing your message, don't forget that your name or nickname will be added before it\nWhen acting on another player, the target name or nickname will be added after the message\nUse ? as message to go back to default message\nUse ! as message to select silent mode (no message)
+message 命令後必須跟一個選項和你想要替代預設訊息的訊息。\n每個選項對應一個命令，新增 't' 字首可用於其他玩家。\n自身選項：clothes（服裝）、invisible（隱身）、lock（上鎖）、naked（裸體）、pet（寵物）、randomize（隨機）、restrain（束縛）、solidity（堅固）、totalrelease（完全釋放）、underwear（內衣）、unlock（解鎖）、untie（解開）、visible（可見）\n他人選項：tclothes、tinvisible、tlock、tnaked、tpet、trandomize、trestrain、tsolidity、ttotalrelease、tunderwear、tunlock、tuntie、tvisible\n \n編寫訊息時，請記住你的名字或暱稱將新增在訊息之前\n對其他玩家操作時，目標名字或暱稱將新增在訊息之後\n使用 ? 作為訊息可返回預設訊息\n使用 ! 作為訊息可選擇靜默模式（無訊息）
+<p style='background-color:#5fbd7a'>ULTRAbc: Silent mode saved for {option} command on yourself.</p>
+<p style='background-color:#5fbd7a'>ULTRAbc：已為你自身的 {option} 命令儲存靜默模式。</p>
+<p style='background-color:#5fbd7a'>ULTRAbc: Back to default message for {option} command on yourself.</p>
+<p style='background-color:#5fbd7a'>ULTRAbc：已為你自身的 {option} 命令恢復預設訊息。</p>
+<p style='background-color:#5fbd7a'>ULTRAbc: New message saved for {option} command on yourself.</p>
+<p style='background-color:#5fbd7a'>ULTRAbc：已為你自身的 {option} 命令儲存新訊息。</p>
+<p style='background-color:#5fbd7a'>ULTRAbc: Silent mode saved for {option2} command on other players.</p>
+<p style='background-color:#5fbd7a'>ULTRAbc：已為對其他玩家使用的 {option2} 命令儲存靜默模式。</p>
+<p style='background-color:#5fbd7a'>ULTRAbc: Back to default message for {option2} command on other players.</p>
+<p style='background-color:#5fbd7a'>ULTRAbc：已為對其他玩家使用的 {option2} 命令恢復預設訊息。</p>
+<p style='background-color:#5fbd7a'>ULTRAbc: New message saved for {option2} command on other players.</p>
+<p style='background-color:#5fbd7a'>ULTRAbc：已為對其他玩家使用的 {option2} 命令儲存新訊息。</p>
+(mission): goes to infiltration room and forces a specific mission.
+（任務）：進入潛入房間並強制指定特定任務。
+The mission command must include a mission.\nAvailable missions:\nburglar, kidnap, rescue, retrieve, sabotage.\nFull random mission with random.
+mission 命令必須包含一個任務。\n可用任務：\nburglar（盜竊）、kidnap（綁架）、rescue（救援）、retrieve（尋回）、sabotage（破壞）。\n使用 random 可完全隨機任務。
+: displays current status of the moaner.
+：顯示 moaner 的當前狀態。
+(MemberNumber|Name|Nickname)(Message): sends a whisper to a player.
+（成員編號 | 名字 | 暱稱）（訊息）：向玩家傳送耳語。
+(target): removes clothes.
+（目標）：移除衣服。
+Magical lasers make disappear the clothes on {tmpname}'s body.
+魔法鐳射使 {tmpname} 身上的衣服消失。
+Magical lasers make disappear the clothes on {tgpname}'s body.
+魔法鐳射使 {tgpname} 身上的衣服消失。
+(minutes): stays in NPC Pandora prison.
+（分鐘）：停留在 NPC 潘多拉監獄。
+The npcprison command must be followed by a number higher than 0
+npcprison 命令後必須跟一個大於 0 的數字
+{tmpname} gets grabbed by two maids and sent to NPC Pandora prison for {minutes} minutes.
+{tmpname} 被兩個女僕抓住並送往 NPC 潘多拉監獄，時長為 {minutes} 分鐘。
+(parameter): restores/saves/loads outfit (including restraints).
+（參數）：恢復/儲存/載入服裝（包括束縛）。
+Options for outfit command:\n<b>All these options include the restraints</b>, so it's also a good bondage tool.\nTo restore your outfit to what it was before entering room, type: <b>/outfit reset</b> or <b>/outfit restore</b> or <b>/outfit revert</b>\nThree outfits can be saved by using <b>/outfit save1</b> or <b>/outfit save2</b> or <b>/outfit save3</b>\nTo load saved outfits, type: <b>/outfit load1</b> or <b>/outfit load2</b> or <b>/outfit load3</b>\nYou will have 5 seconds to click on target. Retry if the saving/loading was unsuccessful\nThese saves last only 1 login session.\nTo save outfits between sessions, use the <b>Export button</b> in wardrobe\nYou will have the outfit saved as a code. You can copy and paste it elsewhere.\nThen you can use the <b>Import buttons</b> to load it later.
+outfit 命令的選項：\n<b>所有這些選項都包括束縛</b>，所以它也是一個很好的束縛工具。\n要將你的服裝恢復到進入房間之前的狀態，輸入：<b>/outfit reset</b> 或 <b>/outfit restore</b> 或 <b>/outfit revert</b>\n可以儲存三套服裝，使用 <b>/outfit save1</b> 或 <b>/outfit save2</b> 或 <b>/outfit save3</b>\n要載入已儲存的服裝，輸入：<b>/outfit load1</b> 或 <b>/outfit load2</b> 或 <b>/outfit load3</b>\n你將有 5 秒鐘時間點選目標。如果儲存/載入不成功，請重試\n這些儲存僅持續 1 次登入會話。\n要在會話之間儲存服裝，使用衣櫥中的 <b>匯出按鈕</b>\n你將獲得儲存為代碼的服裝。你可以複製並貼上到其他地方。\n然後你可以使用 <b>匯入按鈕</b> 稍後載入它。
+You have 5 seconds to click on target. If successful, the outfit will be loaded. If not, retry.
+你有 5 秒鐘時間點選目標。如果成功，服裝將被載入。如果沒有，請重試。
+Outfit {args} command not executed as no any saved outfit has been found.
+未找到已儲存的服裝，{args} 命令未執行。
+Outfit {args} command executed.
+{args} 命令已執行。
+Outfit reset-restore-revert command executed.
+服裝恢復命令已執行。
+You have 5 seconds to click on target. If successful, the outfit will be saved. If not, retry.
+你有 5 秒鐘時間點選目標。如果成功，服裝將被儲存。如果沒有，請重試。
+(number): changes your item permission.
+（數字）：更改你的物品權限。
+The permission command must be followed by a number.\nThe effect will be visible in your profile.\n0 Everyone, no exceptions\n1 Everyone, except blacklist\n2 Owner, Lover, whitelist & Dominants\n3 Owner, Lover and whitelist only\n4 Owner and Lover only\n5 Owner only
+permission 命令後必須跟一個數字。\n效果將在你的個人資料中顯示。\n0 所有人，無例外\n1 所有人，黑名單除外\n2 主人、愛人、白名單和支配者\n3 僅限主人、愛人和白名單\n4 僅限主人和愛人\n5 僅限主人
+(target): becomes a fully restrained pet.
+（目標）：變成完全束縛的寵物。
+{tmpname} becomes a cute pet.
+{tmpname} 變成了一隻可愛的寵物。
+{tgpname} becomes a cute pet.
+{tgpname} 變成了一隻可愛的寵物。
+(MemberNumber)(Message): sends a beep to a player.
+（成員編號）（訊息）：向玩家傳送提示音。
+: direct access to Preferences menu.
+：直接進入偏好設定選單。
+(action): leaves the club very fast.
+（動作）：非常快速地離開俱樂部。
+poofs away.
+噗的一聲消失了。
+(pose) (target): changes the pose of any player.
+（姿勢）（目標）：更改任何玩家的姿勢。
+The pose2 command must be followed by a pose and optionally a target.\n \nAvailable poses:\narmsfree, belly, boxtied, cuffed, elbowtied,\nkneel1, kneel2, legsclosed, legsopen, pet,\nspreadarms1, spreadarms2, spreadeagle1\nspreadeagle2, spreadlegs, stand, suspension,\ntapedhands. Only on yourself: exercise, jump.\nUse <b>/pose2 reset</b> (target) to back to neutral pose.\nIf WCE is enabled, use <b>/pose baseupper</b> only on yourself when /pose2 reset fails.
+pose2 命令後必須跟一個姿勢，還可以加上目標。\n \n可用姿勢：\narmsfree, belly, boxtied, cuffed, elbowtied,\nkneel1, kneel2, legsclosed, legsopen, pet,\nspreadarms1, spreadarms2, spreadeagle1\nspreadeagle2, spreadlegs, stand, suspension,\ntapedhands。僅限自己使用：exercise, jump。\n使用 <b>/pose2 reset</b>（目標）恢復自然姿勢。\n如果啟用了 WCE，當 /pose2 reset 無效時，可僅對自己使用 <b>/pose baseupper</b>。
+{tmpname} relaxes {pronoun3} arms.
+{tmpname} 放鬆了{pronoun3}手臂。
+{tmpname} relaxes on {pronoun3} belly.
+{tmpname} 趴在{pronoun3}肚子上。
+{tmpname} puts {pronoun3} arms behind {pronoun3} back.
+{tmpname} 把{pronoun3}手臂放在背後。
+{tmpname} puts {pronoun3} arms out like {pronoun4} is handcuffed.
+{tmpname} 伸出{pronoun3}手臂，像是被手銬銬住。
+{tmpname} puts {pronoun3} arms behind {pronoun3} back, elbows almost touching.
+{tmpname} 把{pronoun3}手臂放在背後，手肘幾乎接觸。
+{tmpname} kneels down.
+{tmpname} 跪下。
+{tmpname} kneels down and opens {pronoun3} legs.
+{tmpname} 跪下並張開{pronoun3}雙腿。
+{tmpname} stands up and closes {pronoun3} legs.
+{tmpname} 站起來並閉上{pronoun3}雙腿。
+{tmpname} stands up normally on {pronoun3} feet.
+{tmpname} 正常站立在{pronoun3}腳上。
+{tmpname} relaxes on all fours.
+{tmpname} 四肢著地放鬆。
+{tmpname} raises {pronoun3} hands.
+{tmpname} 舉起{pronoun3}手。
+{tmpname} raises the hands above {pronoun3} head.
+{tmpname} 把手舉過{pronoun3}頭頂。
+{tmpname} raises {pronoun3} hands and spreads {pronoun3} legs.
+{tmpname} 舉起{pronoun3}手並張開{pronoun3}雙腿。
+{tmpname} raises the hands above {pronoun3} head and spreads {pronoun3} legs.
+{tmpname} 把手舉過{pronoun3}頭頂並張開{pronoun3}雙腿。
+{tmpname} spreads {pronoun3} legs.
+{tmpname} 張開{pronoun3}雙腿。
+{tmpname} stands up.
+{tmpname} 站起來。
+{tmpname} is now in an acrobatic pose in suspension.
+{tmpname} 現在擺出懸吊的雜技姿勢。
+{tmpname} puts {pronoun3} arms out like {pronoun3} hands are taped.
+{tmpname} 伸出{pronoun3}手臂，像是手被膠帶纏住。
+{tmpname} jumps with joy.
+{tmpname} 高興地跳了起來。
+You're too heavily tied to exercise.
+您被綁得太緊，無法鍛鍊。
+{tmpname} makes {pronoun3} workout.
+{tmpname} 進行{pronoun3}鍛鍊。
+{tmpname} lets {tgpname} relax {tgpr3} arms.
+{tmpname} 讓 {tgpname} 放鬆{tgpr3}手臂。
+{tmpname} forces {tgpname} to stay on {tgpr3} belly.
+{tmpname} 強迫 {tgpname} 趴在{tgpr3}肚子上。
+{tmpname} forces {tgpname} to put the arms behind {tgpr3} back.
+{tmpname} 強迫 {tgpname} 把手臂放在背後。
+{tmpname} forces {tgpname} to put the arms out like {tgpr4} handcuffed.
+{tmpname} 強迫 {tgpname} 伸出手臂，像是{tgpr4}被手銬銬住。
+{tmpname} forces {tgpname} to put the arms behind her back, elbows almost touching.
+{tmpname} 強迫 {tgpname} 把手臂放在背後，手肘幾乎接觸。
+{tmpname} helps {tgpname} to kneel down.
+{tmpname} 幫助 {tgpname} 跪下。
+{tmpname} helps {tgpname} to kneel down, forcing {tgpr3} legs open.
+{tmpname} 幫助 {tgpname} 跪下，強迫{tgpr3}雙腿張開。
+{tmpname} helps {tgpname} to stand up with {tgpr3} legs closed.
+{tmpname} 幫助 {tgpname} 站起來並閉上{tgpr3}雙腿。
+{tmpname} helps {tgpname} to stand up normally on {tgpr3} feet.
+{tmpname} 幫助 {tgpname} 正常站立在{tgpr3}腳上。
+{tmpname} forces {tgpname} on all fours.
+{tmpname} 強迫 {tgpname} 四肢著地。
+{tmpname} helps {tgpname} to raise {tgpr3} hands.
+{tmpname} 幫助 {tgpname} 舉起{tgpr3}手。
+{tmpname} forces {tgpname} to raise the hands above {tgpr3} head.
+{tmpname} 強迫 {tgpname} 把手舉過{tgpr3}頭頂。
+{tmpname} forces {tgpname} to raise the hands and spread the legs.
+{tmpname} 強迫 {tgpname} 舉手並張開雙腿。
+{tmpname} forces {tgpname} to raise the hands above the head and spread the legs.
+{tmpname} 強迫 {tgpname} 把手舉過頭頂並張開雙腿。
+{tmpname} forces {tgpname} to spread {tgpr3} legs.
+{tmpname} 強迫 {tgpname} 張開{tgpr3}雙腿。
+{tmpname} helps {tgpname} to stand up.
+{tmpname} 幫助 {tgpname} 站起來。
+{tmpname} forces {tgpname} in an acrobatic pose in suspension.
+{tmpname} 強迫 {tgpname} 擺出懸吊的雜技姿勢。
+{tmpname} forces {tgpname} to put the arms out like {tgpr3} hands are taped.
+{tmpname} 強迫 {tgpname} 伸出手臂，像是手被膠帶纏住。
+(minutes): stays in online Pandora prison.
+（分鐘）：停留在線上潘多拉監獄。
+The prison command must be followed by a number higher than 0. It will provoke an automatic relog before sending you to prison.\nIf you use it when you are alone in a room, it will be a new room automatically created.\nIt is recommended to use it in an existing Pandora room that you have first entered as normal player.\nIf you use it in an existing non-Pandora room, there will be no any timer, but the Pandora guards will be active though during the requested time.\nFor a correct working in all cases, be sure to have enabled the appropriate Immersion settings to auto-remake rooms.
+prison 命令後必須跟一個大於 0 的數字。它將在你被送入監獄之前自動重新登入。\n如果你獨自在房間中使用，它將自動建立一個新房間。\n建議你在現有的潘多拉房間中使用，首先作為普通玩家進入。\n如果你在現有的非潘多拉房間中使用，將沒有任何計時器，但潘多拉守衛將在請求的時間內啟用。\n為了在所有情況下正常工作，請確保已啟用適當的沉浸設定以自動重建房間。
+(action): leaves room.
+（動作）：離開房間。
+(target): naked + underwear + clothes + restrain commands.
+（目標）：裸體 + 內衣 + 服裝 + 束縛命令。
+Magical lasers apply random clothes and bindings on {tmpname}'s body.
+魔法鐳射在 {tmpname} 的身上應用隨機的服裝和束縛。
+Magical lasers apply random clothes and bindings on {tgpname}'s body.
+魔法鐳射在 {tgpname} 的身上應用隨機的服裝和束縛。
+: relogs.
+：重新登入。
+: temporarily removes slave/owner collar.
+：暫時移除奴隸/主人項圈。
+: resets difficulty, thereby quitting it.
+：重置難度，從而退出。
+<b>Warning</b>: Resetting difficulty will incur a 7-day waiting period to rechange. Confirm by typing: <b>/resetdifficulty yes</b>
+<b>警告</b>：重置難度將導致 7 天的等待期才能再次更改。輸入 <b>/resetdifficulty yes</b> 確認
+Difficulty reset, select a new one in settings.
+難度已重置，請在設定中選擇新的難度。
+: erases your inventory.
+：清空你的物品欄。
+<b>Warning</b>: You will lose many clothes and items, you will need to buy them again. Confirm by typing: <b>/resetinventory yes</b>
+<b>警告</b>：你將失去許多服裝和物品，需要重新購買。輸入 <b>/resetinventory yes</b> 確認
+Accomplished. Visit store to buy new clothes and items.
+已完成。前往商店購買新服裝和物品。
+: erases your nickname.
+：刪除你的暱稱。
+<b>Warning</b>: You will lose your nickname. Confirm by typing: <b>/resetnickname yes</b>
+<b>警告</b>：你將失去你的暱稱。輸入 <b>/resetnickname yes</b> 確認
+Accomplished. You no longer have a nickname.
+已完成。你不再有暱稱了。
+(target): adds random restraints.
+（目標）：新增隨機束縛。
+Magical lasers apply random restraints on {tmpname}'s body.
+魔法鐳射在 {tmpname} 的身上應用隨機的束縛。
+Magical lasers apply random restraints on {tgpname}'s body.
+魔法鐳射在 {tgpname} 的身上應用隨機的束縛。
+(role): starts to play a role
+（角色）：開始扮演一個角色
+The roleplay command must include a role.\nYou will be able to check the changes in your profile.\n \nAvailable roles:\nclubmistress, clubslave, doctor, escapedpatient,\nheadmaid, kidnapper, maid, magician, magus,\nmasterkidnapper, mistress, nurse, oracle, patient,\npermanentpatient, sage, sorcerer, warlock, witch, wizard.\nBe careful with clubslave, you will be forced to complete contract. Similar warning for escapedpatient.
+roleplay 命令必須包含一個角色。\n你將能夠在你的個人資料中檢視變化。\n \n可用角色：\nclubmistress（俱樂部女主人）、clubslave（俱樂部奴隸）、doctor（醫生）、escapedpatient（逃跑病人）、\nheadmaid（女僕長）、kidnapper（綁架者）、maid（女僕）、magician（魔術師）、magus（法師）、\nmasterkidnapper（綁架頭目）、mistress（女主人）、nurse（護士）、oracle（先知）、patient（病人）、\npermanentpatient（永久病人）、sage（聖人）、sorcerer（術士）、warlock（男巫）、witch（女巫）、wizard（巫師）。\n小心 clubslave，你將被迫完成契約。escapedpatient 也有類似的警告。
+(role or club area): ceases to play a role
+（角色或俱樂部區域）：停止扮演角色
+The rolequit command must include a role or clubarea.\nYou will be able to check the changes in your profile.\n \nAvailable roles or areas:\nasylum to cease being doctor, nurse, patient or permanent patient.\nclubslave to break the club slave contract.\nggts to leave ggts training (back to level 0).\nkidnapper to cease being kidnapper or master kidnapper.\nmagician to cease one of the 8 magic roles.\nmanagement or mistress to cease being mistress or club mistress.\nsorority or maid to cease being maid or headmaid.
+rolequit 命令必須包含一個角色或俱樂部區域。\n你將能夠在你的個人資料中檢視變化。\n \n可用的角色或區域：\nasylum（精神病院）停止扮演醫生、護士、病人或永久病人。\nclubslave（俱樂部奴隸）解除俱樂部奴隸契約。\nggts 離開 ggts 訓練（回到等級 0）。\nkidnapper（綁架者）停止扮演綁架者或綁架頭目。\nmagician（魔術師）停止扮演 8 個魔法角色之一。\nmanagement（管理層）或 mistress（女主人）停止扮演女主人或俱樂部女主人。\nsorority（姐妹會）或 maid（女僕）停止扮演女僕或女僕長。
+: removes specific item.
+：移除特定物品。
+You have 5 seconds to click on target, select area. If successful, will be returned. If not, retry.
+你有 5 秒鐘時間點選目標，選擇區域。如果成功，將會返回。如果沒有，請重試。
+: opens chat search in current lobby.
+：在當前大廳中開啟聊天搜尋。
+(lock time) (anticheat1) (anticheat2): sets the time and the anticheats (commands/buttons) for all current devious locks on yourself.
+（鎖定時間）（反作弊1）（反作弊2）：為自己身上當前所有邪惡鎖具設定時間和反作弊（命令/按鈕）。
+The setdevious command must be followed by three numbers for lock time and anticheat options.\nThe time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time.\nUse ? if you want a time randomly choosen by the game (between 1 and 720 hours).\nFor the anticheat options, use 0 ( = disabled) or 1 ( = enabled).\nNote: the settings will not automatically be reflected in the DOGS interface, you will see them only after a full relog.\nIt is recommended to make this full relog immediately after correct execution of this command to preserve the updated data.
+setdevious 命令後必須跟三個數字，分別表示鎖定時間和反作弊選項。\n時間以小時為單位，最少 1 小時。0 表示無限時間。\n如果想讓遊戲隨機選擇時間（1 到 720 小時之間），請使用 ?。\n反作弊選項：0（= 禁用）或 1（= 啟用）。\n注意：這些設定不會自動反映在 DOGS 介面中，需要完全重新登入後才能看到。\n建議在命令正確執行後立即完全重新登入，以儲存更新後的資料。
+Settings for your devious locks have been updated. Please make now a full relog to preserve the updated data!
+您的邪惡鎖具設定已更新。請現在完全重新登入，以儲存更新後的資料！
+(model) (front shield) (back shield) (tamper protection) (orgasm mode): changes the settings of worn Futuristic Chastity Belt.
+（型號）（前護罩）（後護罩）（防篡改）（高潮模式）：更改穿戴的未來貞操帶的設定。
+The sfchaste command must be followed by 5 numbers for model, front shield, back shield, tamper protection and orgasm mode.\n \nAvailable models: \n0 Prototype - 1 High-Security\n2 Training - 3 Neo\n \nAvailable front shields:\n0 Open - 1 Locked\n \nAvailable back shields:\n0 Open - 1 Locked\n \nAvailable tamper protections:\n0 Disabled - 1 Belt - 2 All items\n \nAvailable orgasm modes:\n0 Allow - 1 Punish
+sfchaste 命令後必須跟 5 個數字，分別表示型號、前護罩、後護罩、防篡改和高潮模式。\n \n可用型號：\n0 原型機 - 1 高安全性\n2 訓練型 - 3 新型\n \n可用前護罩：\n0 開放 - 1 鎖定\n \n可用後護罩：\n0 開放 - 1 鎖定\n \n可用防篡改選項：\n0 禁用 - 1 腰帶 - 2 所有物品\n \n可用高潮模式：\n0 允許 - 1 懲罰
+The settings of your Futuristic Chastity Belt have been modified.
+你的未來貞操帶設定已修改。
+: (slot) (sensibility) (intensity): changes mode of worn device shock in a specific slot.
+：（槽位）（靈敏度）（強度）：更改特定槽位中穿戴的電擊裝置的模式的。
+The shock command must be followed by two (or three) numbers:\n- a number for the concerned slot:\n0 = Arms - 1 = Breast - 2 = Butt - 3 = Devices - 4 = Neck - 5 = Neck Accessories - 6 = Nipples - 7 = Pelvis - 8 = Vulva\n \n- a number for the sensibility of the shock device in this slot:\n0 = Off - 1 = Low - 2 = Medium - 3 = High \n- a number for the intensity of the shocks:\n1 = Low - 2 = Medium - 3 = High \nNote that most devices don't need the last parameter as they refer to a level combining sensibility and intensity!\nSeveral devices can't be disabled. For the Obedience Belt, use 0 (disabled) or 1 (enabled).\nThis command does not support the Futuristic Chastity Belt and the Futuristic Training Belt.
+shock 命令後必須跟兩個（或三個）數字：\n- 第一個數字表示相關槽位：\n0 = 手臂 - 1 = 胸部 - 2 = 臀部 - 3 = 裝置 - 4 = 頸部 - 5 = 頸部配飾 - 6 = 乳頭 - 7 = 骨盆 - 8 = 陰部\n \n- 第二個數字表示該槽位中電擊裝置的靈敏度：\n0 = 關閉 - 1 = 低 - 2 = 中 - 3 = 高\n- 第三個數字表示電擊的強度：\n1 = 低 - 2 = 中 - 3 = 高\n注意：大多數裝置不需要最後一個參數，因為它們引用的是結合靈敏度和強度的級別！\n某些裝置無法禁用。對於服從腰帶，使用 0（禁用）或 1（啟用）。\n此命令不支援未來貞操帶和未來訓練腰帶。
+Settings changed for one of your shock devices!
+你的一個電擊裝置的設定已更改！
+(target): uses the sleeping pill on yourself or another player.
+（目標）：對自己或其他玩家使用安眠藥。
+(action): slowly leaves the room.
+（動作）：緩慢離開房間。
+slowly heads for the door.
+慢慢走向門口。
+(value) (target): changes the solidity of most current bindings.
+（數值）（目標）：更改當前大多數束縛的堅固度。
+The solidity command must be followed by a number between 1 and 99, and optionally a target.\nTo escape special restraints (Futuristic Crate, Wooden Rack, Armbinder Suit), use the value 1.
+solidity 命令後必須跟一個 1 到 99 之間的數字，以及可選的目標。\n要逃脫特殊束縛（未來箱子、木製刑架、手臂束縛服），使用數值 1。
+The solidity value must be between 1 and 99.
+solidity 值必須在 1 到 99 之間。
+Magical lasers make disappear the special restraints that kept {tmpname} prisoner.
+魔法鐳射使困住 {tmpname} 的特殊束縛消失。
+The solidity of most current bindings has been changed.
+當前大多數束縛的堅固度已更改。
+Magical lasers make disappear the special restraints that kept {tgpname} prisoner.
+魔法鐳射使困住 {tgpname} 的特殊束縛消失。
+The solidity of most current {tgpname}'s bindings has been changed by {tmpname}.
+{tmpname} 已更改 {tgpname} 當前大多數束縛的堅固度。
+(target) (option): allows access to target's wheel of fortune, even when not displayed.
+（目標）（選項）：允許存取目標的命運之輪，即使未顯示。
+The spin command must be followed by the target whose wheel of fortune interests you, and optionally a mode.\nAvailable modes:\na = automatic real spinning (only the options selected by the wheel creator)\ni = info about the maximum of options on the wheel\nr = full random spinning (includes also the options not selected by the wheel creator)\nTip: use the i mode before the r mode, it will correctly initialise the messages.\nNote that roleplay is disabled by a and r modes!
+spin 命令後必須跟你想使用的命運之輪的目標，以及可選的模式。\n可用模式：\na = 自動真實旋轉（僅限輪子建立者選擇的選項）\ni = 獲取輪子上最多選項的資訊\nr = 完全隨機旋轉（包括輪子建立者未選擇的選項）\n提示：在使用 r 模式之前先使用 i 模式，它將正確初始化訊息。\n注意：i 和 r 模式會禁用角色扮演！
+Bad luck! This player does not have a wheel of fortune.
+運氣不好！該玩家沒有命運之輪。
+(stuttermode) (words): speaks once in a specified stuttering mode.
+（結巴模式）（話語）：以指定的結巴模式說一次話。
+The stalk command must be followed by a number between 1 and 4 for the stuttering mode and the words you want to say.\nNote that it can't be used when you are in a 'permanent' stuttering mode.\n \nAvailable stuttering modes:\n1 light stuttering\n2 normal stuttering\n3 heavy stuttering\n4 total stuttering
+stalk 命令後必須跟一個 1 到 4 之間的數字表示結巴模式，以及你想說的話。\n注意：當你處於'永久'結巴模式時無法使用此命令。\n \n可用結巴模式：\n1 輕度結巴\n2 普通結巴\n3 重度結巴\n4 完全結巴
+You can't use this command because you are in a 'permanent' stuttering mode
+你無法使用此命令，因為你正處於'永久'結巴模式
+Please include words to say after the stuttering mode.
+請在結巴模式後新增要說的話。
+: leaves chatroom, goes to store, shows hidden items.
+：離開聊天室，前往商店，顯示隱藏物品。
+(sides): rolls a superdice.
+（面數）：擲一個超級骰子。
+The superdice command must be followed by a number between 2 and 999999999.
+superdice 命令後必須跟一個 2 到 999999999 之間的數字。
+{tmpname} rolls a superdice of {sides} sides. The result is {Result}.
+{tmpname} 擲了一個{sides}面的超級骰子。結果是 {Result}。
+(number): changes chat color theme.
+（編號）：更改聊天顏色主題。
+The theme command must be followed by a number between 0 and 3.
+theme 命令後必須跟一個 0 到 3 之間的數字。
+(options) shows/hides Credits and/or NPCs on login screen, when Themed mod used
+（選項）：在使用 Themed 模組時，在登入畫面上顯示/隱藏製作人員名單和/或 NPC
+The thmlogin command can be used only if Themed mod is enabled.\nIt must be followed by a number between 1 and 3.\n1 = Credits - 2 = NPCs - 3 = 1 + 2.
+thmlogin 命令僅在啟用 Themed 模組時才可使用。\n它後必須跟一個 1 到 3 之間的數字。\n1 = 製作人員名單 - 2 = NPC - 3 = 1 + 2。
+{msg}Current status:
+{msg}當前狀態：
+Settings for login screen modified!
+登入畫面的設定已修改！
+(minutes): stays in the isolation cell.
+（分鐘）：停留在隔離牢房中。
+The timercell command must be followed by a number higher than 0.
+timercell 命令後必須跟一個大於 0 的數字。
+{tmpname} gets grabbed by two maids and locked in a timer cell for {minutes} minutes.
+{tmpname} 被兩個女僕抓住並鎖進計時牢房{minutes}分鐘。
+(title): chooses a new title (from A to K).
+（稱號）：選擇一個新的稱號（從 A 到 D）。
+The title1 command must be followed by a title.\nIt will also change required parameters to get the title.\nYou will be able to check the changes in your profile.\n \nAvailable titles:\nadmiral, agent, alien, angel, archbishop, archjudge,\nbaby, bishop, bondagebaby, bondagemaid, brat, bunny,\ncaptain, champion, clubslave, coldbloodhorse,\ncollegestudent, concubus, demon, diaperlover,\ndiaperprince, diaperprincess, doctor, doll, dragon,\ndrone, drow, duchess, duke.
+title1 命令後必須跟一個稱號。\n它還將更改獲得該稱號所需的參數。\n你將能夠在你的個人資料中檢視變化。\n \n可用稱號：\nadmiral（上將）、agent（特工）、alien（外星人）、\nangel（天使）、archbishop（大主教）、\narchjudge（審判長）、baby（寶貝）、bishop（主教）、\nbondagebaby（束縛寶貝）、bondagemaid（束縛女僕）、\nbrat（頑童）、bunny（兔子）、captain（隊長）、\nchampion（冠軍）、clubslave（俱樂部奴隸）、\ncoldbloodhorse（冷血馬）、collegestudent（大學生）、\nconcubus（夢魔）、demon（惡魔）、\ndiaperlover（尿布愛好者）、diaperprince、\ndiaperprincess、doctor（醫生）、\ndoll（人偶）、dragon（龍）、drone（無人機）、\ndrow（黑暗精靈）、duchess（女公爵）、duke（公爵)。
+(title): chooses a new title (from E to K).
+（稱號）：選擇一個新的稱號（從 E 到 K）。
+The title2 command must be followed by a title.\nIt will also change required parameters to get the title.\nYou will be able to check the changes in your profile.\n \nAvailable titles:\nelf, escapedpatient, farmhorse, femboy, flyingpegasus,\nfoal, foxy, freeuse, god, goddess, goodboy, goodgirl,\ngoodone, goodslave, goodslaveboy, goodslavegirl\nheadmaid, hotbloodhorse, houdini, incubus, \ninfiltrator, judge, kidnapper, king, kitten.
+title2 命令後必須跟一個稱號。\n它還將更改獲得該稱號所需的參數。\n你將能夠在你的個人資料中檢視變化。\n \n可用稱號：\nelf（精靈）、escapedpatient（逃跑病人）、\nfarmhorse（農場馬）、femboy（偽娘）、\nflyingpegasus（飛馬）、foal（小馬駒）、foxy（狐狸）、\nfreeuse（公用）、god（神）、goddess（女神）、\ngoodboy（好男孩）、goodgirl（好女孩）、\ngoodone（好人）、goodslave（好奴隸）、\ngoodslaveboy（好男奴）、goodslavegirl（好女奴）、\nheadmaid（女僕長）、hotbloodhorse（熱血馬）、\nhoudini（胡迪尼）、incubus（夢魔）、\ninfiltrator（滲透者）、judge（法官）、\nkidnapper（綁架者）、king（國王）、kitten（小貓）。
+(title): chooses a new title (from L to Q).
+（稱號）：選擇一個新的稱號（從 L 到 Q）。
+The title3 command must be followed by a title.\nIt will also change required parameters to get the title.\nYou will be able to check the changes in your profile.\n \nAvailable titles:\nladyluck, liege, littleone, lordfortune, magician, magus,\nmaid, majesticalicorn, majesty, master, masterkidnapper,\nmatron, missy, mistree, mistress, mole, monster, nawashi,\nnurse, operative, oracle, patient, patriarch, patron,\npermanentpatient, pet, pixie, primaris, prince, princess,\npuddlemaker, puppy, queen.
+title3 命令後必須跟一個稱號。\n它還將更改獲得該稱號所需的參數。\n你將能夠在你的個人資料中檢視變化。\n \n可用稱號：\nladyluck（幸運女士）、liege（君主）、littleone（小可愛）、\nlordfortune（財富領主）、magician（魔術師）、\nmagus（法師）、maid（女僕）、\nmajesticalicorn（莊嚴獨角獸）、majesty（陛下）、\nmaster（主人）、masterkidnapper（綁架頭目）、\nmatron（女舍監）、missy（小姐）、mistree（樹先生）、\nmistress（女主人）、mole（鼴鼠）、 monster、\nnawashi（繩師）、nurse（護士）、operative（特工）、\noracle（先知）、patient（病人）、patriarch（族長）、\npatron（贊助人）、permanentpatient（永久病人）、\npet（寵物）、pixie（小精靈）、primaris（首席）、\nprince（王子）、princess（公主）、puddlemaker、\npuppy（小狗）、queen（女王)。
+(title): chooses a new title (from R to Z).
+（稱號）：選擇一個新的稱號（從 R 到 Z）。
+The title4 command must be followed by a title.\nIt will also change required parameters to get the title.\nYou will be able to check the changes in your profile.\n \nAvailable titles:\nsage, shapeshifter, shiningunicorn, sissy, sorcerer,\nsuccubus, superhero, superheroine, superspy, switch,\nthing, tomboy, turtle, vampire, warlock,\nwarmbloodhorse, wildmustang, witch, wizard, wolf.
+title4 命令後必須跟一個稱號。\n它還將更改獲得該稱號所需的參數。\n你將能夠在你的個人資料中檢視變化。\n \n可用稱號：\nsage（聖人）、shapeshifter、\nshiningunicorn（閃耀獨角獸）、sissy（娘娘腔）、\nsorcerer（術士）、succubus（魅魔）、\nsuperhero（超級英雄）、superheroine（超級女英雄）、\nsuperspy（超級間諜）、switch（雙向）、thing（東西）、\ntomboy（假小子）、turtle（海龜）、vampire（吸血鬼）、\nwarlock（男巫）、warmbloodhorse（溫血馬）、\nwildmustang（野馬）、witch（女巫）、\nwizard（巫師）、 wolf。
+(target): removes all bindings, collar, harness, chastity, toys.
+（目標）：移除所有束縛、項圈、胸帶、貞操帶、玩具。
+Magical lasers make disappear all bindings and toys on {tgpname}'s body.
+魔法鐳射使{tgpname}身上的所有束縛和玩具消失。
+(membernumber): adds a player to the list allowing to teleport you.
+（成員編號）：將一個玩家新增到允許傳送你的列表中。
+The tplistadd command must be followed by the member number of the player that you allow to teleport you.
+tplistadd 命令後必須跟一個玩家的成員編號，允許其傳送你。
+(membernumber): removes a player from the list allowing to teleport you.
+（成員編號）：從允許傳送你的列表中移除一個玩家。
+The tplistremove command must be followed by the member number of the player who is no more allowed to teleport you.
+tplistremove 命令後必須跟一個玩家的成員編號，該玩家將不再被允許傳送你。
+displays the list of players allowed to teleport you.
+顯示允許傳送你的玩家列表。
+Tplist:
+傳送列表：
+(visor) (deafening module) (chin strap): changes the settings of a worn Techno Helmet
+（面罩）（隔音模組）（下巴帶）：更改穿戴的科技頭盔的設定
+The trsee command must be followed by 3 numbers for visor, deafening module and chin strap.\n \nAvailable visors:\n0 No visor - 1 transparent\n2 light tinted - 3 heavy tinted\n4 opaque - 5 hypnotic\n \nAvailable deafening modules:\n0 no module\n1 light\n2 heavy\n3 noise-cancelling\n \nAvailable options for chin strap:\n0 No chin strap\n1 chin strap
+trsee 命令後必須跟 3 個數字，分別表示面罩、隔音模組和下巴帶。\n \n可用面罩：\n0 無面罩 - 1 透明\n2 淺色染色 - 3 深色染色\n4 不透明 - 5 催眠\n \n可用隔音模組：\n0 無模組\n1 輕度\n2 重度\n3 降噪\n \n可用下巴帶選項：\n0 無下巴帶\n1 下巴帶
+The settings of your Techno Helmet have been modified.
+你的科技頭盔設定已修改。
+(category): displays the ULTRAbc commands.
+（類別）：顯示 ULTRAbc 命令。
+The uhelp is organized into categories. Use <b>/uhelp</b> (category). List of categories:\n<b>admin</b> = commands only for chat room admins.\n<b>bondage</b> = commands related to bondage.\n<b>character</b> = commands related to your character.\n<b>chat</b> = commands with extra features in chat room.\n<b>clothing</b> = commands related to the clothes.\n<b>escape</b> = commands related to escape.\n<b>fun</b> = commands related to fun, pain and pleasure.\n<b>info</b> = commands that give infos.\n<b>maps</b> = commands related to hybrid and map rooms.\n<b>misc</b> = help, info, login and Ulist commands.\n<b>settings</b> = commands to customize ULTRAbc.\n<b>talking</b> = commands related to talking.\n<b>visual</b> = commands related to animations and background.\n<b>zones</b> = commands related to game zones.\nSeveral commands require or allow to specify a target. It can be a real name, a nickname or a member number.\nVisit also our <a href='https://github.com/tetris245/ULTRAbc/wiki' target='_blank'>Wiki</a> and join our <a href='https://steamcommunity.com/groups/ULTRAbc' target='_blank'>Steam community</a>
+uhelp 按類別組織。使用 <b>/uhelp</b> （類別）。類別列表：\n<b>admin</b> = 僅限聊天室管理員的命令。\n<b>bondage</b> = 與束縛相關的命令。\n<b>character</b> = 與你的角色相關的命令。\n<b>chat</b> = 在聊天室中具有額外功能的命令。\n<b>clothing</b> = 與服裝相關的命令。\n<b>escape</b> = 與逃脫相關的命令。\n<b>fun</b> = 與樂趣、痛苦和愉悅相關的命令。\n<b>info</b> = commands that give infos.\n<b>maps</b> = 與混合房間和地圖房間相關的命令。\n<b>misc</b> = 幫助、資訊、登入和 Ulist 命令。\n<b>settings</b> = 自訂 ULTRAbc 的命令。\n<b>talking</b> = 與說話相關的命令。\n<b>visual</b> = 與動畫和背景相關的命令。\n<b>zones</b> = 與遊戲區域相關的命令。\n某些命令需要或允許指定目標。它可以是真名、暱稱或成員編號。\n也請存取我們的 <a href='https://github.com/tetris245/ULTRAbc/wiki' target='_blank'>Wiki</a> 並加入我們的 <a href='https://steamcommunity.com/groups/ULTRAbc' target='_blank'>Steam 社群</a>
+Admin commands\n<b>/autokick</b> = toggles on auto kick for 0 day old accounts.\n<b>/bg1</b> (number) = uses a Bondage College/Teacher background as custom background. /bg1 to get the list.\n<b>/bg2</b> (number) = uses a Bondage Brawl background as standard background. /bg2 to get the list.
+管理員命令\n<b>/autokick</b> = 切換自動踢出 0 天帳戶。\n<b>/bg1</b> （數字）= 使用 Bondage College/Teacher 背景作為自訂背景。使用 /bg1 獲取列表。\n<b>/bg2</b> （數字）= 使用 Bondage Brawl 背景作為標準背景。使用 /bg2 獲取列表。
+Bondage commands - * = more info when using\n<b>/autoheart</b> = puts/configures heart locks on yourself. *\n<b>/hint</b> (target) (hint) = adds or changes a hint for all current locks with password.\n<b>/lock</b> = adds locks on all lockable items. *\n<b>/outfit</b> = restores/saves/loads outfit (including restraints). *\n<b>/pet</b> (target) = becomes a fully restrained pet.\n<b>/randomize</b> (target) = naked + underwear + clothes + restrain commands.\n<b>/restrain</b> (target) = adds random restraints.\n<b>/setdevious</b> = configures all your current devious locks. *\n<b>/solidity</b> (value) (target) = changes the solidity of most current bindings. Value must be between 1 and 99.\n<b>/spin</b> (target) (option) = access to any (hidden) wheel. *\n<b>/weaken</b> = weakens all your skills for one hour.
+束縛命令 - * = 使用時獲取更多資訊\n<b>/autoheart</b> = puts/configures heart locks on yourself. *\n<b>/hint</b> （目標）（提示）= 為所有帶密碼的鎖新增或更改提示。\n<b>/lock</b> = 為所有可鎖定物品新增鎖。*\n<b>/outfit</b> = 恢復/儲存/載入服裝（包括束縛）。*\n<b>/pet</b> （目標）= 成為完全受束縛的寵物。\n<b>/randomize</b> （目標）= 裸體 + 內衣 + 服裝 + 束縛命令。\n<b>/restrain</b> （目標）= 新增隨機束縛。\n<b>/setdevious</b> = configures all your current devious locks. *\n<b>/solidity</b> （數值）（目標）= 更改當前大多數束縛的堅固度。數值必須在 1 到 99 之間。\n<b>/spin</b> （目標）（選項）= 存取任何命運之輪，即使隱藏的。*\n<b>/weaken</b> = 削弱你所有的技能一小時。
+Character commands - * = more info when using\n<b>/cname</b> (custom name) = creates a custom name. *\n<b>/cowner</b> (member number) (owning days) (owner name) = sets a custom owner. *\n<b>/ctitle</b> (custom title) = creates a custom title. *\n<b>/difficulty</b> (number) = changes game difficulty. *\n<b>/maxstatistics</b> = gives max statistics.\n<b>/permission</b> (number) = changes your item permission *\n<b>/resetinventory</b> = erases your inventory.\n<b>/resetnickname</b> = erases your nickname.\n<b>/roleplay</b> (rolehere) = starts a role. *\n<b>/rolequit</b> (role or clubarea here) = ceases to play a role. *\n<b>/title1</b> (newtitlehere) = chooses a new title (from A to D). *\n<b>/title2</b> (newtitlehere) = chooses a new title (from E to K). *\n<b>/title3</b> (newtitlehere) = chooses a new title (from L to Q). *\n<b>/title4</b> (newtitlehere) = chooses a new title (from R to Z). *
+角色命令 - * = 使用時獲取更多資訊\n<b>/cname</b> (custom name) = creates a custom name. *\n<b>/cowner</b> (member number) (owning days) (owner name) = sets a custom owner. *\n<b>/ctitle</b> (custom title) = creates a custom title. *\n<b>/difficulty</b> （數字）= 更改遊戲難度。*\n<b>/maxstatistics</b> = 給予最大統計值。\n<b>/permission</b> （數字）= 更改你的物品權限 *\n<b>/resetinventory</b> = 清空你的物品欄。\n<b>/resetnickname</b> = 刪除你的暱稱。\n<b>/roleplay</b> （角色）= 開始扮演角色。*\n<b>/rolequit</b> （角色或俱樂部區域）= 停止扮演角色。*\n<b>/title1</b> （新稱號）= 選擇一個新的稱號（從 A 到 D）。*\n<b>/title2</b> （新稱號）= 選擇一個新的稱號（從 E 到 K）。*\n<b>/title3</b> （新稱號）= 選擇一個新的稱號（從 L 到 Q）。*\n<b>/title4</b> （新稱號）= 選擇一個新的稱號（從 R 到 Z）。*
+Chat commands - * = more info when using\n<b>/bio</b> (target) = sees profile of any player in chat room.\n<b>/font</b> (newfont) (size) = changes font in BC. *\n<b>/frlist</b> = gives access to friendlist in current lobby.\n<b>/search</b> = opens chat search in current lobby.\n<b>/theme</b> (number) = changes chat color theme. Number between 0 and 3.
+聊天命令 - * = 使用時獲取更多資訊\n<b>/bio</b> （目標）= 檢視聊天室中任何玩家的資料。\n<b>/font</b> （新字型）（大小）= 更改 BC 中的字型。*\n<b>/frlist</b> = 在當前大廳中存取好友列表。\n<b>/search</b> = 在當前大廳中開啟聊天搜尋。\n<b>/theme</b> （數字）= 更改聊天顏色主題。數字在 0 到 3 之間。
+Clothing commands - * = more info when using\n<b>/clothes</b> (target) = changes clothes.\n<b>/naked</b> (target) = removes clothes.\n<b>/outfit</b> (options) = restores/saves/loads outfit (including restraints). *\n<b>/underwear</b> (target) = changes underwear.\n<b>/wexport</b> (target) = fully exports outfit in UBC/BCG format.\n<b>/wimport1</b> (target) = imports clothing + restraints in UBC/BCG format.\n<b>/wimport2</b> (target) = imports clothing + restraints + cosplay in UBC/BCG format.\n<b>/wimport3</b> (target) = fully imports outfit in UBC/BCG format.\n<b>/wrobe</b> (target) = fully opens target wardrobe.
+服裝命令 - * = 使用時獲取更多資訊\n<b>/clothes</b> （目標）= 更改服裝。\n<b>/naked</b> （目標）= 移除服裝。\n<b>/outfit</b> （選項）= 恢復/儲存/載入服裝（包括束縛）。*\n<b>/underwear</b> （目標）= 更改內衣。\n<b>/wexport</b> (目標) = fully exports outfit in UBC/BCG format.\n<b>/wimport1</b> (目標) = imports clothing + restraints in UBC/BCG format.\n<b>/wimport2</b> (目標) = imports clothing + restraints + cosplay in UBC/BCG format.\n<b>/wimport3</b> (目標) = fully imports outfit in UBC/BCG format.\n<b>/wrobe</b> （目標）= 完全開啟目標的衣櫃。
+Escape commands - * = more info when using\n<b>/boost</b> = boosts all your skills for one hour.\n<b>/infolock</b> = gives extra info (code, password, time left) for lock used on worn item in selected slot.\n<b>/quit</b> (action) = leaves room.\n<b>/removecollar</b> = temporarily removes slave/owner collar.\n<b>/resetdifficulty</b> = resets difficulty, thereby quitting it.\n<b>/safeworditem</b> = removes specific item. *\n<b>/solidity</b> (value) (target) = changes the solidity of most current bindings. Use low values to escape! Value 1 to escape special restraints.\n<b>/totalrelease</b> (target) = removes all bindings, collar, harness, chastity, toys.\n<b>/unlock</b> (target) (locktype) = removes all locks or only a specified type of lock. *\n<b>/untie</b> (target) = removes all bindings.
+逃脫命令 - * = 使用時獲取更多資訊\n<b>/boost</b> = 增強你所有的技能一小時。\n<b>/infolock</b> = 為選中槽位中穿戴物品的鎖提供額外資訊（密碼、時間剩餘）。\n<b>/quit</b> （動作）= 離開房間。\n<b>/removecollar</b> = 暫時移除奴隸/主人項圈。\n<b>/resetdifficulty</b> = 重置難度，從而退出。\n<b>/safeworditem</b> = 移除特定物品。*\n<b>/solidity</b> （數值）（目標）= 更改當前大多數束縛的堅固度。使用低值逃脫！使用數值 1 逃脫特殊束縛。\n<b>/totalrelease</b> （目標）= 移除所有束縛、項圈、胸帶、貞操帶、玩具。\n<b>/unlock</b> （目標）（鎖類型）= 移除所有鎖或僅移除指定類型的鎖。*\n<b>/untie</b> （目標）= 移除所有束縛。
+Fun commands - * = more info when using\n** = scripts must be allowed in BC settings\n<b>/cum</b> = causes an orgasm (in all cases).\n<b>/horny</b> = sets your arousal level (in all cases). *\n<b>/invisible</b> (target) = goes or sends to invisible mode. **\n<b>/poof</b> (action) = leaves the club very fast. Action is optional (default = poofs away).\n<b>/sfchaste</b> (options) = changes settings of worn Futuristic Chastity Belt. *\n<b>/shock</b> (slot) (sensibility) (intensity) = changes mode of worn device shock in a specific slot. *\n<b>/sleep</b> (target) = uses the sleeping pill.\n<b>/slowleave</b> (action) = slowly leaves the room.\n<b>/superdice</b> (sides) = rolls a superdice. Sides can be between 2 and 999999999.\n<b>/vibe</b> (slot) (mode) = changes mode of worn vibe in a specific slot. *\n<b>/visible</b> (target) = goes or sends back to visible mode. **
+樂趣命令 - * = 使用時獲取更多資訊\n** = 必須在 BC 設定中允許指令碼\n<b>/cum</b> = 引起高潮（在所有情況下）。\n<b>/horny</b> = 設定你的興奮度（在所有情況下）。*\n<b>/invisible</b> （目標）= 進入或傳送到隱身模式。**\n<b>/poof</b> （動作）= 非常快速地離開俱樂部。動作可選（預設 = 噗的一聲消失）。\n<b>/sfchaste</b> （選項）= 更改穿戴的未來貞操帶設定。*\n<b>/shock</b> （槽位）（靈敏度）（強度）= 更改特定槽位中電擊裝置的模式。*\n<b>/sleep</b> （目標）= 使用安眠藥。\n<b>/slowleave</b> （動作）= 緩慢離開房間。\n<b>/superdice</b> （面數）= 擲一個超級骰子。面數可以在 2 到 999999999 之間。\n<b>/vibe</b> （槽位）（模式）= 更改特定槽位中振動器的模式。*\n<b>/visible</b> （目標）= 返回或傳送回可見模式。**
+Info commands - * = more info when using\n<b>/maproom</b> = gives infos about players in current map.\n<b>/mbsroom</b> = infos about MBS wheels in current room.\n<b>/mstatus</b> = displays current status of the moaner.\n<b>/uhelp</b> (category) = displays the ULTRAbc commands. *\n<b>/umods</b> (target) = infos about mods used by all players or a specific player in the current chat room.\n<b>/uroom</b> = infos about UBC/Uwall users in current room.
+Info commands - * = more info when using\n<b>/maproom</b> = 提供當前地圖中玩家的資訊。\n<b>/mbsroom</b> = 當前房間中 MBS 輪子的資訊。\n<b>/mstatus</b> = 顯示 moaner 的當前狀態。\n<b>/uhelp</b> （類別）= 顯示 ULTRAbc 命令。*\n<b>/umods</b> (target) = infos about mods used by all players or a specific player in the current chat room.\n<b>/uroom</b> = 當前房間中 UBC/Uwall 使用者的資訊。
+Maps commands - * = more info when using\n<b>/mapfog</b> = toggles fog in current map room.\n<b>/mapkeys</b> (keynumber) (action) = finds or loses all keys or a specific key for current map room. *\n<b>/maproom</b> = infos about players in current map.\n<b>/mapx</b> (x-position) = changes your X coordinate in the map.\n<b>/mapy</b> (y-position) = changes your Y coordinate in the map.\n<b>/mapz</b> (target) = gives coordinates in the map.\n<b>/mapzoom</b> (value) = changes zoom level in map rooms.\n<b>/tplistadd</b> (membernumber) = adds a player to the list allowing to teleport you.\n<b>/tplistremove</b> (membernumber) = removes a player from the list allowing to teleport you.\n<b>/tplistshow</b> = displays the list of players allowed to teleport you.
+地圖命令 - * = 使用時獲取更多資訊\n<b>/mapfog</b> = 切換當前地圖房間的戰爭迷霧。\n<b>/mapkeys</b> （鑰匙編號）（動作）= 為當前地圖房間找到或失去所有鑰匙或特定鑰匙。*\n<b>/maproom</b> = 提供當前地圖中玩家的資訊。\n<b>/mapx</b> （X 座標）= 更改你在地圖中的 X 座標。\n<b>/mapy</b> （Y 座標）= 更改你在地圖中的 Y 座標。\n<b>/mapz</b> （目標）= 提供地圖中的座標。\n<b>/mapzoom</b> （數值）= 更改地圖房間中的縮放級別。\n<b>/tplistadd</b> （成員編號）= 將一個玩家新增到允許傳送你的列表中。\n<b>/tplistremove</b> （成員編號）= 從允許傳送你的列表中移除一個玩家。\n<b>/tplistshow</b> = 顯示允許傳送你的玩家列表。
+Misc commands - * = more info when using\n<b>/callubc</b> = installs UBC GUI (to be used if it has failed during initialisation).\n<b>/login</b> (accountname) (password) = logs in a new account.\n<b>/pmenu</b> = direct access to Preferences screen.\n<b>/relog</b> = relogs.\n<b>/thmlogin</b> (options) shows/hides Credits and/or NPCs on login screen, when Themed mod used. *\n<b>/ulistadd</b> (membernumber) = adds a player to the list allowing to bypass Uwall.\n<b>/ulistremove</b> (membernumber) = removes a player from the list allowing to bypass Uwall.\n<b>/ulistshow</b> = displays list of players in your Ulist.\n<b>/xmenu</b> = direct access to Extensions screen.
+雜項命令 - * = 使用時獲取更多資訊\n<b>/callubc</b> = 安裝 UBC GUI（如果初始化失敗時使用）。\n<b>/login</b> （帳戶名）（密碼）= 登入新帳戶。\n<b>/pmenu</b> = 直接進入偏好設定畫面。\n<b>/relog</b> = 重新登入。\n<b>/thmlogin</b> （選項）在使用 Themed 模組時顯示/隱藏登入畫面上的製作人員名單和/或 NPC。*\n<b>/ulistadd</b> （成員編號）= 將一個玩家新增到允許繞過 Uwall 的列表中。\n<b>/ulistremove</b> （成員編號）= 從允許繞過 Uwall 的列表中移除一個玩家。\n<b>/ulistshow</b> = 顯示你的 Ulist 中的玩家列表。\n<b>/xmenu</b> = 直接進入擴充套件畫面。
+Settings commands\n<b>/bglist</b> displays the list of all available standard backgrounds.\n<b>/bgshow1</b> (bgnumber) = displays locally clickable link to a specific standard background and embedded picture.\n<b>/bgshow2</b> (bgnumber) = sends in chat link to a specific standard background. Clickable link and embedding possible if used with WCE feature.\n<b>/killpar</b> = kills UBC/Moaner parameters saved locally.\n<b>/message</b> (option) (message) = creates custom messages for specific command. *\n<b>/ulang</b> (language) = changes the UBC language (auto, en, cn, es).\n<b>/wtoggle</b> = toggles between UBC wardrobe and BC/BCX wardrobe.
+設定命令\n<b>/bglist</b> 顯示所有可用標準背景的列表。\n<b>/bgshow1</b> （背景編號）= 在本地顯示特定標準背景的可點選連結和嵌入圖片。\n<b>/bgshow2</b> （背景編號）= 在聊天中傳送特定標準背景的連結。如果使用 WCE 功能，可點選連結和嵌入。\n<b>/killpar</b> = 刪除本地儲存的 UBC/Moaner 參數。\n<b>/message</b> （選項）（訊息）= 為特定命令建立自訂訊息。*\n<b>/ulang</b> （語言）= 更改 UBC 的語言（auto、en、cn、es）。\n<b>/wtoggle</b> = toggles between UBC wardrobe and BC/BCX wardrobe.
+Talking commands - * = more info when using\n<b>/atalk</b> (stuffhere) = speaks once as an animal. *\n<b>/btalk</b> (stuffhere) = speaks once as a baby.\n<b>/gtalk</b> (talkmode) (stuffhere) = speaks once in specified gag talk. *\n<b>/murmur</b> (MemberNumber|Name|Nickname) (Message) = sends a whisper to a player. Error messages will not disappear.\n<b>/ping</b> (MemberNumber) (Message) = sends a beep to a player. Beep errors will not disappear.\n<b>/stalk</b> (stuttermode) (stuffhere) = speaks once in specified stuttering mode. *
+說話命令 - * = 使用時獲取更多資訊\n<b>/atalk</b> （話語）= 以動物身份說一次話。*\n<b>/btalk</b> （話語）= 以嬰兒身份說一次話。\n<b>/gtalk</b> （說話模式）（話語）= 以指定的口塞說話模式說一次話。*\n<b>/murmur</b> （成員編號 | 姓名 | 暱稱）（訊息）= 向玩家傳送耳語。錯誤訊息不會消失。\n<b>/ping</b> （成員編號）（訊息）= 向玩家傳送提示音。提示音錯誤不會消失。\n<b>/stalk</b> （結巴模式）（話語）= 以指定的結巴模式說一次話。*
+Visual commands - * = more info when using\n<b>/allcolor</b> (colorcode) (category) (target) = changes color on current elements in specified category. *\n<b>/colorchanger</b> (anim) =  animation with color change. *\n<b>/itemcolor</b> (colorcode) = changes item color in selected slot. *\n<b>/layerset</b> (layernumber) (colorcode) = changes layer color of item in saved Item Slot. *\n<b>/layershow</b> = color info and saving of Item Slot.\n<b>/pose2</b> (pose) (target) = changes pose of any player. *\n<b>/trsee</b> (visor) (deafening module) (chin strap) = changes the settings of a worn Techno Helmet. * \n<b>/vrsee</b> (background) (mode) (game) = changes the settings of a worn VR Headset. *
+視覺命令 - * = 使用時獲取更多資訊\n<b>/allcolor</b> （顏色代碼）（類別）（目標）= 更改指定類別中當前元素的顏色。*\n<b>/colorchanger</b> （動畫）= 帶有顏色變化的動畫。*\n<b>/itemcolor</b> （顏色代碼）= 更改選中槽位中物品的顏色。*\n<b>/layerset</b> （圖層編號）（顏色代碼）= 更改儲存的物品槽位中物品的圖層顏色。*\n<b>/layershow</b> = 物品槽位的顏色資訊和儲存。\n<b>/pose2</b> （姿勢）（目標）= 更改任何玩家的姿勢。*\n<b>/trsee</b> （面罩）（隔音模組）（下巴帶）= 更改穿戴的科技頭盔設定。*\n<b>/vrsee</b> （背景）（模式）（遊戲）= 更改穿戴的 VR 頭顯設定。*
+Zones commands - * = more info when using\n<b>/asylum</b> (minutes) = enters asylum, bypasses requirements. Specify minutes if you are a patient.\n<b>/cgame</b> (zone) = launches a NPC Club Card Game. *\n<b>/chess</b> (difficulty) = starts chess game. *\n<b>/college</b> = enters college, bypasses requirements.\n<b>/game</b> (minigame) = launches a minigame. *\n<b>/ggts</b> (minutes) (level) = enters ggts training in asylum for the specified time. Level must be between 1 and 6.\n<b>/keydeposit</b> (hours) = keeps your keys safe in the vault. More than 7 days (168 hours) is possible. \n<b>/mission</b> (missiontype) = forces an infiltration mission. *\n<b>/npcprison</b> (minutes) = stays in NPC Pandora prison. More than 60 minutes is possible.\n<b>/prison</b> (minutes) = stays in online Pandora prison. More than 1 day (1440 minutes) is possible. *\n<b>/store</b> = Goes to store. Shows hidden items.\n<b>/timercell</b> (minutes) = stays in the isolation cell. More than 60 minutes is possible.
+區域命令 - * = 使用時獲取更多資訊\n<b>/asylum</b> （分鐘）= 進入精神病院，繞過要求。如果你是病人請指定分鐘數。\n<b>/cgame</b> （區域）= 啟動 NPC 俱樂部卡牌遊戲。*\n<b>/chess</b> （難度）= 開始國際象棋遊戲。*\n<b>/college</b> = 進入學院，繞過要求。\n<b>/game</b> （小遊戲）= 啟動一個小遊戲。*\n<b>/ggts</b> （分鐘）（等級）= 在精神病院進行 ggts 訓練指定時間。等級必須在 1 到 6 之間。\n<b>/keydeposit</b> （小時）= 將你的鑰匙安全存放在金庫中。可以超過 7 天（168 小時）。\n<b>/mission</b> （任務類型）= 強制進行滲透任務。*\n<b>/npcprison</b> （分鐘）= 停留在 NPC 潘多拉監獄。可以超過 60 分鐘。\n<b>/prison</b> （分鐘）= 停留在線上潘多拉監獄。可以超過 1 天（1440 分鐘）。*\n<b>/store</b> = 前往商店。顯示隱藏物品。\n<b>/timercell</b> （分鐘）= 停留在隔離牢房。可以超過 60 分鐘。
+(membernumber): adds a player to the list allowing to bypass Uwall.
+（成員編號）：將一個玩家新增到允許繞過 Uwall 的列表中。
+The ulistadd command must be followed by the member number of the player that you allow to bypass Uwall.
+ulistadd 命令後必須跟一個玩家的成員編號，允許其繞過 Uwall。
+(membernumber): removes a player from the list allowing to bypass Uwall.
+（成員編號）：從允許繞過 Uwall 的列表中移除一個玩家。
+The ulistremove command must be followed by the member number of the player who is no more allowed to bypass Uwall.
+ulistremove 命令後必須跟一個玩家的成員編號，該玩家將不再被允許繞過 Uwall。
+displays the list of players allowed to bypass Uwall.
+顯示允許繞過 Uwall 的玩家列表。
+Ulist:
+Uwall 列表：
+(target): changes underwear.
+（目標）：更改內衣。
+Magical lasers put {tmpname} in random underwear.
+魔法鐳射讓 {tmpname} 穿上隨機的內衣。
+Magical lasers put {tgpname} in random underwear.
+魔法鐳射讓 {tgpname} 穿上隨機的內衣。
+(target) (locktype): removes all locks or only a specified type of lock on specified target.
+（目標）（鎖類型）：移除指定目標上的所有鎖或僅移除指定類型的鎖。
+The unlock command:\n<b>/unlock</b> (target) (locktype).\nThe target always needs to be specified.\nAll locks of any type will be removed if you don't specify the lock type.\n \nThe lock types:\n1 Metal (default if wrong value entered) - 2 Exclusive\n3 Intricate - 4 High Security - 5 Pandora\n6 Mistress - 7 Lover - 8 Owner - 9 Five Minutes\n10 Combination - 11 Safeword - 12 Password\n13 Mistress Timer - 14 Lover Timer - 15 Owner Timer\n16 Timer Password - 17 Family - 18 Lewd Crest\n19 Devious (fully registered) - 20 Heart \n21 Best Friend - 22 BF Timer\nLocks 19 and 20 can be removed by everybody only if players use a modified version of the DOGS or AFC mod.
+unlock 命令：\n<b>/unlock</b> （目標）（鎖類型）。\n必須始終指定目標。\n如果不指定鎖類型，將移除所有類型的鎖。\n \n鎖類型：\n1 金屬（預設，如果輸入錯誤值）- 2 專屬\n3 複雜 - 4 高安全性 - 5 潘多拉\n6 女主人 - 7 愛人 - 8 主人 - 9 五分鐘\n10 組合 - 11 安全詞 - 12 密碼\n13 女主人計時器 - 14 愛人計時器 - 15 主人計時器\n16 計時器密碼 - 17 家族 - 18 淫紋\n19 邪惡 （已完成註冊）- 20 心\n21 好友 - 22 好友計時器\n鎖 19 和 20 僅在使用修改版本的 DOGS 或 AFC 模組時才能移除。
+Magical lasers make disappear locks on {tgpname}'s body.
+魔法鐳射使{tgpname}身上的鎖消失。
+(target): removes all bindings.
+（目標）：移除所有束縛。
+Magical lasers make disappear the bindings on {tmpname}'s body.
+魔法鐳射使{tmpname}身上的束縛消失。
+Magical lasers make disappear the bindings on {tgpname}'s body.
+魔法鐳射使{tgpname}身上的束縛消失。
+: gives infos about UBC users and Uwall protection in current chat room.
+：提供當前聊天室中 UBC 使用者和 Uwall 保護的資訊。
+: (slot) (mode): changes mode of worn vibe in a specific slot.
+：（槽位）（模式）：更改特定槽位中穿戴的振動器的模式。
+The vibe command must be followed by two numbers:\n- a number for the concerned slot:\n0 = Boots - 1 = Breast - 2 = Butt - 3 = Clitoris/Gland\n4 = Devices - 5 = Feet - 6 = Nipples\n7 = Nipples Piercings - 8 = Pelvis - 9 = Vulva/Penis\n \n- a number for the mode of the vibe in this slot:\n0 = Off - 1 = Low - 2 = Medium - 3 = High - 4 = Maximum\n5 = Random - 6 = Escalate - 7 = Tease - 8 = Deny - 9 = Edge\nNote that modes 5 to 9 are not available on some vibes!\nFor Heavy Duty Belt, Sci-Fi Pleasure Panties and the Glass Jar: 5, 6 or 7 = Allow orgasm\nThis command does not support the Futuristic Training Belt and the Lewd Crest.
+vibe 命令後必須跟兩個數字：\n- 第一個數字表示相關槽位：\n0 = 靴子 - 1 = 胸部 - 2 = 臀部 - 3 = 陰蒂/腺體\n4 = 裝置 - 5 = 腳 - 6 = 乳頭\n7 = 乳頭穿孔 - 8 = 骨盆 - 9 = 陰部/陰莖\n \n- 第二個數字表示該槽位中振動器的模式：\n0 = 關閉 - 1 = 低 - 2 = 中 - 3 = 高 - 4 = 最大\n5 = 隨機 - 6 = 升級 - 7 = 挑逗 - 8 = 拒絕 - 9 = 邊緣\n注意：某些振動器不支援模式 5 到 9！\n對於重型腰帶、科幻樂趣內褲和玻璃罐：5、6 或 7 = 允許高潮\n此命令不支援未來訓練腰帶和淫紋。
+Mode changed for one of your vibes!
+您的一個振動器的模式已更改！
+: (target): goes back or sends back to visible mode.
+：（目標）：返回或傳送回可見模式。
+{tmpname} suddenly is visible for everybody.
+{tmpname} 突然對所有人可見了。
+To use the visible command on other players, they need first to allow Scripts in BC settings.
+要對其他玩家使用 visible 命令，他們首先需要在 BC 設定中允許指令碼。
+{tgpname} suddenly is visible for everybody.
+{tgpname} 突然對所有人可見了。
+(background) (mode) (game): changes the settings of a worn VR Headset.
+（背景）（模式）（遊戲）：更改穿戴的 VR 頭顯的設定。
+The vrsee command must be followed by 3 numbers for background, mode and game.\n \nAvailable backgrounds:\n0 No background - 1 Virtual World\n2 Dungeon - 3 High-Tech\n4 Ancient Ruins - 5 Trance\n \nAvailable modes:\n0 Passthrough\n1 VR off\n2 VR on\n3 VR on + Hide restraints\n \nAvailable games:\n0 No game\n1 Kinky Dungeon
+vrsee 命令後必須跟 3 個數字，分別表示背景、模式和遊戲。\n \n可用背景：\n0 無背景 - 1 虛擬世界\n2 地牢 - 3 高科技\n4 古代遺蹟 - 5 催眠\n \n可用模式：\n0 透視\n1 VR 關閉\n2 VR 開啟\n3 VR 開啟 + 隱藏束縛\n \n可用遊戲：\n0 無遊戲\n1 淫性地牢
+The settings of your VR Headset have been modified.
+你的 VR 頭顯設定已修改。
+: weakens all your skills for one hour.
+：削弱你所有的技能一小時。
+You feel all your skills weakened. Changes can be seen in information panel.
+你感到所有的技能都被削弱了。變化可以在資訊面板中看到。
+(target): fully exports outfit in UBC/BCG format.
+(目標): fully exports outfit in UBC/BCG format.
+(target): imports clothing + restraints in UBC/BCG format.
+(目標): imports clothing + restraints in UBC/BCG format.
+Please input the awcode (Compatible with BCG).
+請輸入 awcode（與 BCG 相容）。
+(target): imports clothing + restraints + cosplay in UBC/BCG format.
+(目標): imports clothing + restraints + cosplay in UBC/BCG format.
+(target): fully imports outfit in UBC/BCG format.
+(目標): fully imports outfit in UBC/BCG format.
+(target): fully opens target wardrobe.
+（目標）：完全開啟目標的衣櫃。
+: toggles between UBC wardrobe and BC/BCX wardrobe.
+：在 UBC 衣櫃和 BC/BCX 衣櫃之間切換。
+The BC/BCX wardrobe is now enabled.
+現已啟用 BC/BCX 衣櫃。
+The UBC wardrobe is now enabled.
+現已啟用 UBC 衣櫃。
+: direct access to Extensions menu.
+：直接進入擴充套件選單。
+(language): changes the UBC language. auto = same language as BC.
+（語言）：更改 UBC 的語言。auto = 與 BC 相同的語言。
+Use <b>/ulang</b> (language) to change the UBC language:\nauto = same language as BC (English when BC uses a language that UBC does not have)\nen = English - cn = Chinese - es = Spanish\nCurrent UBC language: {language}\nThis command saves your choice to your BC account. Don't use it if you prefer to choose UBC language before login as it will override the language settings stored in LocalStorage.
+使用 <b>/ulang</b> （語言）更改 UBC 的語言：\nauto = 與 BC 相同的語言（如果 UBC 沒有 BC 使用的語言，則為英語）\nen = 英語 - cn = 中文 - es = 西班牙語\n當前 UBC 語言：{language}\n此命令會將您的選擇儲存至您的 BC 帳戶。如果您希望在登入前選擇 UBC 語言，請勿使用此命令，因為它會覆蓋儲存在 LocalStorage（本地儲存）中的設定。
+UBC language: {language}
+UBC 語言：{language}
 UBC follows BC
 UBC 跟隨 BC
 When ticked, UBC uses the BC language. Untick it to choose the UBC language yourself.
