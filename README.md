@@ -107,7 +107,10 @@ Changes for future version
 * Added the Traditional Chinese translation and updated the Simplified Chinese translation (thanks to Likolisu!)
 * Added pagination for the Extensions screen (21 extensions per page) - Based on Proudkiller0015's work with the Extension Repairer mod (https://github.com/Proudkiller0015/extension-repairer)
 * Added support for the Traditional Chinese translation in the language screen and the ulang command
-* Updated the lock and setdevious commands (note: atm the commands using the devious lock don't work, it will be fixed later)
+* Updated the lock and setdevious commands to support the new version of the original devious lock
+  - new syntax of setdevious is setdevious (lock time) (timer type) (anticheat1)
+  - atm using devious locks via UBC commands does not work, it will be fixed later
+  - the alternative devious lock is no more available
 
 
 
