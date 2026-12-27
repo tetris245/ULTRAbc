@@ -87,7 +87,7 @@ Thanks to Feldob66 for providing the powerful Language support.
 
 Thanks to TheSecretCoder for all his help to fix, optimise and improve many features.
 
-Thanks to wwwruomeng for the Chinese translation.
+Thanks to wwwruomeng and Likolisu for the Chinese translations.
 
 Thanks to ciber for the Spanish translation.
 
@@ -105,7 +105,7 @@ All else I might not have included.
 Changes for future version
 
 * Added pagination for the Extensions screen (21 extensions per page) - Based on Proudkiller0015's work with the Extension Repairer mod (https://github.com/Proudkiller0015/extension-repairer)
-* Updated the Chinese translations (thanks to Likolisu!)
+* Added the Traditional Chinese translation and updated the Simplified Chinese translation (thanks to Likolisu!)
 
 
 
