@@ -15732,24 +15732,24 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                 let stringdevious1 = args;
                 let stringdevious2 = stringdevious1.split(/[ ,]+/);
                 let ltd = stringdevious2[0];
-                let acd = stringdevious2[1];
-                let bcd = stringdevious2[2];
+                let tmt = stringdevious2[1];
+                let acd = stringdevious2[2];
                 if ((!CommonIsNumeric(ltd)) && (ltd == "?")) {
                     let Result = [];
                     let Roll = Math.floor(Math.random() * 720) + 1;
                     Result.push(Roll);
                     ltd = Result;
                 }
-                if ((ltd > -1) && (acd > -1) && (acd < 2) && (bcd > -1) && (bcd < 2)) {
+                if ((ltd > -1) && (tmt > -1) && (tmt < 2) && (acd > -1) && (acd < 2)) {
                     let anticheat1 = "";
-                    let anticheat2 = "";
                     let mn = Player.MemberNumber;
+                    let timer = "";
                     let unlock = "";
                     if (ltd == 0) unlock = undefined;
+                    if (tmt == 0) timer = "real-time";
+                    if (tmt == 1) timer = "online";
                     if (acd == 0) anticheat1 = false;
                     if (acd == 1) anticheat1 = true;
-                    if (bcd == 0) anticheat2 = false;
-                    if (bcd == 1) anticheat2 = true;
                     let devious = 0;
                     let DOGS = Player.ExtensionSettings.DOGS;
                     if (DOGS) {
@@ -15771,14 +15771,12 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                                     let value = {
                                         item: q,
                                         owner: mn,
-                                        lockTag: "Honest Lock",
                                         baseLock: "ExclusivePadlock",
                                         minimumRole: 0,
                                         memberNumbers: [],
                                         note: "",
                                         preventCheatCommands: anticheat1,
-                                        preventCheatButtons: anticheat2,
-                                        unlockTime: unlock,
+                                        unlockTimer: {type: timer, unlockAt: unlock}
                                     };
                                     DOGSdata.deviousPadlock.itemGroups[Group] = value;
                                 }
