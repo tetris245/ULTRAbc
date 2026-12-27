@@ -104,8 +104,10 @@ All else I might not have included.
 
 Changes for future version
 
-* Added pagination for the Extensions screen (21 extensions per page) - Based on Proudkiller0015's work with the Extension Repairer mod (https://github.com/Proudkiller0015/extension-repairer)
 * Added the Traditional Chinese translation and updated the Simplified Chinese translation (thanks to Likolisu!)
+* Added pagination for the Extensions screen (21 extensions per page) - Based on Proudkiller0015's work with the Extension Repairer mod (https://github.com/Proudkiller0015/extension-repairer)
+* Added support for the Traditional Chinese translation in the language screen
+* Updated the ulang command
 
 
 
