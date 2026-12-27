@@ -107,7 +107,7 @@ Changes for future version
 * Added the Traditional Chinese translation and updated the Simplified Chinese translation (thanks to Likolisu!)
 * Added pagination for the Extensions screen (21 extensions per page) - Based on Proudkiller0015's work with the Extension Repairer mod (https://github.com/Proudkiller0015/extension-repairer)
 * Added support for the Traditional Chinese translation in the language screen
-* Updated the ulang command
+* Updated the lock, setdevious and ulang commands (note: atm the commands using the devious lock don't work, it will be fixed later)
 
 
 
