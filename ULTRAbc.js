@@ -121,11 +121,11 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
     // - /ulang saves it on the account, which wins after login (also when UBC is loaded at account level)
     const UBC_SCRIPT_URL = document.currentScript?.src?.includes("ULTRAbc") ? document.currentScript.src : "https://tetris245.github.io/ultrabc.github.io/ULTRAbc.js";
     const UBC_TEXT_URL = UBC_SCRIPT_URL.replace(/[^/]*$/, "") + "translations/";
-    const UBC_LANGUAGES = ["EN", "CN", "ES"];
+    const UBC_LANGUAGES = ["EN", "CN", "TW", "ES"];
     const UBC_LANGUAGES_FROM_BC = {
         EN: "EN",
         CN: "CN",
-        TW: "CN"
+        TW: "TW"
     };
     const ubcTextEnglish = new Map();
     const ubcTextTranslations = new Map(); // language -> Map(English text -> translation), or a Promise while loading
@@ -145,7 +145,8 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
     //With AUTO, the UBC language used for a BC language that UBC does not have (English unless Chinese was chosen)
     function ubcLanguageFallback() {
         try {
-            return localStorage.getItem("UBCLanguageFallback") === "CN" ? "CN" : "EN";
+            const lang = localStorage.getItem("UBCLanguageFallback");
+            return (lang === "CN" || lang === "TW") ? lang : "EN";
         } catch {
             return "EN";
         }
@@ -247,7 +248,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
             if (setting === "AUTO") localStorage.removeItem("UBCLanguage");
             else localStorage.setItem("UBCLanguage", setting);
             if (setting === "AUTO") localStorage.setItem("UBCLanguageSync", "1");
-            if ((setting === "EN") || (setting === "CN")) localStorage.setItem("UBCLanguageSync", "0");
+            if ((setting === "EN") || (setting === "CN") || (setting === "TW")) localStorage.setItem("UBCLanguageSync", "0");
         } catch {}
         if (saveOnAccount && Player?.ExtensionSettings) {
             ubcAccountLanguageSetting = setting;
@@ -279,6 +280,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
     const UBC_LANGUAGE_NAMES = {
         EN: "English",
         CN: "中文",
+		TW: "繁體中文",
         ES: "Español"
     };
     const UBC_LOGIN_BUTTON = {
@@ -301,10 +303,10 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         }
     }
 
-    //Choices: EN, CN, ES, AUTO (synced, BC language that UBC has) or AUTO-EN / AUTO-CN (synced, BC language that UBC lacks)
+    //Choices: EN, CN, TW, ES, AUTO (synced, BC language that UBC has) or AUTO-EN / AUTO-CN / AUTO-TW (synced, BC language that UBC lacks)
     function ubcLanguageChoices() {
         if (!ubcLanguageSynced()) return UBC_LANGUAGES;
-        return UBC_LANGUAGES_FROM_BC[TranslationLanguage] ? ["AUTO", "ES"] : ["AUTO-EN", "AUTO-CN", "ES"];
+        return UBC_LANGUAGES_FROM_BC[TranslationLanguage] ? ["AUTO", "ES"] : ["AUTO-EN", "AUTO-CN", "AUTO-TW", "ES"];
     }
 
     function ubcLanguageChoiceLanguage(value) {
