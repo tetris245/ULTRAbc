@@ -44,7 +44,7 @@ IfYouCheckThisSettingUbcWill3,"If you check this setting, UBC will not display b
 ShareCharacterInfoBackground,Share Character Info background: 
 WhenEnabledOtherUbcUsersWill,"When enabled, other UBC users will see the standard BC background that you use for your Character Info screen."
 WantSeeSharedBackground,Want to see shared Info background:
-WhenEnabledYouAccept, "When enabled, you will be able to see the standard BC background shared by other players on their Character Info screen."
+WhenEnabledYouAccept,"When enabled, you will be able to see the standard BC background shared by other players on their Character Info screen."
 EnablePreferencesButtonInChat,Enable Preferences button in chat rooms: 
 WhenCheckedAnExtensionsButton,"When checked, an Extensions button will be added in the chat rooms."
 EnableFreeButtons,Enable FREE buttons: 
