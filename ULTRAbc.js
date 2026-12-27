@@ -4927,10 +4927,17 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         "includeMonths: true,": "includeMonths: !Player?.UBC?.ubcSettings?.onlydays,",
     });
 
+    const sharedText = (key) => `(typeof C.OnlineSharedSettings?.UBCShared?.${key} === "string" && C.OnlineSharedSettings.UBCShared.${key})`;
+    const sharedName = sharedText("cname");
+    const sharedTitle = sharedText("ctitle");
+
     modApi.patchFunction("InformationSheetIdentitySection", {
-        'InformationSheetCopy(C.Name)': 'InformationSheetCopy(C.OnlineSharedSettings?.UBCShared?.cname || C.Name, null, true)',
-        'if (title !== "None") {': 'if (title !== "None" || C.OnlineSharedSettings?.UBCShared?.ctitle) {',
-        'InformationSheetFact("Title", TitleGetName(title), titleClass, true)': 'InformationSheetFact("Title", C.OnlineSharedSettings?.UBCShared?.ctitle || TitleGetName(title), C.OnlineSharedSettings?.UBCShared?.ctitle ? null : titleClass, true)',
+        'InformationSheetCopy(C.Name)':
+            `InformationSheetCopy(${sharedName} || C.Name, null, true)`,
+        'if (title !== "None") {':
+            `if (title !== "None" || ${sharedTitle}) {`,
+        'InformationSheetFact("Title", TitleGetName(title), titleClass, true)':
+            `InformationSheetFact("Title", ${sharedTitle} || TitleGetName(title), ${sharedTitle} ? null : titleClass, true)`,
     });
 
     modApi.hookFunction('InformationSheetOwnership', 4, (args, next) => {
@@ -13110,7 +13117,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                                         ChatRoomSendLocal(UBCT("LockedWith", {
                                             Lock
                                         }));
-                                        ChatRoomSendLocal("" + asset + " = " + code + "");
+                                        ChatRoomSendLocal("" + asset + " = " + ChatRoomHTMLEntities(code) + "");
                                     }
                                     if (Inventory.Property.LockedBy == "PortalLinkPadlock") {
                                         Lock = UBCT("PortalLinkPadlock");
@@ -13122,7 +13129,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                                         ChatRoomSendLocal(UBCT("LockedWith", {
                                             Lock
                                         }));
-                                        ChatRoomSendLocal("" + asset + " = " + code + "");
+                                        ChatRoomSendLocal("" + asset + " = " + ChatRoomHTMLEntities(code) + "");
                                     }
                                     if ((Inventory.Property.LockedBy == "SafewordPadlock") || (Inventory.Property.LockedBy == "PasswordPadlock") || (Inventory.Property.LockedBy == "TimerPasswordPadlock")) {
                                         Lock = UBCT("SafewordPadlock");
@@ -13136,7 +13143,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                                         ChatRoomSendLocal(UBCT("LockedWith", {
                                             Lock
                                         }));
-                                        ChatRoomSendLocal("" + asset + " = " + code + "");
+                                        ChatRoomSendLocal("" + asset + " = " + ChatRoomHTMLEntities(code) + "");
                                         if (Inventory.Property.LockedBy == "TimerPasswordPadlock") {
                                             time = Inventory.Property.RemoveTimer;
                                             left = TimerToString(time - CurrentTime);
@@ -14053,7 +14060,7 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
                     MBSwhdata.FortuneWheelItemSets.forEach((item, i) => {
                         if (item != null) {
                             found = true;
-                            ChatRoomSendLocal(i + " - " + item.name);
+                            ChatRoomSendLocal(i + " - " + ChatRoomHTMLEntities(item.name));
                         }
                     });
                 }
