@@ -162,11 +162,11 @@ When this option is enabled, you will have direct access to some useful screens 
 Enable hotkeys in friend list:
 在好友列表中啟用快速鍵：
 These hotkeys allow to get clickable links in another lobby you have access if you are in a lobby (not in a room). You can use them only on the list of current online friends AND if you are not in the search input or send beep zone. Background can be changed too. List of available hotkeys:                D = Default background                  F = Female club    G = Mixed club  H = Male club        J = Asylum       R = Random background              S = Select background
-這些快速鍵允許在您位於大廳（不在房間）時，在您可存取的另一個大廳中獲取可點選連結。您只能線上好友列表上使用它們，並且如果您不在搜尋輸入框或傳送提示音區域。背景也可以更改。快速鍵列表：        D = 預設背景        F = 女性俱樂部  G = 混合俱樂部    H = 男性俱樂部 J = 精神病院         R = 隨機背景    S = 選擇背景
+這些快速鍵允許在您位於大廳（不在房間）時，在您可存取的另一個大廳中獲取可點選連結。您只能線上好友列表上使用它們，並且如果您不在搜尋輸入框或傳送提示音區域。背景也可以更改。快速鍵列表：        D = 預設背景                           F = 女性俱樂部  G = 混合俱樂部    H = 男性俱樂部 J = 精神病院         R = 隨機背景    S = 選擇背景
 Enable hotkeys in info sheet:
 在資訊頁啟用快速鍵：
 These hotkeys are related to the background you use for your Character Info screen:                    D = Default background                 R = Random background              S = Select background. You can also use the B hotkey on your Character Info screen to toggle your wish to see or not the shared background used by other players on their Character Info screen.
-這些快速鍵與您在角色資訊介面使用的背景有關：D = 預設背景 R = 隨機背景 S = 選擇背景。您還可以在角色資訊介面按 B 鍵，切換是否要檢視其他玩家在其角色資訊介面分享的背景。
+這些快速鍵與您在角色資訊介面使用的背景有關：D = 預設背景        R = 隨機背景 S = 選擇背景。         您還可以在角色資訊介面按 B 鍵，切換是否要檢視其他玩家在其角色資訊介面分享的背景。
 Add toys under locked chastity in traps:
 在陷阱中為鎖定貞操新增玩具：
 Enable this option if you accept that the traps in map rooms can add toys under locked chastity, with all the consequences you can have later with your owner or lovers for example!
@@ -400,7 +400,7 @@ Enable no-whisper mode:
 Control item animation (0-2):
 控制道具動畫（0-2）：
 Input a number between 0 and 2 to control animation integrated in some items such as the futuristic crate: 0 No control - 1 Partial control (2 updates per second) - 2 Full control (no animation). Important note: alteration of the item animation can lead in some cases to unexpected effects, such as graphical issues, bugs or discrepancies. Use it only if you're experiencing lagging problems.
-輸入 0 到 2 之間的數字，控制某些道具（例如未來派板條箱）內建的動畫：0 不控制 - 1 部分控制（每秒更新 2 次） - 2 完全控制（無動畫）。重要提示：更改道具動畫有時可能導致意外效果，例如畫面問題、錯誤或顯示不一致。僅在遇到卡頓問題時使用。
+輸入 0 到 2 之間的數字，控制某些道具（例如未來派板條箱）內建的動畫：        0 不控制                                        1 部分控制（每秒更新 2 次）         2 完全控制（無動畫）。                   重要提示：更改道具動畫有時可能導致意外效果，例如畫面問題、錯誤或顯示不一致。僅在遇到卡頓問題時使用。
 Disable effect on beep screen:
 禁用呼叫介面特效：
 By default, BC applies a transparent effect on the beep screen of the friend list. If you don't like that, just select this setting!

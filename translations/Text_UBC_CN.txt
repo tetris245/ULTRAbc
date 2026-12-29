@@ -1293,7 +1293,7 @@ Toggle
 Enable hotkeys in info sheet:
 在信息页启用快捷键：
 These hotkeys are related to the background you use for your Character Info screen:                    D = Default background                 R = Random background              S = Select background. You can also use the B hotkey on your Character Info screen to toggle your wish to see or not the shared background used by other players on their Character Info screen.
-这些快捷键与您在角色信息界面使用的背景有关：D = 默认背景 R = 随机背景 S = 选择背景。您还可以在角色信息界面按 B 键，切换是否要查看其他玩家在其角色信息界面分享的背景。
+这些快捷键与您在角色信息界面使用的背景有关：D = 默认背景         R = 随机背景 S = 选择背景。         您还可以在角色信息界面按 B 键，切换是否要查看其他玩家在其角色信息界面分享的背景。
 Enable full location in maps:
 在地图中启用完整位置信息：
 When enabled, the /maproom and /mapz commands will always give the coordinates of other players in the map rooms, even if the Location Sharing is blocked. Note that the administrators will be informed that you use this cheat, if they have blocked Location Sharing and use one of these commands. So using this cheat in such rooms can lead to bad consequences. Be careful!
@@ -1315,7 +1315,7 @@ When enabled, an automatic message will be displayed in the chat to inform other
 Control item animation (0-2):
 控制道具动画（0-2）：
 Input a number between 0 and 2 to control animation integrated in some items such as the futuristic crate: 0 No control - 1 Partial control (2 updates per second) - 2 Full control (no animation). Important note: alteration of the item animation can lead in some cases to unexpected effects, such as graphical issues, bugs or discrepancies. Use it only if you're experiencing lagging problems.
-输入 0 到 2 之间的数字，控制某些道具（例如未来派板条箱）内置的动画：0 不控制 - 1 部分控制（每秒更新 2 次） - 2 完全控制（无动画）。重要提示：更改道具动画有时可能导致意外效果，例如画面问题、错误或显示不一致。仅在遇到卡顿问题时使用。
+输入 0 到 2 之间的数字，控制某些道具（例如未来派板条箱）内置的动画：        0 不控制                                        1 部分控制（每秒更新 2 次）         2 完全控制（无动画）。                   重要提示：更改道具动画有时可能导致意外效果，例如画面问题、错误或显示不一致。仅在遇到卡顿问题时使用。
 Disable effect on beep screen:
 禁用呼叫界面特效：
 By default, BC applies a transparent effect on the beep screen of the friend list. If you don't like that, just select this setting!
