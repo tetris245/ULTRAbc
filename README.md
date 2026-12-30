@@ -4,7 +4,7 @@ ULTRA Bondage Club by Nemesea - Add-on for Ben987's BondageClub game
 
 ULTRAbc is a modSDK version of QAM, providing better compatibility with other add-ons, especially BCX and WCE.
 
-Most recent version: 6.6
+Most recent version: 6.7
 
 Check the Wiki for more info: https://github.com/tetris245/ULTRAbc/wiki
 
@@ -43,7 +43,7 @@ https://tetris245.github.io/ultrabc.github.io/ULTRAbcbookmark.js
 <br>
 
 **Alternative methode for Google Chrome, Microsoft Edge, similar browsers** (Will not work with Asian server)
-1. Download the ULTRAbc-v6.6.zip file on the Releases page   
+1. Download the ULTRAbc-v6.7.zip file on the Releases page   
 2. Depending on browser, the .zip might have to be extracted. Some browsers accept a .zip, most browsers require a folder.
 3. Go to browser extensions. Enable developer mode.
 4. Load as Unpacked. Done. If the file can't be seen, see step 2.
@@ -104,13 +104,7 @@ All else I might not have included.
 
 Changes for future version
 
-* Added the Traditional Chinese translation and updated the Simplified Chinese translation (thanks to Likolisu!)
-* Added pagination for the Extensions screen (21 extensions per page) - Based on Proudkiller0015's work with the Extension Repairer mod (https://github.com/Proudkiller0015/extension-repairer)
-* Added support for the Traditional Chinese translation in the language screen and the ulang command
-* Updated the lock and setdevious commands to support the new version of the original devious lock
-  - new syntax of setdevious is setdevious (lock time) (timer type) (anticheat1)
-  - atm using devious locks via UBC commands does not work, it will be fixed later
-  - the alternative devious lock is no more available
+(...)
 
 
 
