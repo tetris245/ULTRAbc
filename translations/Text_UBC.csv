@@ -625,7 +625,7 @@ TheRolequitCommandMustInclude,"The rolequit command must include a role or cluba
 CommandSafeworditem,: removes specific item.
 YouHave5SecondsToClickOnTarget4,"You have 5 seconds to click on target, select area. If successful, will be returned. If not, retry."
 CommandSearch,: opens chat search in current lobby.
-CommandSetdevious,(lock time) (timer type) (anticheat1): sets the time, timer type and anticheat for all current devious locks on yourself.
+CommandSetdevious,"(lock time) (timer type) (anticheat1): sets the time, timer type and anticheat for all current devious locks on yourself."
 TheSetdeviousCommandMustBeFollowed,"The setdevious command must be followed by three numbers for lock time, timer type and anticheat option.\nThe time is expressed in hours. The minimum is 1 hour. Use 0 for unlimited time.\nUse ? if you want a time randomly choosen by the game (between 1 and 720 hours).\nFor the timer type, use 0 (= real-time ) or 1 (= online).\nFor the anticheat option, use 0 ( = disabled) or 1 ( = enabled).\nNote: the settings will not automatically be reflected in the DOGS interface, you will see them only after a full relog.\nIt is recommended to make this full relog immediately after correct execution of this command to preserve the updated data."
 SettingsForYourDeviousLocksHave,Settings for your devious locks have been updated. Please make now a full relog to preserve the updated data!
 CommandSfchaste,(model) (front shield) (back shield) (tamper protection) (orgasm mode): changes the settings of worn Futuristic Chastity Belt.
