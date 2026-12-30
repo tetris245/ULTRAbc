@@ -363,11 +363,11 @@ Disable BC pinky arousal overlay:
 Forced blindness mode (0-4):
 强制失明模式（0-4）:
 Input a number between 1 and 4 to select one of these forced 'permanent' blindness modes, ignoring your real state: 1 No blindness - 2 Light blindness -  3 Normal blindness - 4 Heavy blindness. Value 0 disables this forced mode.
-输入 1 到 4 之间的数字来选择以下强制的'永久'失明模式之一，忽略你的实际状态：1 无失明 - 2 轻度失明 - 3 普通失明 - 4 重度失明。设为 0 可禁用此强制模式。
+输入 1 到 4 之间的数字来选择以下强制的'永久'失明模式之一，忽略你的实际状态：1  无失明  - 2 轻度失明                  3 普通失明 - 4 重度失明。           设为 0 可禁用此强制模式。
 Forced blurry vision (0-5):
 强制模糊视觉（0-5）:
 Input a number between 1 and 5 to select one of these forced 'permanent' blurry vision modes, ignoring your real state: 1 No blurry vision - 2 Light blurry vision -  3 Normal blurry vision - 4 Heavy blurry version - 5 Total blurry vision. Value 0 disables this forced mode.
-输入 1 到 5 之间的数字来选择以下强制的'永久'模糊视觉模式之一，忽略你的实际状态：1 无模糊视觉 - 2 轻度模糊视觉 - 3 普通模糊视觉 - 4 重度模糊视觉 - 5 完全模糊视觉。设为 0 可禁用此强制模式。
+输入 1 到 5 之间的数字来选择以下强制的'永久'模糊视觉模式之一，忽略你的实际状态：1 无模糊视觉                        2 轻度模糊视觉 - 3 普通模糊视觉    4 重度模糊视觉                             5 完全模糊视觉。                            设为 0 可禁用此强制模式。
 Fully disable all UBC tint settings:
 完全禁用所有 UBC 色调设置：
 If you check this setting, all UBC tint settings (level, color, MBS) will be fully disabled. However, a full relog is required to restore the original or themed colors on the MBS screens.

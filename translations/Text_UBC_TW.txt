@@ -420,11 +420,11 @@ By default, BC applies a zebra effect on several screens (Chat, Gender, Graphics
 Forced blindness mode (0-4):
 強制失明模式（0-4）:
 Input a number between 1 and 4 to select one of these forced 'permanent' blindness modes, ignoring your real state: 1 No blindness - 2 Light blindness -  3 Normal blindness - 4 Heavy blindness. Value 0 disables this forced mode.
-輸入 1 到 4 之間的數字來選擇以下強制的'永久'失明模式之一，忽略你的實際狀態：1 無失明 - 2 輕度失明 - 3 普通失明 - 4 重度失明。設為 0 可禁用此強制模式。
+輸入 1 到 4 之間的數字來選擇以下強制的'永久'失明模式之一，忽略你的實際狀態：1  無失明  - 2 輕度失明                3 普通失明 - 4 重度失明。          設為 0 可禁用此強制模式。
 Forced blurry vision (0-5):
 強制模糊視覺（0-5）:
 Input a number between 1 and 5 to select one of these forced 'permanent' blurry vision modes, ignoring your real state: 1 No blurry vision - 2 Light blurry vision -  3 Normal blurry vision - 4 Heavy blurry version - 5 Total blurry vision. Value 0 disables this forced mode.
-輸入 1 到 5 之間的數字來選擇以下強制的'永久'模糊視覺模式之一，忽略你的實際狀態：1 無模糊視覺 - 2 輕度模糊視覺 - 3 普通模糊視覺 - 4 重度模糊視覺 - 5 完全模糊視覺。設為 0 可禁用此強制模式。
+輸入 1 到 5 之間的數字來選擇以下強制的'永久'模糊視覺模式之一，忽略你的實際狀態：1 無模糊視覺                        2 輕度模糊視覺 - 3 普通模糊視覺    4 重度模糊視覺                              5 完全模糊視覺。                           設為 0 可禁用此強制模式。
 Fully disable all UBC tint settings:
 完全禁用所有 UBC 色調設定：
 If you check this setting, all UBC tint settings (level, color, MBS) will be fully disabled. However, a full relog is required to restore the original or themed colors on the MBS screens.
