@@ -83,6 +83,8 @@ Special thanks to Eddii for giving permission to use a feature of his ELA mod (h
 
 Thanks to lillyBC for providing ideas and inspiration with her bcTampermonkeys scripts.
 
+Thanks to Proudkiller0015 for providing also good ideas with her Extension Repairer mod.
+
 Thanks to Feldob66 for providing the powerful Language support.
 
 Thanks to TheSecretCoder for all his help to fix, optimise and improve many features.
