@@ -106,7 +106,7 @@ All else I might not have included.
 
 Changes for future version
 
-(...)
+* Improved the display of UBC buttons in Main Hall (DOMification + reordering)
 
 
 
