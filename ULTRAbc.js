@@ -72,6 +72,19 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         .chat-search-room-players-input {
             border: var(--border-width) solid black;
         } 
+		#main-hall-screen-main {
+	        overflow: visible;
+	        padding: 0;
+        }
+        .main-hall-rooms-left {
+	        grid-template-columns: repeat(4, var(--menu-button-size));
+	        grid-template-rows: repeat(6, var(--menu-button-size));
+	        justify-content: end;
+        }
+        .mod-button-spacer {
+            visibility: hidden;
+            pointer-events: none;
+        }
 		#wardrobe-screen-header .wardrobe-header-controls {
 	        display: flex;
 	        align-items: center;
@@ -5161,94 +5174,222 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
     });
 
     //Main Hall
-    modApi.hookFunction('MainHallClick', 4, (args, next) => {
-        if (MouseIn(1645, 145, 90, 90)) MainHallMoveToChatSelect();
-        if ((MouseX >= 240) && (MouseX < 330) && (MouseY >= 475) && (MouseY < 565)) {
-            if (IsFemale() == true) {
-                Player.ChatSearchSettings.Space = "";
-                ChatSelectStartSearch(ChatRoomSpaceType.FEMALE_ONLY);
+    const modButtons = {
+        modSpacer1: {
+            label: "",
+            icon: "Icons/Explore.png",
+            callback: () => {},
+            group: "left"
+        },
+        modSpacer2: {
+            label: "",
+            icon: "Icons/Explore.png",
+            callback: () => {},
+            group: "left"
+        },
+        modSpacer3: {
+            label: "",
+            icon: "Icons/Explore.png",
+            callback: () => {},
+            group: "left"
+        },
+        modSpacer4: {
+            label: "",
+            icon: "Icons/Explore.png",
+            callback: () => {},
+            group: "left"
+        },
+        modAction1: {
+            label: "Preferences",
+            icon: "Icons/Preference.png",
+            callback: () => PrfClick(),
+            group: "left",
+        },
+        modAction2: {
+            label: "Appearance",
+            icon: "Icons/Reset.png",
+            callback: () => Resetbghall(),
+            group: "left",
+        },
+        modAction3: {
+            label: "Appearance",
+            icon: "Icons/Random.png",
+            callback: () => Rndbghall(),
+            group: "left",
+        },
+        modAction4: {
+            label: "Appearance",
+            icon: "Icons/Explore.png",
+            callback: () => Selectbghall(),
+            group: "left",
+        },
+        modAction5: {
+            label: "Appearance",
+            icon: "Icons/Extensions.png",
+            callback: () => ExtClick(),
+            group: "left",
+        },
+        modAction6: {
+            label: "Appearance",
+            icon: "Screens/Online/ChatSelect/Female.png",
+            callback: () => Flobby(),
+            group: "left",
+        },
+        modAction7: {
+            label: "Appearance",
+            icon: "Icons/Gender.png",
+            callback: () => Xlobby(),
+            group: "left",
+        },
+        modAction8: {
+            label: "Appearance",
+            icon: "Screens/Online/ChatSelect/Male.png",
+            callback: () => Mlobby(),
+            group: "left",
+        },
+        modAction9: {
+            label: "Appearance",
+            icon: "Icons/Changelog.png",
+            callback: () => window.open('https://github.com/tetris245/ULTRAbc/releases', '_blank'),
+            group: "left",
+        },
+        modAction10: {
+            label: "Appearance",
+            icon: "Icons/Introduction.png",
+            callback: () => window.open('https://github.com/tetris245/ULTRAbc/wiki', '_blank'),
+            group: "left",
+        },
+        modAction11: {
+            label: "Appearance",
+            icon: "Icons/Asylum.png",
+            callback: () => Alobby(),
+            group: "left",
+        }
+    };
+    Object.assign(MainHall.buttons, modButtons);
+
+    const modButtonLabels = {
+        modAction1: UBCT("Preferences"),
+        modAction2: UBCT("DefaultBackground"),
+        modAction3: UBCT("RandomBackground"),
+        modAction4: UBCT("SelectBackground"),
+        modAction5: UBCT("Extensions"),
+        modAction6: UBCT("OnlyFemale"),
+        modAction7: UBCT("Mixed"),
+        modAction8: UBCT("OnlyMale"),
+        modAction9: UBCT("OpenUbcChangelogOnGithub"),
+        modAction10: UBCT("OpenUbcWikiOnGithub"),
+        modAction11: UBCT("Asylum")
+    };
+
+    modApi.hookFunction("MainHallLoad", 4, (args, next) => {
+        return next(args).then(() => {
+            installModButtons();
+        });
+    });
+
+    modApi.hookFunction('MainHallRun', 4, async (args, next) => {
+        TintsEffect();
+        return next(args);
+    });
+
+    function Alobby() {
+        Player.ChatSearchSettings.Space = "Asylum";
+        ChatSelectStartSearch(ChatRoomSpaceType.ASYLUM);
+    }
+
+    function Flobby() {
+        Player.ChatSearchSettings.Space = "";
+        ChatSelectStartSearch(ChatRoomSpaceType.FEMALE_ONLY);
+    }
+
+    function installModButtons() {
+        for (const [name, def] of Object.entries(modButtons)) {
+            const id = MainHall.ids.buttonId(name);
+            let button = ElementWrap(id);
+            if (!button) {
+                button = MainHall.createButton(name);
+                const container = ElementWrap(
+                    def.group === "left" ? MainHall.ids.leftRooms : MainHall.ids.rightRooms
+                );
+                container?.append(button);
             }
-            if (IsMale() == true) {
-                Player.ChatSearchSettings.Space = "M";
-                ChatSelectStartSearch(ChatRoomSpaceType.MALE_ONLY);
+            const label = modButtonLabels[name];
+            if (label !== undefined) {
+                button.querySelector(".button-tooltip")
+                    ?.replaceChildren(document.createTextNode(label));
+            }
+            if (name.startsWith("modSpacer")) {
+                button.classList.add("mod-button-spacer");
+                button.setAttribute("aria-hidden", "true");
+            }
+            if (name === "modAction6") {
+                const hideFemale = IsFemale() === false;
+                button.style.visibility = hideFemale ? "hidden" : "";
+                button.style.pointerEvents = hideFemale ? "none" : "";
+                button.setAttribute("aria-hidden", String(hideFemale));
+            }
+            if (name === "modAction8") {
+                const hideMale = IsMale() === false;
+                button.style.visibility = hideMale ? "hidden" : "";
+                button.style.pointerEvents = hideMale ? "none" : "";
+                button.setAttribute("aria-hidden", String(hideMale));
+            }
+            if (name === "modAction11") {
+                const hideAsylum = asylumlimit === true;
+                button.style.visibility = hideAsylum ? "hidden" : "";
+                button.style.pointerEvents = hideAsylum ? "none" : "";
+                button.setAttribute("aria-hidden", String(hideAsylum));
             }
         }
-        if ((MouseX >= 350) && (MouseX < 440) && (MouseY >= 475) && (MouseY < 565)) {
-            if (asylumlimit == false) {
-                Player.ChatSearchSettings.Space = "Asylum";
-                ChatSelectStartSearch(ChatRoomSpaceType.ASYLUM);
-            }
-        }
-        if ((MouseX >= 460) && (MouseX < 550) && (MouseY >= 475) && (MouseY < 565)) {
-            Player.ChatSearchSettings.Space = "X";
-            ChatSelectStartSearch(ChatRoomSpaceType.MIXED);
-        }
-        if ((MouseX >= 460) && (MouseX < 550) && (MouseY >= 585) && (MouseY < 675)) PrfClick();
-        if ((MouseX >= 460) && (MouseX < 550) && (MouseY >= 695) && (MouseY < 785)) ExtClick();
-        if (MouseIn(240, 585, 200, 90)) window.open('https://github.com/tetris245/ULTRAbc/releases', '_blank');
-        if (MouseIn(240, 695, 200, 90)) window.open('https://github.com/tetris245/ULTRAbc/wiki', '_blank');
-        if ((MouseX >= 570) && (MouseX < 660) && (MouseY >= 475) && (MouseY < 565)) {
-            Player.VisualSettings.MainHallBackground = "MainHall";
+        MainHall.updateUi();
+    }
+
+    function Mlobby() {
+        Player.ChatSearchSettings.Space = "M";
+        ChatSelectStartSearch(ChatRoomSpaceType.MALE_ONLY);
+    }
+
+    function Resetbghall() {
+        Player.VisualSettings.MainHallBackground = "MainHall";
+        ServerAccountUpdate.QueueData({
+            VisualSettings: Player.VisualSettings
+        });
+        CommonSetScreen("Room", "MainHall");
+    }
+
+    function Rndbghall() {
+        if (BackgroundsList != undefined) {
+            let name = randomBackgroundName();
+            Player.VisualSettings.MainHallBackground = name;
             ServerAccountUpdate.QueueData({
                 VisualSettings: Player.VisualSettings
             });
             CommonSetScreen("Room", "MainHall");
         }
-        if ((MouseX >= 570) && (MouseX < 660) && (MouseY >= 585) && (MouseY < 675)) {
-            if (BackgroundsList != undefined) {
-                let name = randomBackgroundName();
-                Player.VisualSettings.MainHallBackground = name;
+    }
+
+    function Selectbghall() {
+        let backgrounds = BackgroundsTagList;
+        BackgroundSelectionMake(backgrounds, MainHallBackground, (Name, setBackground) => {
+            if (setBackground) {
+                if (Name !== "MainHall") {
+                    Player.VisualSettings.MainHallBackground = Name;
+                } else {
+                    delete Player.VisualSettings.MainHallBackground;
+                }
                 ServerAccountUpdate.QueueData({
                     VisualSettings: Player.VisualSettings
                 });
-                CommonSetScreen("Room", "MainHall");
             }
-        }
-        if ((MouseX >= 570) && (MouseX < 660) && (MouseY >= 695) && (MouseY < 785)) {
-            let backgrounds = BackgroundsTagList;
-            BackgroundSelectionMake(backgrounds, MainHallBackground, (Name, setBackground) => {
-                if (setBackground) {
-                    if (Name !== "MainHall") {
-                        Player.VisualSettings.MainHallBackground = Name;
-                    } else {
-                        delete Player.VisualSettings.MainHallBackground;
-                    }
-                    ServerAccountUpdate.QueueData({
-                        VisualSettings: Player.VisualSettings
-                    });
-                }
-                CommonSetScreen("Room", "MainHall");
-            });
-        }
-        return next(args);
-    });
+            CommonSetScreen("Room", "MainHall");
+        });
+    }
 
-    modApi.hookFunction('MainHallRun', 4, async (args, next) => {
-        ChatRoomActivateView(ChatRoomCharacterViewName);
-        MainCanvas.textAlign = "center";
-        TintsEffect();
-        DrawText(UBCT("ChatRooms"), 130, 530, "White", "Black");
-        if (IsFemale() == true) DrawButton(240, 475, 90, 90, "", "White", "Screens/Online/ChatSelect/Female.png", UBCT("OnlyFemale"));
-        if (IsMale() == true) DrawButton(240, 475, 90, 90, "", "White", "Screens/Online/ChatSelect/Male.png", UBCT("OnlyMale"));
-        if (asylumlimit == false) DrawButton(350, 475, 90, 90, "", "White", "Icons/Asylum.png", UBCT("Asylum"));
-        DrawButton(460, 475, 90, 90, "", "White", "Icons/Gender.png", UBCT("Mixed"));
-        DrawButton(570, 475, 90, 90, "", "White", "Icons/Reset.png", UBCT("DefaultBackground"));
-        DrawText("ULTRAbc", 130, 615, "White", "Black");
-        DrawText(UBCver, 140, 655, "White", "Black");
-        DrawButton(240, 585, 200, 90, "", "White", "", UBCT("OpenUbcChangelogOnGithub"));
-        DrawImageResize("Icons/Changelog.png", 240, 600, 60, 60);
-        DrawTextFit(UBCT("Changes"), 365, 633, 308, "Black");
-        DrawButton(460, 585, 90, 90, "", "White", "Icons/Preference.png", UBCT("Preferences"));
-        DrawButton(570, 585, 90, 90, "", "White", "Icons/Random.png", UBCT("RandomBackground"));
-        DrawButton(460, 695, 90, 90, "", "White", "Icons/Extensions.png", UBCT("Extensions"));
-        DrawButton(570, 695, 90, 90, "", "White", "Icons/Explore.png", UBCT("SelectBackground"));
-        DrawText(UBCT("Uhelp"), 145, 725, "White", "Black");
-        DrawText(UBCT("InChat"), 140, 765, "White", "Black");
-        DrawButton(240, 695, 200, 90, "", "White", "", UBCT("OpenUbcWikiOnGithub"));
-        DrawImageResize("Icons/Introduction.png", 250, 710, 60, 60);
-        DrawTextFit("Wiki", 375, 743, 308, "Black");
-        return next(args);
-    });
+    function Xlobby() {
+        Player.ChatSearchSettings.Space = "X";
+        ChatSelectStartSearch(ChatRoomSpaceType.MIXED);
+    }
 
     //Movie Studio
     modApi.hookFunction('MovieStudioRun', 4, async (args, next) => {
