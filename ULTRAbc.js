@@ -4402,43 +4402,45 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
         return next(args);
     });
 
-    modApi.hookFunction('ClubCardBuilderClick', 4, (args, next) => {
-        const ret = next(args);
-        if (ClubCardBuilderDeckIndex == -1) {
-            if (MouseIn(1425, 25, 90, 90)) {
-                Player.Game.ClubCard.Background = "ClubCardPlayBoard1";
-                ServerAccountUpdate.QueueData({
-                    Game: Player.Game
-                }, true);
-                CommonSetScreen("MiniGame", "ClubCardBuilder");
-            }
-            if (MouseIn(1540, 25, 90, 90)) {
-                if (BackgroundsList != undefined) {
-                    let name = randomBackgroundName();
-                    Player.Game.ClubCard.Background = name;
-                    ServerAccountUpdate.QueueData({
-                        Game: Player.Game
-                    }, true);
-                    CommonSetScreen("MiniGame", "ClubCardBuilder");
-                }
-            }
-            if (MouseIn(1655, 25, 90, 90)) {
-                let background = Player.Game?.ClubCard?.Background ?? "ClubCardPlayBoard1";
-                let backgrounds = BackgroundsClubCardsTagList;
-                if (bgall) backgrounds = BackgroundsTagList;
-                BackgroundSelectionMake(backgrounds, background, (Name, setBackground) => {
-                    if (setBackground) {
-                        Player.Game.ClubCard.Background = Name;
-                        ServerAccountUpdate.QueueData({
-                            Game: Player.Game
-                        }, true);
-                    }
-                    CommonSetScreen("MiniGame", "ClubCardBuilder");
-                });
-            }
-        }
-        return ret;
+	modApi.hookFunction("ClubCardBuilderCreateDeckSelect", 4, (args, next) => {
+        const section = next(args);
+        const toolbar = section.querySelector(".club-card-builder-toolbar");
+        if (!toolbar) return section;
+        const firstButton = ElementButton.Create(
+            null,
+            () => Rndbgcard(),
+            { image: "Icons/Random.png", tooltip: UBCT("RandomBackground")  }
+        );
+        const secondButton = ElementButton.Create(
+            null,
+            () => Resetbgcard(),
+            { image: "Icons/Reset.png", tooltip: UBCT("DefaultBackground") }
+        );
+        toolbar.append(firstButton, secondButton);
+        return section;
     });
+
+    modApi.patchFunction(
+        "ClubCardBuilderCreateDeckSelect", {
+            'const background = Player.Game?.ClubCard?.Background ?? "ClubCardPlayBoard1";': 'const background = Player.Game?.ClubCard?.Background ?? "ClubCardPlayBoard1"; let backgrounds = BackgroundsClubCardsTagList; if (Player.UBC.ubcSettings.bgall == true) backgrounds = BackgroundsTagList;',
+             'BackgroundSelectionMake(BackgroundsClubCardsTagList, background, (Name, setBackground) => {': 'BackgroundSelectionMake(backgrounds, background, (Name, setBackground) => {',
+        }
+    );
+
+    function Resetbgcard() {
+        Player.Game.ClubCard.Background = "ClubCardPlayBoard1";
+        ServerAccountUpdate.QueueData({ Game: Player.Game }, true);
+        CommonSetScreen("MiniGame", "ClubCardBuilder");
+    }
+
+     function Rndbgcard() {
+        if (BackgroundsList != undefined) {
+            let name = randomBackgroundName();
+            Player.Game.ClubCard.Background = name;
+            ServerAccountUpdate.QueueData({ Game: Player.Game }, true);
+            CommonSetScreen("MiniGame", "ClubCardBuilder");
+        }
+    }
 
     modApi.hookFunction('ClubCardBuilderLoad', 4, async (args, next) => {
         ClubCardBuilderBackground = Player.Game.ClubCard.Background;
@@ -4447,10 +4449,6 @@ var bcModSDK=function(){"use strict";const o="1.2.0";function e(o){alert("Mod ER
 
     modApi.hookFunction('ClubCardBuilderRun', 4, (args, next) => {
         TintsEffect();
-        if (ClubCardBuilderDeckIndex == -1) {
-            DrawButton(1425, 25, 90, 90, "", "White", "Icons/Reset.png", UBCT("DefaultBackground"));
-            DrawButton(1540, 25, 90, 90, "", "White", "Icons/Random.png", UBCT("RandomBackground"));
-        }
         return next(args);
     });
 
