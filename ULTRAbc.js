@@ -12,8 +12,8 @@
 // @match https://www.bondage-europe.com/*
 // @match https://bondage-asia.com/club/*
 // @match https://www.bondage-asia.com/club/*
-// @match https://bondageprojects.com/*
-// @match https://www.bondageprojects.com/*
+// @match https://bondage-asia.com/dev/*
+// @match https://www.bondage-asia.com/dev/*
 // @icon data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 // @grant none
 // @run-at document-end
